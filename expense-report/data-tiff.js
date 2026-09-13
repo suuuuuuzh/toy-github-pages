@@ -74,6 +74,20 @@ const expenseItems = [
     tpiaoIds: [],
     remark: "[水素] Airbnb，USD 3612.43 @6.7355（人民币结算，汇率取 2026-09-05 er-api 牌价折算，实际结算额出来后可更正）",
   },
+  {
+    id: 5,
+    category: "展会/活动费",
+    description: "TIFF 放映门票（多余场次购票）",
+    date: "2026-09-13",
+    amount: 1113.28,
+    voucherType: "none",
+    invoiceFile: "",
+    invoiceFiles: [],
+    invoiceCategory: "",
+    invoiceAmount: "",
+    tpiaoIds: [],
+    remark: "[水素] USD 165.40 @6.7309（2026-09-13 er-api 牌价折算）",
+  },
 ];
 
 const tpiaoList = [];
