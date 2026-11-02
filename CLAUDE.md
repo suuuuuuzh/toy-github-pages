@@ -13,7 +13,8 @@ their own schedule, so **every push to `main` is a published update** for everyo
 - `schedule.json` is the single source; `build_ics.py` writes `wtrso-preproduction.ics` from it.
   Keep that file name: it is the link people already subscribed to.
 - Base URL: https://suuuuuuzh.github.io/toy-github-pages/wtrso-calendar/ (landing page with
-  subscribe buttons at that URL; feed is `<base>/wtrso-preproduction.ics`)
+  subscribe buttons at that URL; feed is `<base>/wtrso-preproduction.ics`). The user said they no
+  longer need this subscription link: it is still rebuilt on each change, but don't recommend it.
 - Contact shown on the calendar: contact@hainazhou.com
 - There is deliberately one calendar, not several. Don't split it into separate feeds.
 - **iCloud mirror.** The user also keeps the same events in their existing iCloud calendar
@@ -38,10 +39,14 @@ their own schedule, so **every push to `main` is a published update** for everyo
   A time the source calls a placeholder (title says "time TBC", description says "placeholder")
   is shown all-day per the TBC rule; confirmed times stay timed. Multi-day all-day items are one
   event with `end_date` (inclusive last day); `"tentative": true` for "possible / TBC" items.
-  If the Google calendar disagrees with something the user told you in chat (a time change they
-  have not entered there yet), the chat message wins: keep it, and tell the user the Google
-  calendar still has the old value so they update it (do not write to that calendar unless
-  asked). Otherwise the next refresh from Google would silently revert the change.
+  **Keep Google and iCloud in sync.** When the user gives a director-schedule change in chat, make
+  it in both places: `schedule.json` (the Action updates iCloud) and the matching event in the
+  Google calendar `wtrso - director` (Google Calendar connector `update_event` / `create_event` /
+  `delete_event`, `notificationLevel` NONE, `timeZone` Asia/Shanghai when they say China time;
+  read the event back to verify). The user asked for this, and it is the only Google calendar you
+  may write to. If the Google calendar disagrees with something the user told you in chat, the
+  chat message wins (a refresh from Google would otherwise silently revert it). If the connector
+  is unavailable, say so and say which side is stale.
 
 ### Standing instruction
 
@@ -85,7 +90,8 @@ That means the daily pre-production notice PDF (Daily Pre-production Schedule / 
      PDF's date header (EN line, then 中文 line). Keep the PDF's wording (e.g. 堪景).
    - Timed items: `start`/`end` in 24h, Asia/Shanghai. "TBC" and "All Day" items: omit `start`
      (all-day). If no end time is given, use 1 hour and add the "(End time not given...)" note line
-     like the existing events.
+     like the existing events. A timed item that runs past midnight sets `end_date` to the date it
+     ends.
    - `location` only when the PDF names a place.
    - Names, spelled the same way every time: Jess (Director 导演), Zhao Xinyi 赵馨怡 (Producer
      制片人), Jiang Ruohong 江如鸿 (Line Producer 执行制片人), Ma Rong 马蓉 (Living Manager
@@ -102,5 +108,6 @@ That means the daily pre-production notice PDF (Daily Pre-production Schedule / 
    updated by the Action.
 
 Do not write these events into the user's personal Google calendars through the Calendar
-connector: it cannot create calendars. The feed is the source of truth, and the only push into a
-personal calendar is the iCloud Action above.
+connector (it cannot create calendars); the one exception is the director's `wtrso - director`
+calendar, see above. `schedule.json` stays the source of truth for the iCloud calendar, which is
+updated by the Action.

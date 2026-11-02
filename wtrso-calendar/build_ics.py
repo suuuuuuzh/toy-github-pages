@@ -2,10 +2,11 @@
 """Build wtrso-preproduction.ics from schedule.json (stdlib only).
 
 Usage: python3 build_ics.py
-Edit schedule.json (one entry per event; no "start" means all-day, and an all-day
-event can span days with "end_date", the inclusive last day; "type" is "schedule"
-or "todo"; "director": true marks the director's schedule; "online": true marks
-an online meeting; "tentative": true marks an unconfirmed one), re-run, then commit both files. Subscribed clients pick the
+Edit schedule.json (one entry per event; no "start" means all-day; "end_date" is the
+inclusive last day, for an all-day event spanning days or a timed one that ends after
+midnight; "type" is "schedule" or "todo"; "director": true marks the director's
+schedule; "online": true marks an online meeting; "tentative": true marks an
+unconfirmed one), re-run, then commit both files. Subscribed clients pick the
 change up on their next refresh.
 """
 import json
@@ -83,11 +84,11 @@ def build(data, caldav=False):
         d = date.fromisoformat(ev["date"])
         lines += ["BEGIN:VEVENT", f"UID:{ev['id']}@{UID_DOMAIN}", f"DTSTAMP:{stamp}",
                   f"LAST-MODIFIED:{stamp}"]
+        last = date.fromisoformat(ev.get("end_date", ev["date"]))
         if "start" in ev:
             lines += [f"DTSTART;TZID={tz}:{local(d, ev['start'])}",
-                      f"DTEND;TZID={tz}:{local(d, ev['end'])}", "TRANSP:OPAQUE"]
+                      f"DTEND;TZID={tz}:{local(last, ev['end'])}", "TRANSP:OPAQUE"]
         else:
-            last = date.fromisoformat(ev.get("end_date", ev["date"]))
             lines += [f"DTSTART;VALUE=DATE:{d.strftime('%Y%m%d')}",
                       f"DTEND;VALUE=DATE:{(last + timedelta(days=1)).strftime('%Y%m%d')}",
                       "TRANSP:TRANSPARENT"]
