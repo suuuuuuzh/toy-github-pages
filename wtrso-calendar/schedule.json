@@ -242,16 +242,18 @@
       "date": "2026-11-09",
       "type": "schedule",
       "director": true,
-      "start": "09:00",
-      "end": "14:00",
+      "start": "21:30",
+      "end": "22:30",
       "title": "Cast Table Read / 演员围读",
       "description": [
         "DIRECTOR SCHEDULE · Nov 9 (Mon)",
         "导演日程 · 11月9日（周一）",
         "",
-        "Cast table read, Mon Nov 9, 09:00–14:00.",
+        "Cast table read, Mon Nov 9, 21:30 China time. Time changed (previously 09:00–14:00).",
         "",
-        "原文：11/9（周一）09:00–14:00 cast table read"
+        "原文：Table read confirmed 中国时间11/9 21:30 演员table read时间更改",
+        "",
+        "(End time not given in the schedule; 1 hour assumed. 通告未注明结束时间，暂按1小时。)"
       ]
     },
     {

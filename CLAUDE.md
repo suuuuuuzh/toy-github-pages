@@ -38,6 +38,10 @@ their own schedule, so **every push to `main` is a published update** for everyo
   A time the source calls a placeholder (title says "time TBC", description says "placeholder")
   is shown all-day per the TBC rule; confirmed times stay timed. Multi-day all-day items are one
   event with `end_date` (inclusive last day); `"tentative": true` for "possible / TBC" items.
+  If the Google calendar disagrees with something the user told you in chat (a time change they
+  have not entered there yet), the chat message wins: keep it, and tell the user the Google
+  calendar still has the old value so they update it (do not write to that calendar unless
+  asked). Otherwise the next refresh from Google would silently revert the change.
 
 ### Standing instruction
 
