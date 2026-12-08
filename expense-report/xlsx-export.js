@@ -102,7 +102,7 @@ function cnUpper(amount) {
 
 // ---------- 样式表 ----------
 // cellXfs 索引：0默认 1标题18粗 2小标题12粗 3常规左 4框居中 5框左自动换行
-// 6框金额 7框日期 8框金额粗 9右对齐 10粗左 11框表头粗 12金额无框 13粗左大写
+// 6框金额 7框日期 8框金额粗 9右对齐 10粗左 11框表头粗 12金额无框 13粗左大写 14日期左无框
 const STYLES_XML = `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <styleSheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main">
 <numFmts count="2"><numFmt numFmtId="165" formatCode="yyyy/m/d"/><numFmt numFmtId="166" formatCode="#,##0.00"/></numFmts>
@@ -118,7 +118,7 @@ const STYLES_XML = `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <border><left style="thin"/><right style="thin"/><top style="thin"/><bottom style="thin"/><diagonal/></border>
 </borders>
 <cellStyleXfs count="1"><xf numFmtId="0" fontId="0" fillId="0" borderId="0"/></cellStyleXfs>
-<cellXfs count="14">
+<cellXfs count="15">
 <xf numFmtId="0" fontId="0" fillId="0" borderId="0" xfId="0"/>
 <xf numFmtId="0" fontId="1" fillId="0" borderId="0" xfId="0" applyFont="1" applyAlignment="1"><alignment horizontal="left" vertical="center"/></xf>
 <xf numFmtId="0" fontId="2" fillId="0" borderId="0" xfId="0" applyFont="1" applyAlignment="1"><alignment horizontal="left" vertical="center"/></xf>
@@ -133,6 +133,7 @@ const STYLES_XML = `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <xf numFmtId="0" fontId="3" fillId="0" borderId="1" xfId="0" applyFont="1" applyBorder="1" applyAlignment="1"><alignment horizontal="center" vertical="center"/></xf>
 <xf numFmtId="166" fontId="0" fillId="0" borderId="0" xfId="0" applyNumberFormat="1" applyAlignment="1"><alignment horizontal="right" vertical="center"/></xf>
 <xf numFmtId="0" fontId="3" fillId="0" borderId="0" xfId="0" applyFont="1" applyAlignment="1"><alignment horizontal="left" vertical="center"/></xf>
+<xf numFmtId="165" fontId="0" fillId="0" borderId="0" xfId="0" applyNumberFormat="1" applyAlignment="1"><alignment horizontal="left" vertical="center"/></xf>
 </cellXfs>
 <cellStyles count="1"><cellStyle name="Normal" xfId="0" builtinId="0"/></cellStyles>
 </styleSheet>`;
@@ -216,15 +217,18 @@ function shizhidanSheet(sheetName, title, rows, loan, total, note, submitter, re
   const ws = new Sheet(sheetName);
   ws.merge("A1:E2");
   ws.set("A1", SZD_COMPANY, 1);
+  ws.merge("A4:E4");
   ws.set("A4", SZD_PROJECT, 2);
   ws.set("F4", "实支单编号：", 3);
+  ws.merge("A5:E5");
   ws.set("A5", "实支单", 2);
   ws.set("F5", "报销日期：", 3);
-  ws.set("G5", reportDate, 3, { date: true });
+  ws.set("G5", reportDate, 14, { date: true });
   ws.set("A7", "部门：", 3);
   ws.set("D7", "姓名：" + (submitter || ""), 3);
   ws.set("F7", "职务：", 3);
   ws.merge("G7:H7");
+  ws.merge("A8:H8");
   ws.set("A8", title, 2);
 
   const head = 9;
@@ -249,13 +253,17 @@ function shizhidanSheet(sheetName, title, rows, loan, total, note, submitter, re
     ws.set(`F${r}`, row.ndocs, 4);
     ws.set(`G${r}`, Number(row.amount || 0), 6);
     ws.set(`H${r}`, "", 4);
-    ws.heights[r] = 20;
+    // Numbers 不会自动撑高行，按说明字数估行数（D+E 一行约 22 个汉字）
+    const len = Array.from(String(row.desc || "")).reduce((n, ch) => n + (ch.charCodeAt(0) > 255 ? 1 : 0.55), 0);
+    ws.heights[r] = 20 * Math.max(1, Math.ceil(len / 22));
     r++;
   });
 
   const last = r - 1;
   const totalRow = r + 1;
+  ws.merge(`A${totalRow}:C${totalRow}`);
   ws.set(`A${totalRow}`, "付款总额：(A) 人民币大写：", 3);
+  ws.merge(`D${totalRow}:E${totalRow}`);
   ws.set(`D${totalRow}`, cnUpper(total), 13);
   ws.set(`F${totalRow}`, "￥：", 9);
   ws.set(`G${totalRow}`, null, 8, { formula: `SUM(G${head + 1}:G${last})` });
@@ -263,31 +271,36 @@ function shizhidanSheet(sheetName, title, rows, loan, total, note, submitter, re
   r = totalRow + 1;
   const loanRow = r;
   ws.set(`A${r}`, "付款方式：", 3);
+  ws.merge(`D${r}:F${r}`);
   ws.set(`D${r}`, "借款金额（如有借款）：（B)", 3);
   ws.merge(`G${r}:H${r}`);
   ws.set(`G${r}`, Number(loan || 0), 12);
 
   r++;
   ws.set(`B${r}`, "1、现金", 3);
+  ws.merge(`D${r}:F${r}`);
   ws.set(`D${r}`, "净付金额：(A)-(B)", 3);
   ws.merge(`G${r}:H${r}`);
   ws.set(`G${r}`, null, 12, { formula: `IF(G${totalRow}-G${loanRow}>0,G${totalRow}-G${loanRow},0)` });
 
   r++;
   ws.set(`B${r}`, "2、支票", 3);
+  ws.merge(`D${r}:F${r}`);
   ws.set(`D${r}`, "退还借款金额：(B)-(A)", 3);
   ws.merge(`G${r}:H${r}`);
   ws.set(`G${r}`, null, 12, { formula: `IF(G${loanRow}-G${totalRow}>0,G${loanRow}-G${totalRow},0)` });
 
   r++;
   ws.set(`B${r}`, "3、汇款", 3);
+  ws.merge(`D${r}:F${r}`);
   ws.set(`D${r}`, "备注：" + (note || ""), 3);
   ws.merge(`G${r}:H${r}`);
 
   r += 2;
+  ws.merge(`A${r}:B${r}`);
   ws.set(`A${r}`, "净付大写：", 3);
-  ws.merge(`B${r}:F${r}`);
-  ws.set(`B${r}`, cnUpper(Math.max(total - Number(loan || 0), 0)), 13);
+  ws.merge(`C${r}:F${r}`);
+  ws.set(`C${r}`, cnUpper(Math.max(total - Number(loan || 0), 0)), 13);
   return ws;
 }
 
@@ -311,8 +324,12 @@ function shizhidanBlob() {
     ndocs: (typeof itemInvoices === "function" ? itemInvoices(it).length : 0) || "",
   }));
   const total = rows.reduce((s, x) => s + x.amount, 0);
-  const title = (reportInfo.reportTitle || "报销单").replace(/^报销单\s*·\s*/, "") + (reportInfo.period ? "　" + reportInfo.period : "");
-  const today = new Date().toISOString().slice(0, 10);
+  const base = (reportInfo.reportTitle || "报销单").replace(/^报销单\s*·\s*/, "");
+  const per = String(reportInfo.period || "").trim();
+  // 周期和标题重复（如「青年电影周　青年电影周」）就只写一次
+  const title = base + (per && base.indexOf(per) === -1 && per.indexOf(base) === -1 ? "　" + per : "");
+  const d0 = new Date();
+  const today = d0.getFullYear() + "-" + String(d0.getMonth() + 1).padStart(2, "0") + "-" + String(d0.getDate()).padStart(2, "0");
   const ws = shizhidanSheet(
     "实支单", title, rows, reportInfo.loan || 0, total, "",
     reportInfo.submitter || "水素", reportInfo.reportDate || today
