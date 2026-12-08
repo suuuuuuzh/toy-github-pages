@@ -364,6 +364,26 @@ function fileKind(f) {
   return "invoice";
 }
 
+// 这笔挂了发票或抵票（不算付款截图），但「发票金额」没填
+function invoiceAmountMissing(item) {
+  if (!item || !(item.invoiceAmount === "" || item.invoiceAmount == null)) return false;
+  return itemInvoices(item).some((f) => fileKind(f) !== "screenshot");
+}
+// 按挂着的票的文件名估票面金额：只认写的是票面的（文件名带「实付」的那个数是流水实付，不算票面）
+function guessInvoiceAmount(item) {
+  let sum = 0;
+  let n = 0;
+  itemInvoices(item).forEach((f) => {
+    if (fileKind(f) === "screenshot" || /实付/.test(f)) return;
+    const m = typeof invoiceList !== "undefined" ? invoiceList.find((v) => v.file === f) : null;
+    if (m && m.amount != null) {
+      sum += Number(m.amount);
+      n++;
+    }
+  });
+  return n ? Math.round(sum * 100) / 100 : null;
+}
+
 // 发票清单里查一条的显示信息（含本地上传）
 function invoiceMeta(file) {
   if (isUpload(file)) {
@@ -613,7 +633,7 @@ function rowHtml(item) {
         <td>${effectiveBadge(item)}</td>
         <td class="invoice-cell">${invoiceCell(item)}</td>
         <td><input class="invcat-input" data-id="${item.id}" value="${esc(item.invoiceCategory || "")}" placeholder="如 住宿费" /></td>
-        <td class="amount-cell"><input class="invamt-input" data-id="${item.id}" value="${item.invoiceAmount === "" || item.invoiceAmount == null ? "" : item.invoiceAmount}" inputmode="decimal" placeholder="发票额" /></td>
+        <td class="amount-cell"><input class="invamt-input${invoiceAmountMissing(item) ? " invamt-missing" : ""}" data-id="${item.id}" value="${item.invoiceAmount === "" || item.invoiceAmount == null ? "" : item.invoiceAmount}" inputmode="decimal" placeholder="${invoiceAmountMissing(item) && guessInvoiceAmount(item) != null ? "约 " + guessInvoiceAmount(item) : invoiceAmountMissing(item) ? "要填" : "发票额"}" title="${invoiceAmountMissing(item) ? "这笔挂了发票/抵票，但没填发票金额；填上票面金额，上面的发票金额总计才准" : ""}" /></td>
         <td class="remark-cell"><input class="remark-input" data-id="${item.id}" value="${esc(item.remark || "")}" placeholder="备注…" /></td>
       </tr>`;
 }
@@ -957,15 +977,28 @@ function renderSummaryCards() {
 
   const sum = (arr) => arr.reduce((s, i) => s + Number(i.amount || 0), 0);
   const total = sum(expenseItems);
-  // 发票金额总计：各笔「发票金额」之和（有填的才算）
-  const invoiceAmtTotal = expenseItems.reduce(
-    (s, i) => s + (i.invoiceAmount === "" || i.invoiceAmount == null ? 0 : Number(i.invoiceAmount)),
-    0
-  );
+  // 发票金额总计：各笔「发票金额」之和；挂了票但没填的，按票的文件名估（估不出就提醒）
+  let guessedAmt = 0;
+  let guessedN = 0;
+  let missingN = 0;
+  const invoiceAmtTotal = expenseItems.reduce((s, i) => {
+    if (!invoiceAmountMissing(i)) return s + (i.invoiceAmount === "" || i.invoiceAmount == null ? 0 : Number(i.invoiceAmount));
+    const g = guessInvoiceAmount(i);
+    if (g != null) {
+      guessedAmt += g;
+      guessedN++;
+      return s + g;
+    }
+    missingN++;
+    return s;
+  }, 0);
+  const invSubParts = ["已开票金额之和"];
+  if (guessedN) invSubParts.push(guessedN + " 笔没填，按票面估了 ¥" + fmt(guessedAmt));
+  if (missingN) invSubParts.push('<b style="color:#dc2626">' + missingN + " 笔挂了票但没填发票金额</b>");
 
   const cards = [
     { cls: "total", label: "实际付出总计", value: fmt(total) + " 元", sub: `共 ${expenseItems.length} 笔（流水实付）` },
-    { cls: "invoice", label: "发票金额总计", value: fmt(invoiceAmtTotal) + " 元", sub: `已开票金额之和` },
+    { cls: "invoice", label: "发票金额总计", value: fmt(invoiceAmtTotal) + " 元", sub: invSubParts.join(" · ") },
     { cls: "none", label: "无发票金额", value: fmt(sum(noneItems)) + " 元", sub: `共 ${noneItems.length} 笔` },
   ];
   if (dipiaoItems.length > 0) {
