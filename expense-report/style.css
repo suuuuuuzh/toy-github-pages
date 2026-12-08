@@ -474,3 +474,9 @@ tr.flash td { animation: flashbg 2s ease; }
 /* 挂了票但没填发票金额 */
 .invamt-input.invamt-missing { border-color: #dc2626; background: #fef2f2; }
 .invamt-input.invamt-missing::placeholder { color: #dc2626; }
+
+/* 发票清单里收起的「未分配的旧票」 */
+.inv-loose { margin-top: 18px; border-top: 1px solid #e2e8f0; padding-top: 10px; }
+.inv-loose > summary { cursor: pointer; font-weight: 600; font-size: 14px; padding: 6px 0; }
+.inv-loose > summary .muted { font-weight: 400; font-size: 12px; margin-left: 6px; }
+.picker-loose-toggle { align-items: center; gap: 6px; padding: 0 16px 6px; font-size: 12px; cursor: pointer; }

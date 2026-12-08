@@ -1107,6 +1107,7 @@ function openInvoicePicker(itemId) {
         <label class="btn-outline upload-lbl">上传抵票<input type="file" class="upload-input" data-kind="dipiao" accept=".pdf,.png,.jpg,.jpeg,.ofd,image/*" multiple hidden /></label>
         <label class="btn-outline upload-lbl">上传付款截图<input type="file" class="upload-input" data-kind="screenshot" accept=".pdf,.png,.jpg,.jpeg,image/*" multiple hidden /></label>
       </div>
+      <label class="picker-loose-toggle muted" style="display:${library.some(isUnassignedInvoice) ? "flex" : "none"}"><input type="checkbox" class="picker-loose" /> 也显示未分配的旧票（${library.filter(isUnassignedInvoice).length} 张）</label>
       <div class="picker-hint muted">打车/机票可把发票和行程单一起选（可多选）。抵票和付款截图会分别标注，抵票下载时文件名带「抵票」前缀。</div>
       <div class="picker-list"></div>
     </div>`;
@@ -1114,6 +1115,7 @@ function openInvoicePicker(itemId) {
 
   const listBox = overlay.querySelector(".picker-list");
   const search = overlay.querySelector(".picker-search");
+  const looseBox = overlay.querySelector(".picker-loose");
   const hint = overlay.querySelector(".picker-hint");
   if (!library.length) hint.textContent = "这份报销单还没有托管发票库，可用上面的「上传…」按钮直接挂本地文件（可多选）。";
 
@@ -1201,6 +1203,7 @@ function openInvoicePicker(itemId) {
         return (a.date || "").localeCompare(b.date || "");
       })
       .filter((v) => {
+        if (isUnassignedInvoice(v) && !already.has(v.file) && !looseBox.checked) return false;
         if (!q) return true;
         return ((v.merchant || "") + " " + (v.date || "") + " " + (v.amount != null ? v.amount : "") + " " + (v.kind || "")).toLowerCase().includes(q);
       });
@@ -1231,6 +1234,7 @@ function openInvoicePicker(itemId) {
   // 金额吻合的发票会自动排在最前并标「金额吻合」
   draw();
   search.addEventListener("input", draw);
+  looseBox.addEventListener("change", draw);
   overlay.querySelector(".picker-close").addEventListener("click", () => overlay.remove());
   overlay.addEventListener("click", (e) => {
     if (e.target === overlay) overlay.remove();
@@ -1314,27 +1318,51 @@ function setupExportAll() {
 function renderInvoiceList() {
   const box = document.getElementById("invoice-list-section");
   if (!box || typeof invoiceList === "undefined") return;
-  const rows = invoiceList
-    .slice()
-    .sort((a, b) => (a.date || "").localeCompare(b.date || ""))
-    .map(
-      (v) => `
+  const rowsOf = (list) =>
+    list
+      .slice()
+      .sort((a, b) => (a.date || "").localeCompare(b.date || ""))
+      .map(
+        (v) => `
       <tr>
         <td>${esc(v.date || "-")}</td>
         <td>${esc(v.merchant || "-")}</td>
-        <td>${esc(v.kind || "-")}${isUnassignedInvoice(v) ? ' <span class="pick-unassigned">未分配</span>' : ""}</td>
+        <td>${esc(v.kind || "-")}</td>
         <td class="amount-cell">${v.amount != null ? fmt(v.amount) : "-"}</td>
         <td><a class="btn inv-list-link" href="${esc(v.file)}" download target="_blank" rel="noopener">下载</a></td>
       </tr>`
-    )
-    .join("");
-  box.innerHTML = `
-    <h2>发票清单（本表 ${invoiceList.filter((v) => !isUnassignedInvoice(v)).length} 张${invoiceList.some(isUnassignedInvoice) ? " · 未分配 " + invoiceList.filter(isUnassignedInvoice).length + " 张" : ""}）</h2>
-    <p class="muted" style="margin-top:-6px;font-size:13px;">这些发票已上传到网页、可直接下载。上表未自动挂上的（酒店分晚、美团餐费等），可对照日期/商户/金额人工匹配。</p>
-    <div style="overflow-x:auto"><table>
+      )
+      .join("");
+  const table = (list) => `<div style="overflow-x:auto"><table>
       <thead><tr><th>日期</th><th>商户</th><th>类型</th><th>金额（元）</th><th>操作</th></tr></thead>
-      <tbody>${rows}</tbody>
+      <tbody>${rowsOf(list)}</tbody>
     </table></div>`;
+  const mine = invoiceList.filter((v) => !isUnassignedInvoice(v));
+  const loose = invoiceList.filter(isUnassignedInvoice);
+  // 未分配的旧票平时收起；记住这台设备上是开还是关
+  let open = false;
+  try {
+    open = localStorage.getItem("inv-loose-open") === "1";
+  } catch (e) {}
+  box.innerHTML = `
+    <h2>发票清单（本表 ${mine.length} 张）</h2>
+    <p class="muted" style="margin-top:-6px;font-size:13px;">这张报销单自己的发票，可直接下载。</p>
+    ${mine.length ? table(mine) : '<p class="empty-hint">这张表还没有自己的发票。</p>'}
+    ${
+      loose.length
+        ? `<details class="inv-loose"${open ? " open" : ""}>
+      <summary>未分配的旧票（${loose.length} 张）<span class="muted">· 早期上传、还没归到任何报销单；在这张表挂上哪张，哪张就归到这张表</span></summary>
+      ${table(loose)}
+    </details>`
+        : ""
+    }`;
+  const det = box.querySelector(".inv-loose");
+  if (det)
+    det.addEventListener("toggle", () => {
+      try {
+        localStorage.setItem("inv-loose-open", det.open ? "1" : "0");
+      } catch (e) {}
+    });
 }
 
 // 鼠标悬停发票 chip 时预览（图片直接显示，PDF 用 iframe 渲染）
