@@ -2721,5 +2721,13 @@ const invoiceListExtra = [
   "amount": 2.0,
   "kind": "付款截图",
   "sheet": "yff"
+ },
+ {
+  "file": "invoices/extra/yff/2026-08-04_青年电影周夜宵_付款截图_实付0.pdf",
+  "date": "2026-08-04",
+  "merchant": "河北长安育才科技股份有限公司",
+  "amount": null,
+  "kind": "付款截图",
+  "sheet": "yff"
  }
 ];
