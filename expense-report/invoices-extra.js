@@ -1,2370 +1,2709 @@
-// 追加发票库（两份报销单共用）：用户分批上传的发票，先托管在这，页面里「＋挂发票」可选
-// 本文件由 tools/gen_extra_manifest.py 自动生成：往 invoices/extra/ 传文件后 GitHub Actions 会自动更新它。
+// 追加发票库（按报销单分库）：用户分批上传的发票，每条的 sheet = 所属报销单 slug，null = 未分配。
+// 页面「＋挂发票」只列本表 + 未分配的票。
+// 本文件由 tools/gen_extra_manifest.py 自动生成：往 invoices/extra/ 传文件或改 invoices/extra-sheets.json 后 GitHub Actions 会自动更新它。
 const invoiceListExtra = [
  {
   "file": "invoices/extra/extra-001.pdf",
   "date": "2026-05-24",
   "merchant": "都匀港龙大酒店",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-002.pdf",
   "date": "2026-05-25",
   "merchant": "贵州黔邺超市有限公司",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-003.pdf",
   "date": "2026-05-25",
   "merchant": "贵州黔邺超市有限公司",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-004.pdf",
   "date": "2026-05-28",
   "merchant": "济南市章丘区燕归来燕窝馆（个体工商户）",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-005.pdf",
   "date": "2026-05-28",
   "merchant": "美团",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-006.pdf",
   "date": "2026-05-28",
   "merchant": "美团",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-007.pdf",
   "date": "2026-05-28",
   "merchant": "美团",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-008.pdf",
   "date": "2026-05-28",
   "merchant": "美团",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-009.pdf",
   "date": "2026-05-28",
   "merchant": "美团",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-010.pdf",
   "date": "2026-05-28",
   "merchant": "美团",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-011.pdf",
   "date": "2026-05-28",
   "merchant": "美团",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-012.pdf",
   "date": "2026-05-28",
   "merchant": "美团",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-013.pdf",
   "date": "2026-05-30",
   "merchant": "云岩区乔治咖啡文昌店",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-014.pdf",
   "date": "2026-05-30",
   "merchant": "贵阳茶山上餐饮管理有限公司悦然时光分公司",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-015.pdf",
   "date": "2026-06-01",
   "merchant": "美团",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-016.pdf",
   "date": "2026-06-01",
   "merchant": "美团",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-017.pdf",
   "date": "2026-06-12",
   "merchant": "上海九皓祥餐饮有限公司",
   "amount": 391.0,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-018.pdf",
   "date": "2026-06-13",
   "merchant": "上海季阶餐饮管理有限公司",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-019.pdf",
   "date": "2026-06-14",
   "merchant": "上海欧恩亿餐饮管理有限公司",
   "amount": 141.0,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-020.pdf",
   "date": "2026-06-17",
   "merchant": "20260617_【华住酒店集团】全季上海延安路酒店发票已开具，感谢",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-021.pdf",
   "date": "2026-06-17",
   "merchant": "上海长庭酒店管理有限公司",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-022.pdf",
   "date": "2026-06-18",
   "merchant": "20260618_【华住酒店集团】全季上海延安路酒店发票已开具，感谢",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-023.pdf",
   "date": "2026-06-18",
   "merchant": "上海长庭酒店管理有限公司",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-024.pdf",
   "date": "2026-06-18",
   "merchant": "美团 贵阳市双龙航空港经济区莽拧餐饮店（个体工商户",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-025.pdf",
   "date": "2026-06-19",
   "merchant": "寄畅兴湖畔餐饮管理（杭州）有限公司",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-026.pdf",
   "date": "2026-06-22",
   "merchant": "20260622_【华住酒店集团】全季杭州西溪湿地花坞地铁站酒店发票",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-027.pdf",
   "date": "2026-06-22",
   "merchant": "20260622_【华住酒店集团】全季杭州西溪湿地花坞地铁站酒店发票",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-028.pdf",
   "date": "2026-06-22",
   "merchant": "杭州启安酒店管理有限公司",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-029.pdf",
   "date": "2026-06-22",
   "merchant": "杭州启安酒店管理有限公司",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-030.pdf",
   "date": "2026-06-24",
   "merchant": "上海三快智送科技有限公司",
   "amount": 0.5,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-031.pdf",
   "date": "2026-06-24",
   "merchant": "上海三快智送科技有限公司",
   "amount": 0.8,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-032.pdf",
   "date": "2026-06-24",
   "merchant": "上海三快智送科技有限公司",
   "amount": 0.8,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-033.pdf",
   "date": "2026-06-24",
   "merchant": "上海三快智送科技有限公司",
   "amount": 1.0,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-034.pdf",
   "date": "2026-06-24",
   "merchant": "上海三快智送科技有限公司",
   "amount": 1.0,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-035.pdf",
   "date": "2026-06-24",
   "merchant": "上海三快智送科技有限公司",
   "amount": 1.5,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-036.pdf",
   "date": "2026-06-24",
   "merchant": "上海三快智送科技有限公司",
   "amount": 1.6,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-037.pdf",
   "date": "2026-06-24",
   "merchant": "上海三快智送科技有限公司",
   "amount": 1.7,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-038.pdf",
   "date": "2026-06-24",
   "merchant": "上海三快智送科技有限公司",
   "amount": 1.7,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-039.pdf",
   "date": "2026-06-24",
   "merchant": "上海三快智送科技有限公司",
   "amount": 1.7,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-040.pdf",
   "date": "2026-06-24",
   "merchant": "上海三快智送科技有限公司",
   "amount": 1.9,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-041.pdf",
   "date": "2026-06-24",
   "merchant": "上海三快智送科技有限公司",
   "amount": 3.0,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-042.pdf",
   "date": "2026-06-24",
   "merchant": "上海三快智送科技有限公司",
   "amount": 3.38,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-043.pdf",
   "date": "2026-06-24",
   "merchant": "上海三快智送科技有限公司",
   "amount": 3.5,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-044.pdf",
   "date": "2026-06-24",
   "merchant": "上海三快智送科技有限公司",
   "amount": 4.0,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-045.pdf",
   "date": "2026-06-24",
   "merchant": "上海三快智送科技有限公司",
   "amount": 4.0,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-046.pdf",
   "date": "2026-06-24",
   "merchant": "上海三快智送科技有限公司",
   "amount": 4.2,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-047.pdf",
   "date": "2026-06-24",
   "merchant": "上海三快智送科技有限公司",
   "amount": 9.4,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-048.pdf",
   "date": "2026-06-24",
   "merchant": "上海喜创于茶餐饮管理有限公司",
   "amount": 61.5,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-049.pdf",
   "date": "2026-06-24",
   "merchant": "北京卡波帕思塔餐饮管理有限责任公司",
   "amount": 244.0,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-050.pdf",
   "date": "2026-06-24",
   "merchant": "北京睿贝库餐饮服务有限公司",
   "amount": 76.0,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-051.pdf",
   "date": "2026-06-24",
   "merchant": "北京睿贝库餐饮服务有限公司",
   "amount": 141.0,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-052.pdf",
   "date": "2026-06-24",
   "merchant": "杭州合郡餐饮管理有限公司",
   "amount": 157.7,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": "shanghai"
  },
  {
   "file": "invoices/extra/extra-053.pdf",
   "date": "2026-06-24",
   "merchant": "杭州盈红餐饮管理有限公司",
   "amount": 46.18,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-054.png",
   "date": "2026-06-24",
   "merchant": "美团",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-055.png",
   "date": "2026-06-24",
   "merchant": "美团",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-056.png",
   "date": "2026-06-24",
   "merchant": "美团",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-057.pdf",
   "date": "2026-06-24",
   "merchant": "美团",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-058.pdf",
   "date": "2026-06-24",
   "merchant": "美团",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-059.pdf",
   "date": "2026-06-25",
   "merchant": "上海麓隐餐饮管理有限公司",
   "amount": 41.5,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-060.png",
   "date": "2026-06-25",
   "merchant": "美团",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-061.pdf",
   "date": "2026-06-25",
   "merchant": "美团 杭州市滨江区贝果咖啡馆（个体工商户",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-062.pdf",
   "date": "2026-06-25",
   "merchant": "美团 杭州市滨江区贝果咖啡馆（个体工商户",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-063.png",
   "date": "2026-06-26",
   "merchant": "美团",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-064.png",
   "date": "2026-06-26",
   "merchant": "美团",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-065.pdf",
   "date": "2026-06-26",
   "merchant": "美团",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-066.pdf",
   "date": "2026-07-01",
   "merchant": "上海三快智送科技有限公司",
   "amount": 26.9,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-067.pdf",
   "date": "2026-07-01",
   "merchant": "上海三快智送科技有限公司",
   "amount": 46.9,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-068.pdf",
   "date": "2026-07-01",
   "merchant": "上海市浦东新区陆家嘴街道板板扎扎餐饮店",
   "amount": 20.2,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-069.pdf",
   "date": "2026-07-01",
   "merchant": "上海市浦东新区陆家嘴街道板板扎扎餐饮店",
   "amount": 20.2,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-070.pdf",
   "date": "2026-07-01",
   "merchant": "上海市浦东新区陆家嘴街道板板扎扎餐饮店",
   "amount": 25.2,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-071.pdf",
   "date": "2026-07-01",
   "merchant": "丽水市莲都区姨妈饮品店",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-072.pdf",
   "date": "2026-07-01",
   "merchant": "北京奈雪餐饮管理有限公司",
   "amount": 19.0,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-073.pdf",
   "date": "2026-07-01",
   "merchant": "北京木维莫可餐饮管理有限公司",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-074.pdf",
   "date": "2026-07-01",
   "merchant": "北京灵感之茶餐饮管理有限公司",
   "amount": 17.5,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-075.pdf",
   "date": "2026-07-01",
   "merchant": "携程行程单-邱涛",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-076.pdf",
   "date": "2026-07-01",
   "merchant": "美团",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-077.png",
   "date": "2026-07-01",
   "merchant": "美团",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-078.png",
   "date": "2026-07-01",
   "merchant": "美团",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-079.png",
   "date": "2026-07-01",
   "merchant": "美团",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-080.png",
   "date": "2026-07-01",
   "merchant": "美团",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-081.png",
   "date": "2026-07-01",
   "merchant": "美团",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-082.png",
   "date": "2026-07-01",
   "merchant": "美团",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-083.png",
   "date": "2026-07-01",
   "merchant": "美团",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-084.png",
   "date": "2026-07-01",
   "merchant": "美团",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-085.png",
   "date": "2026-07-01",
   "merchant": "美团",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-086.pdf",
   "date": "2026-07-01",
   "merchant": "美团 北京滇野食集餐饮管理有限公司",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-087.pdf",
   "date": "2026-07-01",
   "merchant": "美团 皮氏咖啡（北京）有限公司",
   "amount": 26.1,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-088.pdf",
   "date": "2026-07-01",
   "merchant": "金牛区馨禧四宝牛杂面馆（个体工商户",
   "amount": 70.0,
-  "kind": "抵票"
+  "kind": "抵票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-089.pdf",
   "date": "2026-07-01",
   "merchant": "金牛区馨禧四宝牛杂面馆（个体工商户",
   "amount": 120.8,
-  "kind": "抵票"
+  "kind": "抵票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-090.pdf",
   "date": "2026-07-01",
   "merchant": "金牛区馨禧四宝牛杂面馆（个体工商户",
   "amount": 187.8,
-  "kind": "抵票"
+  "kind": "抵票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-091.pdf",
   "date": "2026-07-02",
   "merchant": "东部新区樊薯薯小吃店（个体工商户）",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-092.pdf",
   "date": "2026-07-02",
   "merchant": "东部新区樊薯薯小吃店（个体工商户）",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-093.pdf",
   "date": "2026-07-02",
   "merchant": "东部新区樊薯薯小吃店（个体工商户）",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-094.pdf",
   "date": "2026-07-02",
   "merchant": "北京云茶山水商贸有限公司",
   "amount": 166.0,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-095.pdf",
   "date": "2026-07-02",
   "merchant": "北京漪濛餐饮管理有限公司",
   "amount": 45.5,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-096.pdf",
   "date": "2026-07-02",
   "merchant": "美团",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-097.pdf",
   "date": "2026-07-02",
   "merchant": "美团",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-098.png",
   "date": "2026-07-02",
   "merchant": "美团",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-099.png",
   "date": "2026-07-02",
   "merchant": "美团",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-100.png",
   "date": "2026-07-02",
   "merchant": "美团",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-101.png",
   "date": "2026-07-02",
   "merchant": "美团",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-102.pdf",
   "date": "2026-07-02",
   "merchant": "美团 北京丽景蓝图科技开发有限公司",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-103.pdf",
   "date": "2026-07-02",
   "merchant": "美团 北京鑫和博创贸易有限公司",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-104.pdf",
   "date": "2026-07-02",
   "merchant": "美团 皮氏咖啡（北京）有限公司",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-105.pdf",
   "date": "2026-07-02",
   "merchant": "都匀市干平便利店",
   "amount": null,
-  "kind": "抵票"
+  "kind": "抵票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-106.png",
   "date": "2026-07-03",
   "merchant": "美团",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-107.png",
   "date": "2026-07-03",
   "merchant": "美团",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-108.pdf",
   "date": "2026-07-03",
   "merchant": "美团",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-109.pdf",
   "date": "2026-07-03",
   "merchant": "美团",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-110.png",
   "date": "2026-07-03",
   "merchant": "美团",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-111.png",
   "date": "2026-07-03",
   "merchant": "美团",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-112.png",
   "date": "2026-07-03",
   "merchant": "美团",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-113.pdf",
   "date": "2026-07-04",
   "merchant": "北京漫荟萃餐饮服务有限公司",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-114.pdf",
   "date": "2026-07-04",
   "merchant": "北京漫荟萃餐饮服务有限公司",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-115.pdf",
   "date": "2026-07-04",
   "merchant": "北京漫荟萃餐饮服务有限公司",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-116.pdf",
   "date": "2026-07-04",
   "merchant": "北京蓁果餐饮管理有限公司",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-117.png",
   "date": "2026-07-04",
   "merchant": "美团",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-118.png",
   "date": "2026-07-04",
   "merchant": "美团",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-119.png",
   "date": "2026-07-04",
   "merchant": "美团",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-120.ofd",
   "date": "2026-07-05",
   "merchant": "北京酥麻引力餐饮管理有限公司",
   "amount": 67.6,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-121.pdf",
   "date": "2026-07-05",
   "merchant": "北京酥麻引力餐饮管理有限公司",
   "amount": 67.6,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-122.pdf",
   "date": "2026-07-06",
   "merchant": "263720000032_68894726.pdf",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-123.ofd",
   "date": "2026-07-06",
   "merchant": "北京庆春朴门餐饮有限公司",
   "amount": 227.0,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-124.pdf",
   "date": "2026-07-06",
   "merchant": "北京庆春朴门餐饮有限公司",
   "amount": 227.0,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-125.ofd",
   "date": "2026-07-06",
   "merchant": "北京星未望新天枢餐饮管理有限公司",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-126.pdf",
   "date": "2026-07-06",
   "merchant": "北京星未望新天枢餐饮管理有限公司",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-127.ofd",
   "date": "2026-07-06",
   "merchant": "北京艾恰餐饮服务有限公司",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-128.pdf",
   "date": "2026-07-06",
   "merchant": "北京艾恰餐饮服务有限公司",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-129.png",
   "date": "2026-07-06",
   "merchant": "美团",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-130.png",
   "date": "2026-07-06",
   "merchant": "美团",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-131.png",
   "date": "2026-07-06",
   "merchant": "美团",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-132.pdf",
   "date": "2026-07-06",
   "merchant": "美团",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-133.pdf",
   "date": "2026-07-06",
   "merchant": "美团",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-134.pdf",
   "date": "2026-07-06",
   "merchant": "美团 北京浓浓奶餐饮管理有限公司",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-135.png",
   "date": "2026-07-07",
   "merchant": "美团",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-136.pdf",
   "date": "2026-07-07",
   "merchant": "美团",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/extra-137.pdf",
   "date": "2026-07-08",
   "merchant": "北京三里屯在望餐饮管理有限公司",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/泰度餐饮-2026-06-09晚饭-446.00.pdf",
   "date": "2026-06-09",
   "merchant": "泰度餐饮-晚饭",
   "amount": 446.0,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/26312000003637374106_e325.pdf",
   "date": "2026-06-10",
   "merchant": "蓝瓶咖啡（中国）有限公司",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/抵票.jpg",
   "date": null,
   "merchant": "抵票",
   "amount": null,
-  "kind": "抵票"
+  "kind": "抵票",
+  "sheet": "shanghai"
  },
  {
   "file": "invoices/extra/dzfp_26312000003622353511_泰州泰度餐饮管理有限公司上海长宁第一分公司_20260801162210.pdf",
   "date": "2026-06-09",
   "merchant": "泰州泰度餐饮管理有限公司",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": "shanghai"
  },
  {
   "file": "invoices/extra/0611 咖啡 发票.pdf",
   "date": "2026-07-01",
   "merchant": "上海市浦东新区陆家嘴街道板板扎扎餐饮店（个体工商户",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": "shanghai"
  },
  {
   "file": "invoices/extra/0612 咖啡.pdf",
   "date": "2026-06-24",
   "merchant": "上海喜创于茶餐饮管理有限公司",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": "shanghai"
  },
  {
   "file": "invoices/extra/北京印象城徽巷里餐饮发展有限公司_发票金额23.90元.pdf",
   "date": "2026-07-28",
   "merchant": "北京印象城徽巷里餐饮发展有限公司",
   "amount": 23.9,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/dzfp_26312000003721506391_廿一影视文化传播（上海）有限公司_20260801163204.pdf",
   "date": "2026-06-13",
   "merchant": "上海焯彩餐饮管理有限公司",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": "shanghai"
  },
  {
   "file": "invoices/extra/dzfp_26312000003684761146_廿一影视文化传播（上海）有限公司_20260612083517.pdf",
   "date": "2026-06-12",
   "merchant": "上海长庭酒店管理有限公司",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": "shanghai"
  },
  {
   "file": "invoices/extra/结账单20260612.pdf",
   "date": "2026-06-12",
   "merchant": "结账单",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": "shanghai"
  },
  {
   "file": "invoices/extra/抵票-7498fb6be95ebed3435e8b68f38be3eb.jpg",
   "date": null,
   "merchant": "7498fb6be95ebed3435e8b68f38be3eb",
   "amount": null,
-  "kind": "抵票"
+  "kind": "抵票",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/trans.pdf",
   "date": null,
   "merchant": "trans",
   "amount": 128.21,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/付款截图-0520停车费.png",
   "date": null,
   "merchant": "0520停车费",
   "amount": null,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/付款截图-0520停车费2.png",
   "date": null,
   "merchant": "0520停车费2",
   "amount": null,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/付款截图-0522停车费.png",
   "date": null,
   "merchant": "0522停车费",
   "amount": null,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/付款截图-0523 停车费.png",
   "date": null,
   "merchant": "0523 停车费",
   "amount": null,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/付款截图-0523停车费.png",
   "date": null,
   "merchant": "0523停车费",
   "amount": null,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/付款截图-给堪景外联制片买烟_买烟(外联)_530.00.jpg",
   "date": null,
   "merchant": "给堪景外联制片买烟_买烟(外联",
   "amount": 530.0,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/爬山护具发票.jpg",
   "date": null,
   "merchant": "爬山护具发票",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/0526 药 发票.pdf",
   "date": "2026-05-28",
   "merchant": "北京同仁堂（济南）药店有限公司",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/0526 药配送费 发票.pdf",
   "date": "2026-05-28",
   "merchant": "上海三快智送科技有限公司",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/dzfp_26527000000087512492_20260801172519.pdf",
   "date": "2026-08-01",
   "merchant": "贵阳全程德邦物流有限公司",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/付款截图-胶片购买凭证.PNG",
   "date": null,
   "merchant": "胶片购买凭证",
   "amount": null,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/付款截图-堪景器材租赁凭证.PNG",
   "date": null,
   "merchant": "堪景器材租赁凭证",
   "amount": null,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/付款截图-贵州堪景外联红包.PNG",
   "date": null,
   "merchant": "贵州堪景外联红包",
   "amount": null,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/付款截图-0528 泰山上买水1.PNG",
   "date": null,
   "merchant": "0528 泰山上买水1",
   "amount": null,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/付款截图-0528 泰山上买水2.PNG",
   "date": null,
   "merchant": "0528 泰山上买水2",
   "amount": null,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/付款截图-0528 泰山上买水3.PNG",
   "date": null,
   "merchant": "0528 泰山上买水3",
   "amount": null,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/付款截图-0528 泰山上买水4.PNG",
   "date": null,
   "merchant": "0528 泰山上买水4",
   "amount": null,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/Weixin Image_20260731174118_458_7.png",
   "date": null,
   "merchant": "Weixin Image_20260731174118_458",
   "amount": 7.0,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/付款截图-0528 泰山 午饭 6人 1.PNG",
   "date": null,
   "merchant": "0528 泰山 午饭 6人 1",
   "amount": null,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/付款截图-0528 泰山 午饭 6人 2.PNG",
   "date": null,
   "merchant": "0528 泰山 午饭 6人 2",
   "amount": null,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/付款截图-0528 泰山 午饭 6人 3.PNG",
   "date": null,
   "merchant": "0528 泰山 午饭 6人 3",
   "amount": null,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/付款截图-0527 泰山爬山干粮 6人.png",
   "date": null,
   "merchant": "0527 泰山爬山干粮 6人",
   "amount": null,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": null
  },
  {
   "file": "invoices/extra/抵票-北京昀庭餐饮文化管理有限公司_发票金额485.00元.pdf",
   "date": "2026-07-18",
   "merchant": "北京昀庭餐饮文化管理有限公司",
   "amount": 485.0,
-  "kind": "抵票"
+  "kind": "抵票",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/7bd62477-151e-4954-88a6-01b407d7699d756.pdf",
   "date": "2026-05-28",
   "merchant": "上海三快智送科技有限公司",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/84ff0f1a-7b30-492e-8571-ae62d216952f596.pdf",
   "date": "2026-05-28",
   "merchant": "泰安市泰山区梦梓阳饮品销售中心（个体工商户",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/付款截图-0527午饭补给.PNG",
   "date": null,
   "merchant": "0527午饭补给",
   "amount": null,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/0527 咖啡3人 2.pdf",
   "date": "2026-05-28",
   "merchant": "济南市历城区茶本食品店（个体工商户",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/0527 咖啡3人.pdf",
   "date": "2026-05-28",
   "merchant": "上海三快智送科技有限公司",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/0526 爬山装备 1.pdf",
   "date": "2026-05-28",
   "merchant": "上海三快智送科技有限公司",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/0526 爬山装备 2.pdf",
   "date": "2026-05-30",
   "merchant": "济南顾得赛商贸有限公司",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/0526 爬山装备 3.pdf",
   "date": "2026-05-30",
   "merchant": "济南顾得赛商贸有限公司",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/0526 爬山装备4.pdf",
   "date": "2026-05-28",
   "merchant": "上海三快智送科技有限公司",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/付款截图-0527 爬山干粮.PNG",
   "date": null,
   "merchant": "0527 爬山干粮",
   "amount": null,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/dzfp_26372000002509379221_济南市章丘区燕归来燕窝馆（个体工商户）_20260801181809.pdf",
   "date": "2026-05-28",
   "merchant": "济南市章丘区燕归来燕窝馆（个体工商户",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/付款截图-0526 早饭付款凭证.png",
   "date": null,
   "merchant": "0526 早饭付款凭证",
   "amount": null,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/0526 晚饭发票.png",
   "date": null,
   "merchant": "0526 晚饭发票",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/0524 晚饭3人.jpeg",
   "date": null,
   "merchant": "0524 晚饭3人",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/0524 夜宵 3人 2.pdf",
   "date": "2026-05-29",
   "merchant": "观山湖区枝头鲜果水果店（个体工商户",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/0524 夜宵 3人 3.pdf",
   "date": "2026-05-28",
   "merchant": "上海三快智送科技有限公司",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/0526 咖啡 3人.pdf",
   "date": "2026-08-01",
   "merchant": "济南瑞幸咖啡有限公司",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/付款截图-0520 晚饭 3人 付款凭证.jpg",
   "date": null,
   "merchant": "0520 晚饭 3人 付款凭证",
   "amount": null,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/付款截图-0521 早饭 4人 付款凭证.PNG",
   "date": null,
   "merchant": "0521 早饭 4人 付款凭证",
   "amount": null,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/付款截图-0521 午饭 4人 付款凭证.PNG",
   "date": null,
   "merchant": "0521 午饭 4人 付款凭证",
   "amount": null,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/付款截图-0521 夜宵3人 1.jpg",
   "date": null,
   "merchant": "0521 夜宵3人 1",
   "amount": null,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/付款截图-0521 夜宵3人 2.jpg",
   "date": null,
   "merchant": "0521 夜宵3人 2",
   "amount": null,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/付款截图-0522 早饭4人.jpg",
   "date": null,
   "merchant": "0522 早饭4人",
   "amount": null,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/付款截图-0522 晚饭 4人.jpg",
   "date": null,
   "merchant": "0522 晚饭 4人",
   "amount": null,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/0522 晚饭3人.png",
   "date": null,
   "merchant": "0522 晚饭3人",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/付款截图-0522 午饭、水 .jpg",
   "date": null,
   "merchant": "0522 午饭、水",
   "amount": null,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/dzfp_26522000000480381541_贵州黔邺超市有限公司_20260802013105.pdf",
   "date": "2026-05-25",
   "merchant": "贵州黔邺超市有限公司",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/付款截图-0522 堪景行程干粮.PNG",
   "date": null,
   "merchant": "0522 堪景行程干粮",
   "amount": null,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/付款截图-0523 晚饭 4人.PNG",
   "date": null,
   "merchant": "0523 晚饭 4人",
   "amount": null,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/付款截图-0523 午饭 4人.PNG",
   "date": null,
   "merchant": "0523 午饭 4人",
   "amount": null,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/付款截图-阿嬷的情书电影票付款凭证.PNG",
   "date": null,
   "merchant": "阿嬷的情书电影票付款凭证",
   "amount": null,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/抵票-北京睿贝库餐饮服务有限公司_发票金额257.00元.pdf",
   "date": "2026-07-11",
   "merchant": "北京睿贝库餐饮服务有限公司",
   "amount": 257.0,
-  "kind": "抵票"
+  "kind": "抵票",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/付款截图-0523 早饭4人.JPG",
   "date": null,
   "merchant": "0523 早饭4人",
   "amount": null,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/付款截图-0523 午饭 4人.JPG",
   "date": null,
   "merchant": "0523 午饭 4人",
   "amount": null,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/付款截图-0522 堪景行程补给.PNG",
   "date": null,
   "merchant": "0522 堪景行程补给",
   "amount": null,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/抵票-26117000000636225049 1.pdf",
   "date": "2026-07-08",
   "merchant": "北京茵赫餐饮管理有限公司",
   "amount": null,
-  "kind": "抵票"
+  "kind": "抵票",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/付款截图-0525 咖啡3人.PNG",
   "date": null,
   "merchant": "0525 咖啡3人",
   "amount": null,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/付款截图-0524 早饭4人.PNG",
   "date": null,
   "merchant": "0524 早饭4人",
   "amount": null,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/dzfp_26524000000058058986_云岩区乔治咖啡文昌店_20260802013648.pdf",
   "date": "2026-05-30",
   "merchant": "云岩区乔治咖啡文昌店",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/IMG_1541.JPG",
   "date": null,
   "merchant": "IMG",
   "amount": 1541.0,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/IMG_1542.JPG",
   "date": null,
   "merchant": "IMG",
   "amount": 1542.0,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/IMG_1543.JPG",
   "date": null,
   "merchant": "IMG",
   "amount": 1543.0,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/IMG_1544.JPG",
   "date": null,
   "merchant": "IMG",
   "amount": 1544.0,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/IMG_1545.JPG",
   "date": null,
   "merchant": "IMG",
   "amount": 1545.0,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/IMG_1546.JPG",
   "date": null,
   "merchant": "IMG",
   "amount": 1546.0,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/IMG_1550.PNG",
   "date": null,
   "merchant": "IMG",
   "amount": 1550.0,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/MjYzNzcwMDAwMDAzMzQyNDYxOTlfMTc3OTk4NjE1MDAwMA==.pdf",
   "date": null,
   "merchant": "廿⼀影视⽂化传播（上海）有限公司",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/dzfp_26524000000051845731_花溪区孟关牛牛顺鲜牛馆_20260521182036.pdf",
   "date": "2026-05-21",
   "merchant": "dzfp_26524000000051845731_花溪区孟关牛牛顺鲜牛馆_20260521182036",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/dzfp_26524000000057008746_贵阳茶山上餐饮管理有限公司悦然时光分公司_20260722235613.pdf",
   "date": "2026-05-30",
   "merchant": "贵阳茶山上餐饮管理有限公司",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/订单1128148051438183-电子行程单-邱涛.pdf",
   "date": "2026-07-01",
   "merchant": "上海华程西南国际旅行社有限公司",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/订单1128148052403495-电子行程单-周海纳.pdf",
   "date": null,
   "merchant": "订单1128148052403495-电子行程单-周海纳",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/订单1128148054669095-电子普通发票.pdf",
   "date": "2026-07-01",
   "merchant": "上海华程西南国际旅行社有限公司",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/廿一影视文化传播（上海）有限公司发票26522000000788745286.pdf",
   "date": "2026-08-02",
   "merchant": "都匀市沐茗奶茶饮品店",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/IMG_1553.PNG",
   "date": null,
   "merchant": "IMG",
   "amount": 1553.0,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/dzfp_26522000000482897146_贵州凯亚德酒店管理有限公司_20260525144015.pdf",
   "date": "2026-05-25",
   "merchant": "贵州凯亚德酒店管理有限公司",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/廿一影视文化传播（上海）有限公司_20260701174740_26372000003196730326.pdf",
   "date": "2026-07-01",
   "merchant": "廿一影视文化传播（上海）有限公司_20260701174740_26372000003196730326",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/电子发票-2cu3h12000t2w2m2h9111.pdf",
   "date": "2026-07-08",
   "merchant": "电子发票-2cu3h12000t2w2m2h9111",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/订单1128148807874407-电子行程单-赵馨怡.pdf",
   "date": null,
   "merchant": "订单1128148807874407-电子行程单-赵馨怡",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/付款截图-0524 堪景咖啡3人.PNG",
   "date": null,
   "merchant": "0524 堪景咖啡3人",
   "amount": null,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/付款截图-0524 堪景咖啡3人2 .PNG",
   "date": null,
   "merchant": "0524 堪景咖啡3人2",
   "amount": null,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/抵票-北京象鲜科技有限公司_发票金额77.47元.pdf",
   "date": "2026-08-01",
   "merchant": "北京象鲜科技有限公司",
   "amount": 77.47,
-  "kind": "抵票"
+  "kind": "抵票",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/抵票-dzfp_26114000000037123126_北京天恒常湘餐饮有限公司_20260519151818.pdf",
   "date": "2026-05-19",
   "merchant": "北京天恒常湘餐饮有限公司",
   "amount": null,
-  "kind": "抵票"
+  "kind": "抵票",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/抵票-北京庆春朴门餐饮有限公司_发票金额471.00元.pdf",
   "date": "2026-07-15",
   "merchant": "北京庆春朴门餐饮有限公司",
   "amount": 471.0,
-  "kind": "抵票"
+  "kind": "抵票",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/抵票-26112000002979155266-廿一影视文化传播（上海）有限公司.pdf",
   "date": "2026-07-19",
   "merchant": "北京艾恰餐饮服务有限公司",
   "amount": null,
-  "kind": "抵票"
+  "kind": "抵票",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/抵票-dzfp_26112000002815373431_廿一影视文化传播（上海）有限公司_20260802025515.pdf",
   "date": "2026-07-08",
   "merchant": "北京帅巢一九一零餐饮有限公司",
   "amount": null,
-  "kind": "抵票"
+  "kind": "抵票",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/58725ef1-578e-47a3-9e09-42ac68949b99756.pdf",
   "date": "2026-05-28",
   "merchant": "上海三快智送科技有限公司",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/付款截图-lx-sh-hk-431.jpg",
   "date": null,
   "merchant": "lx-sh-hk",
   "amount": 431.0,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": null
  },
  {
   "file": "invoices/extra/付款截图-lx-sh-asia-389.jpg",
   "date": null,
   "merchant": "lx-sh-asia",
   "amount": 389.0,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "shanghai"
  },
  {
   "file": "invoices/extra/电子发票-2cu1212000t2w1vlw5269 1.pdf",
   "date": "2026-07-08",
   "merchant": "电子发票-2cu1212000t2w1vlw5269 1",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": "shanghai"
  },
  {
   "file": "invoices/extra/电子发票-2cu1512000t2w1ycq963B 1.pdf",
   "date": "2026-07-08",
   "merchant": "电子发票-2cu1512000t2w1ycq963B 1",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": "shanghai"
  },
  {
   "file": "invoices/extra/滴滴出行行程报销单(1).pdf",
   "date": null,
   "merchant": "滴滴出行行程报销单",
   "amount": 1.0,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": "shanghai"
  },
  {
   "file": "invoices/extra/滴滴出行行程报销单(2).pdf",
   "date": null,
   "merchant": "滴滴出行行程报销单",
   "amount": 2.0,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": "shanghai"
  },
  {
   "file": "invoices/extra/滴滴电子发票(1).pdf",
   "date": "2026-08-02",
   "merchant": "上海滴滴畅行科技有限公司",
   "amount": 1.0,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": "shanghai"
  },
  {
   "file": "invoices/extra/滴滴电子发票(2).pdf",
   "date": "2026-08-02",
   "merchant": "上海滴滴畅行科技有限公司",
   "amount": 2.0,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": "shanghai"
  },
  {
   "file": "invoices/extra/付款截图-滴滴出行行程报销单.pdf",
   "date": null,
   "merchant": "滴滴出行行程报销单",
   "amount": null,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "shanghai"
  },
  {
   "file": "invoices/extra/滴滴出行行程报销单(3）.pdf",
   "date": null,
   "merchant": "滴滴出行行程报销单",
   "amount": 3.0,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": "shanghai"
  },
  {
   "file": "invoices/extra/滴滴出行行程报销单(4）.pdf",
   "date": null,
   "merchant": "滴滴出行行程报销单",
   "amount": 4.0,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": "shanghai"
  },
  {
   "file": "invoices/extra/滴滴电子发票(3.pdf",
   "date": "2026-08-02",
   "merchant": "上海滴滴畅行科技有限公司",
   "amount": 3.0,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": "shanghai"
  },
  {
   "file": "invoices/extra/滴滴电子发票(4）.pdf",
   "date": "2026-08-02",
   "merchant": "上海滴滴畅行科技有限公司",
   "amount": 4.0,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": "shanghai"
  },
  {
   "file": "invoices/extra/滴滴出行行程报销单 2.pdf",
   "date": null,
   "merchant": "滴滴出行行程报销单 2",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": "shanghai"
  },
  {
   "file": "invoices/extra/滴滴电子发票.pdf",
   "date": "2026-08-02",
   "merchant": "杭州滴滴出行科技有限公司",
   "amount": 321.2,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": "shanghai"
  },
  {
   "file": "invoices/extra/付款截图-滴滴出行行程报销单 3.pdf",
   "date": null,
   "merchant": "滴滴出行行程报销单 3",
   "amount": null,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "shanghai"
  },
  {
   "file": "invoices/extra/滴滴出行行程报销单 4.pdf",
   "date": null,
   "merchant": "滴滴出行行程报销单 4",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": "shanghai"
  },
  {
   "file": "invoices/extra/滴滴电子发票 1.pdf",
   "date": "2026-08-02",
   "merchant": "杭州滴滴出行科技有限公司",
   "amount": 56.9,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": "shanghai"
  },
  {
   "file": "invoices/extra/滴滴出行行程报销单A.pdf",
   "date": null,
   "merchant": "滴滴出行行程报销单A",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": "shanghai"
  },
  {
   "file": "invoices/extra/滴滴电子发票A.pdf",
   "date": "2026-07-08",
   "merchant": "上海滴滴畅行科技有限公司",
   "amount": 82.1,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": "shanghai"
  },
  {
   "file": "invoices/extra/付款截图-酒店水单（订单尾号7071）.pdf",
   "date": null,
   "merchant": "预订服务由携程旗下上海赫程国际旅行社有限公司",
   "amount": null,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "shanghai"
  },
  {
   "file": "invoices/extra/付款截图-酒店水单（订单尾号5790）.pdf",
   "date": null,
   "merchant": "预订服务由携程旗下上海赫程国际旅行社有限公司",
   "amount": null,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "shanghai"
  },
  {
   "file": "invoices/extra/杭州深圳，导演机票.pdf",
   "date": "2026-07-01",
   "merchant": "上海华程西南国际旅行社有限公司",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": "shanghai"
  },
  {
   "file": "invoices/extra/杭州北京水素机票.pdf",
   "date": null,
   "merchant": "杭州北京水素机票",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": "shanghai"
  },
  {
   "file": "invoices/extra/付款截图-IMG_1878.PNG",
   "date": null,
   "merchant": "IMG",
   "amount": 1878.0,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "shanghai"
  },
  {
   "file": "invoices/extra/付款截图-0611 上海电影节咖啡 支付凭证.PNG",
   "date": null,
   "merchant": "0611 上海电影节咖啡 支付凭证",
   "amount": null,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "shanghai"
  },
  {
   "file": "invoices/extra/抵票-订单1128147299873063-电子普通发票.pdf",
   "date": "2026-08-02",
   "merchant": "成都携程旅行社有限公司",
   "amount": null,
-  "kind": "抵票"
+  "kind": "抵票",
+  "sheet": "shanghai"
  },
  {
   "file": "invoices/extra/抵票-26112000002831203711-廿一影视文化传播（上海）有限公司 1.pdf",
   "date": "2026-07-09",
   "merchant": "北京宁布餐饮管理有限公司",
   "amount": null,
-  "kind": "抵票"
+  "kind": "抵票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/付款截图-0612 晚饭150.PNG",
   "date": null,
   "merchant": "0612 晚饭150",
   "amount": null,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "shanghai"
  },
  {
   "file": "invoices/extra/付款截图-上海电影节奶茶59.9.PNG",
   "date": null,
   "merchant": "上海电影节奶茶",
   "amount": 59.9,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "shanghai"
  },
  {
   "file": "invoices/extra/0614 午饭 3人 330.pdf",
   "date": "2026-06-14",
   "merchant": "上海沃歌斯餐饮有限公司",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": "shanghai"
  },
  {
   "file": "invoices/extra/0616 午饭3人353.pdf",
   "date": "2026-06-16",
   "merchant": "上海沃歌斯餐饮有限公司",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": "shanghai"
  },
  {
   "file": "invoices/extra/上海三快智送科技有限公司_发票金额49.80元.pdf",
   "date": "2026-08-02",
   "merchant": "上海三快智送科技有限公司",
   "amount": 49.8,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": "shanghai"
  },
  {
   "file": "invoices/extra/dzfp_26312000003826610971_上海佳品客餐饮服务有限公司_20260802041816.pdf",
   "date": "2026-06-17",
   "merchant": "上海佳品客餐饮服务有限公司",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": "shanghai"
  },
  {
   "file": "invoices/extra/上海电影节面包121.jpg",
   "date": null,
   "merchant": "上海电影节面包121",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": "shanghai"
  },
  {
   "file": "invoices/extra/付款截图-0617午饭447.PNG",
   "date": null,
   "merchant": "0617午饭447",
   "amount": null,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "shanghai"
  },
  {
   "file": "invoices/extra/付款截图-0617午饭90.PNG",
   "date": null,
   "merchant": "0617午饭90",
   "amount": null,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "shanghai"
  },
  {
   "file": "invoices/extra/付款截图-0617 开会咖啡.PNG",
   "date": null,
   "merchant": "0617 开会咖啡",
   "amount": null,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "shanghai"
  },
  {
   "file": "invoices/extra/付款截图-0622杭州堪景午饭32.5.PNG",
   "date": null,
   "merchant": "0622杭州堪景午饭",
   "amount": 32.5,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "shanghai"
  },
  {
   "file": "invoices/extra/付款截图-0622杭州堪景午饭46.5.PNG",
   "date": null,
   "merchant": "0622杭州堪景午饭",
   "amount": 46.5,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "shanghai"
  },
  {
   "file": "invoices/extra/付款截图-0621 杭州堪景夜宵57.6.PNG",
   "date": null,
   "merchant": "0621 杭州堪景夜宵",
   "amount": 57.6,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "shanghai"
  },
  {
   "file": "invoices/extra/付款截图-0615 药房 26.96.PNG",
   "date": null,
   "merchant": "0615 药房",
   "amount": 26.96,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "shanghai"
  },
  {
   "file": "invoices/extra/付款截图-0621 午饭598.PNG",
   "date": null,
   "merchant": "0621 午饭598",
   "amount": null,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "shanghai"
  },
  {
   "file": "invoices/extra/付款截图-0619 杭州堪景晚饭3人538.PNG",
   "date": null,
   "merchant": "0619 杭州堪景晚饭3人538",
   "amount": null,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "shanghai"
  },
  {
   "file": "invoices/extra/付款截图-0620 杭州堪景门票3人.PNG",
   "date": null,
   "merchant": "0620 杭州堪景门票3人",
   "amount": null,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "shanghai"
  },
  {
   "file": "invoices/extra/付款截图-0622 杭州堪景过路费.PNG",
   "date": null,
   "merchant": "0622 杭州堪景过路费",
   "amount": null,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "shanghai"
  },
  {
   "file": "invoices/extra/0616 上海电影节晚饭 3人2.PNG",
   "date": null,
   "merchant": "0616 上海电影节晚饭 3人2",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/付款截图-0616 上海电影节晚饭 3人.PNG",
   "date": null,
   "merchant": "0616 上海电影节晚饭 3人",
   "amount": null,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "shanghai"
  },
  {
   "file": "invoices/extra/付款截图-0615上海电影节午饭389.PNG",
   "date": null,
   "merchant": "0615上海电影节午饭389",
   "amount": null,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "shanghai"
  },
  {
   "file": "invoices/extra/付款截图-0614 上海电影节夜宵18.7.PNG",
   "date": null,
   "merchant": "0614 上海电影节夜宵",
   "amount": 18.7,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "shanghai"
  },
  {
   "file": "invoices/extra/付款截图-0614 上海电影节晚饭498.jpg",
   "date": null,
   "merchant": "0614 上海电影节晚饭498",
   "amount": null,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "shanghai"
  },
  {
   "file": "invoices/extra/付款截图-0613 上海电影节咖啡 33.PNG",
   "date": null,
   "merchant": "0613 上海电影节咖啡 33",
   "amount": null,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "shanghai"
  },
  {
   "file": "invoices/extra/抵票-发票68.12.pdf",
   "date": "2026-08-02",
   "merchant": "北京盒马网络科技有限公司",
   "amount": 68.12,
-  "kind": "抵票"
+  "kind": "抵票",
+  "sheet": "shanghai"
  },
  {
   "file": "invoices/extra/抵票-发票506.1.pdf",
   "date": "2026-08-02",
   "merchant": "北京盒马网络科技有限公司",
   "amount": 506.1,
-  "kind": "抵票"
+  "kind": "抵票",
+  "sheet": "shanghai"
  },
  {
   "file": "invoices/extra/抵票-发票579.46.pdf",
   "date": "2026-08-02",
   "merchant": "北京盒马网络科技有限公司",
   "amount": 579.46,
-  "kind": "抵票"
+  "kind": "抵票",
+  "sheet": "shanghai"
  },
  {
   "file": "invoices/extra/抵票-携程酒店订单电子发票（订单尾号2283）.pdf",
   "date": "2026-07-28",
   "merchant": "上海赫程国际旅行社有限公司",
   "amount": null,
-  "kind": "抵票"
+  "kind": "抵票",
+  "sheet": "shanghai"
  },
  {
   "file": "invoices/extra/住宿费抵票664.pdf",
   "date": "2026-07-26",
   "merchant": "山西豪庭酒店管理有限公司",
   "amount": null,
-  "kind": "抵票"
+  "kind": "抵票",
+  "sheet": "shanghai"
  },
  {
   "file": "invoices/extra/抵票-发票25.png",
   "date": null,
   "merchant": "发票25",
   "amount": null,
-  "kind": "抵票"
+  "kind": "抵票",
+  "sheet": "shanghai"
  },
  {
   "file": "invoices/extra/付款截图-咖啡集合109.5.PNG",
   "date": null,
   "merchant": "咖啡集合",
   "amount": 109.5,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "shanghai"
  },
  {
   "file": "invoices/extra/抵票-滴滴电子发票46.9.pdf",
   "date": "2026-08-02",
   "merchant": "北京滴滴出行科技有限公司",
   "amount": 46.9,
-  "kind": "抵票"
+  "kind": "抵票",
+  "sheet": "shanghai"
  },
  {
   "file": "invoices/extra/抵票-49.56.PNG",
   "date": null,
   "merchant": "抵票-49.56",
   "amount": 49.56,
-  "kind": "抵票"
+  "kind": "抵票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/付款截图-40.PNG",
   "date": null,
   "merchant": "40",
   "amount": 40.0,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "shanghai"
  },
  {
   "file": "invoices/extra/抵票-26337000000577079618.pdf",
   "date": "2026-07-08",
   "merchant": "杭州茵赫餐饮管理有限公司",
   "amount": null,
-  "kind": "抵票"
+  "kind": "抵票",
+  "sheet": "shanghai"
  },
  {
   "file": "invoices/extra/滴滴出行行程报销单 6.pdf",
   "date": null,
   "merchant": "滴滴出行行程报销单 6",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/滴滴电子发票 3.pdf",
   "date": "2026-08-02",
   "merchant": "北京滴滴出行科技有限公司",
   "amount": 150.4,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/抵票-26149126468002917603-电子发票.pdf",
   "date": "2026-07-26",
   "merchant": "26149126468002917603-电子发票",
   "amount": null,
-  "kind": "抵票"
+  "kind": "抵票",
+  "sheet": "shanghai"
  },
  {
   "file": "invoices/extra/付款截图-IMG_1913.PNG",
   "date": null,
   "merchant": "IMG",
   "amount": 1913.0,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": null
  },
  {
   "file": "invoices/extra/付款截图-IMG_1914.PNG",
   "date": null,
   "merchant": "IMG",
   "amount": 1914.0,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": null
  },
  {
   "file": "invoices/extra/【聚的出租车-23.72元-1个行程】高德打车电子发票.pdf",
   "date": "2026-08-02",
   "merchant": "天津鞍马出行科技有限公司",
   "amount": 23.72,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/【聚的出租车-23.72元-1个行程】高德打车电子行程单.pdf",
   "date": null,
   "merchant": "【聚的出租车-元-1个行程】高德打车电子行程单",
   "amount": 23.72,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": "kanjing"
  },
  {
   "file": "invoices/extra/【享道出行-45.53元-1个行程】高德打车电子发票.pdf",
   "date": "2026-08-02",
   "merchant": "享道出行（上海）科技股份有限公司",
   "amount": 45.53,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": "shanghai"
  },
  {
   "file": "invoices/extra/【享道出行-45.53元-1个行程】高德打车电子行程单.pdf",
   "date": null,
   "merchant": "【享道出行-元-1个行程】高德打车电子行程单",
   "amount": 45.53,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": "shanghai"
  },
  {
   "file": "invoices/extra/付款截图-IMG_1916.PNG",
   "date": null,
   "merchant": "IMG",
   "amount": 1916.0,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "shanghai"
  },
  {
   "file": "invoices/extra/滴滴出行行程报销单 上海机场.pdf",
   "date": null,
   "merchant": "滴滴出行行程报销单 上海机场",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": "shanghai"
  },
  {
   "file": "invoices/extra/滴滴电子发票 上海机场.pdf",
   "date": "2026-08-02",
   "merchant": "北京滴滴出行科技有限公司",
   "amount": 158.1,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": "shanghai"
  },
  {
   "file": "invoices/extra/2026-08-09_蕉下户外驱蚊器+3支驱蚊液（堪景户外用）_付款截图_实付98.88.png",
   "date": "2026-08-09",
   "merchant": "蕉下户外驱蚊器+3支驱蚊液（堪景户外用）_付款截图_实付",
   "amount": 98.88,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "hz08"
  },
  {
   "file": "invoices/extra/2026-08-04_青年电影周晚饭，2人_实付250.pdf",
   "date": "2026-08-04",
   "merchant": "石家庄贵东餐饮管理有限公司",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": "yff"
  },
  {
   "file": "invoices/extra/2026-08-04_水素高铁往返，北京-石家庄_实付0-1.pdf",
   "date": "2026-08-04",
   "merchant": "水素高铁往返，北京-石家庄_实付0",
   "amount": 1.0,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": "yff"
  },
  {
   "file": "invoices/extra/2026-08-04_水素高铁往返，北京-石家庄_实付0-2.pdf",
   "date": "2026-08-04",
   "merchant": "水素高铁往返，北京-石家庄_实付0",
   "amount": 2.0,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": "yff"
  },
  {
   "file": "invoices/extra/2026-08-08_往返高铁站+往返青年电影周颁奖打车_实付196.7-1.pdf",
   "date": "2026-08-08",
   "merchant": "往返高铁站+往返青年电影周颁奖打车_实付",
   "amount": 196.7,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": "yff"
  },
  {
   "file": "invoices/extra/2026-08-08_往返高铁站+往返青年电影周颁奖打车_实付196.7-2.pdf",
   "date": "2026-08-08",
   "merchant": "往返高铁站+往返青年电影周颁奖打车_实付",
   "amount": 196.7,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": "yff"
  },
  {
   "file": "invoices/extra/2026-08-05_青年电影周路演晚饭_付款截图_实付86.5-1.png",
   "date": "2026-08-05",
   "merchant": "青年电影周路演晚饭_付款截图_实付",
   "amount": 86.5,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": null
  },
  {
   "file": "invoices/extra/2026-08-05_青年电影周路演晚饭_付款截图_实付86.5-2.png",
   "date": "2026-08-05",
   "merchant": "青年电影周路演晚饭_付款截图_实付",
   "amount": 86.5,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": null
  },
  {
   "file": "invoices/extra/2026-08-10_堪景酒店住宿两晚_付款截图_1158.10.png",
   "date": "2026-08-10",
   "merchant": "堪景酒店住宿两晚_付款截图",
   "amount": 1158.1,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "hz08"
  },
  {
   "file": "invoices/extra/2026-08-10_堪景晚饭3人_付款截图_126.94.png",
   "date": "2026-08-10",
   "merchant": "堪景晚饭3人_付款截图",
   "amount": 126.94,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "hz08"
  },
  {
   "file": "invoices/extra/2026-08-10_堪景补给水湿巾电解质水_付款截图_80.41.png",
   "date": "2026-08-10",
   "merchant": "堪景补给水湿巾电解质水_付款截图",
   "amount": 80.41,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "hz08"
  },
  {
   "file": "invoices/extra/2026-08-04_青年电影周路演夜宵、水_实付46.37.pdf",
   "date": "2026-08-04",
   "merchant": "青年电影周路演夜宵、水_实付",
   "amount": 46.37,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/2026-08-05_青年电影周路演早饭+咖啡_2人_实付47.1.pdf",
   "date": "2026-08-05",
   "merchant": "青年电影周路演早饭+咖啡_2人_实付",
   "amount": 47.1,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/2026-08-05_青年电影周路演晚饭2人_抵票_实付86.5.pdf",
   "date": "2026-08-05",
   "merchant": "青年电影周路演晚饭2人_抵票_实付",
   "amount": 86.5,
-  "kind": "抵票"
+  "kind": "抵票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/2026-08-10_8_10_水素高铁上午饭_实付30.pdf",
   "date": "2026-08-10",
   "merchant": "北京京铁列车服务有限公司",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/2026-08-11_堪景租车含保险_付款截图_387.90.png",
   "date": "2026-08-11",
   "merchant": "堪景租车含保险_付款截图",
   "amount": 387.9,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "hz08"
  },
  {
   "file": "invoices/extra/2026-08-10_堪景酒店退款17元_付款截图_17.00.png",
   "date": "2026-08-10",
   "merchant": "堪景酒店退款17元_付款截图",
   "amount": 17.0,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "hz08"
  },
  {
   "file": "invoices/extra/2026-08-11_8_11_堪景晚饭_3人_实付442.pdf",
   "date": "2026-08-11",
   "merchant": "杭州市西湖区大柚作为餐饮店（个体工商户",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/2026-08-12_堪景咖啡_付款截图_30.52.png",
   "date": "2026-08-12",
   "merchant": "堪景咖啡_付款截图",
   "amount": 30.52,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "hz08"
  },
  {
   "file": "invoices/extra/2026-08-12_堪景酒店续住两晚2间_付款截图_1236.10.png",
   "date": "2026-08-12",
   "merchant": "堪景酒店续住两晚2间_付款截图",
   "amount": 1236.1,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "hz08"
  },
  {
   "file": "invoices/extra/2026-08-16_堪景咖啡两杯_付款截图_38.60.png",
   "date": "2026-08-16",
   "merchant": "堪景咖啡两杯_付款截图",
   "amount": 38.6,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "hz08"
  },
  {
   "file": "invoices/extra/2026-08-15_堪景晚饭3人_付款截图_132.83.png",
   "date": "2026-08-15",
   "merchant": "堪景晚饭3人_付款截图",
   "amount": 132.83,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "hz08"
  },
  {
   "file": "invoices/extra/2026-08-16_堪景加油_付款截图_305.91.png",
   "date": "2026-08-16",
   "merchant": "堪景加油_付款截图",
   "amount": 305.91,
-  "kind": "付款截图"
+  "kind": "付款截图",
+  "sheet": "hz08"
  },
  {
   "file": "invoices/extra/2026-06-17_0617_上海电影节午饭_3人_实付537.pdf",
   "date": "2026-06-17",
   "merchant": "上海奥磨稼餐饮管理有限公司",
   "amount": null,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  },
  {
   "file": "invoices/extra/31.23.pdf",
   "date": "2026-08-12",
   "merchant": "31.23",
   "amount": 31.23,
-  "kind": "发票"
+  "kind": "发票",
+  "sheet": null
  }
 ];

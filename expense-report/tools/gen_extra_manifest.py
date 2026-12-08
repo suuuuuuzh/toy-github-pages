@@ -2,6 +2,10 @@
 # 重建 invoices-extra.js：扫描 invoices/extra/ 里的所有文件，
 # 已有条目原样保留（文件还在的话），新文件按文件名/PDF内容猜出 商户/金额/日期/类型 后追加。
 # 由 GitHub Actions 在有人往 invoices/extra/ 上传文件后自动运行，也可本地手动跑。
+# 按报销单分库：每条带 "sheet"（报销单 slug），页面只显示本表 + 未分配（sheet 为 null）的票。
+#   · 新上传的在 invoices/extra/<slug>/ 子文件夹里，sheet = 子文件夹名
+#   · 早期平铺在 invoices/extra/ 下的，归属记在 invoices/extra-sheets.json（{"路径": "slug"}），
+#     页面上挂票时会自动补进去；没记的就是未分配
 import hashlib
 import json
 import os
@@ -11,6 +15,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)  # expense-report/
 EXTRA_DIR = os.path.join(ROOT, "invoices", "extra")
 MANIFEST = os.path.join(ROOT, "invoices-extra.js")
+SHEET_MAP = os.path.join(ROOT, "invoices", "extra-sheets.json")
 EXTS = (".pdf", ".png", ".jpg", ".jpeg", ".ofd")
 
 try:
@@ -77,41 +82,73 @@ def meta_from_pdf(path):
     return amount, date, seller
 
 
+def load_sheet_map():
+    if not os.path.exists(SHEET_MAP):
+        return {}
+    try:
+        return json.load(open(SHEET_MAP, encoding="utf-8"))
+    except ValueError:
+        return {}
+
+
+def sheet_of(rel, sheet_map):
+    parts = rel.split("/")  # invoices/extra/<slug>/file 或 invoices/extra/file
+    if len(parts) >= 4:
+        return parts[2]
+    return sheet_map.get(rel) or None
+
+
 def main():
+    sheet_map = load_sheet_map()
     existing = parse_existing()
     kept = [e for e in existing if os.path.exists(os.path.join(ROOT, e["file"]))]
+    for e in kept:
+        e["sheet"] = sheet_of(e["file"], sheet_map)
     known_files = {e["file"] for e in kept}
-    known_md5 = {md5(os.path.join(ROOT, e["file"])) for e in kept}
+    # 同一张报销单里重复传的同一个文件跳过；不同报销单各自保留
+    known_md5 = {(e["sheet"], md5(os.path.join(ROOT, e["file"]))) for e in kept}
+    any_md5 = {h for _, h in known_md5}
+
+    found = []
+    for dirpath, dirnames, filenames in os.walk(EXTRA_DIR):
+        dirnames.sort()
+        for fn in sorted(filenames):
+            if fn.lower().endswith(EXTS):
+                full = os.path.join(dirpath, fn)
+                found.append((full, "invoices/" + os.path.relpath(full, os.path.join(ROOT, "invoices")).replace(os.sep, "/")))
 
     new_entries = []
-    for fn in sorted(os.listdir(EXTRA_DIR)):
-        if not fn.lower().endswith(EXTS):
-            continue
-        rel = "invoices/extra/" + fn
+    for full, rel in found:
         if rel in known_files:
             continue
-        h = md5(os.path.join(EXTRA_DIR, fn))
-        if h in known_md5:  # 同一张票换个名字重复传了，跳过
+        sheet = sheet_of(rel, sheet_map)
+        h = (sheet, md5(full))
+        # 同一张票换个名字重复传了，跳过；没归属的副本只要库里任何地方已有就跳过
+        if h in known_md5 or (sheet is None and h[1] in any_md5):
             continue
         known_md5.add(h)
+        any_md5.add(h[1])
+        fn = os.path.basename(full)
         stem = fn.rsplit(".", 1)[0]
         amount, date, kind, merchant = meta_from_filename(stem)
         if fn.lower().endswith(".pdf") and (amount is None or date is None):
-            p_amount, p_date, p_seller = meta_from_pdf(os.path.join(EXTRA_DIR, fn))
+            p_amount, p_date, p_seller = meta_from_pdf(full)
             amount = amount if amount is not None else p_amount
             date = date or p_date
             if p_seller:
                 merchant = p_seller
-        new_entries.append({"file": rel, "date": date, "merchant": merchant, "amount": amount, "kind": kind})
+        new_entries.append({"file": rel, "date": date, "merchant": merchant, "amount": amount, "kind": kind, "sheet": sheet})
 
     manifest = kept + new_entries
     out = (
-        "// 追加发票库（两份报销单共用）：用户分批上传的发票，先托管在这，页面里「＋挂发票」可选\n"
-        "// 本文件由 tools/gen_extra_manifest.py 自动生成：往 invoices/extra/ 传文件后 GitHub Actions 会自动更新它。\n"
+        "// 追加发票库（按报销单分库）：用户分批上传的发票，每条的 sheet = 所属报销单 slug，null = 未分配。\n"
+        "// 页面「＋挂发票」只列本表 + 未分配的票。\n"
+        "// 本文件由 tools/gen_extra_manifest.py 自动生成：往 invoices/extra/ 传文件或改 invoices/extra-sheets.json 后 GitHub Actions 会自动更新它。\n"
         "const invoiceListExtra = " + json.dumps(manifest, ensure_ascii=False, indent=1) + ";\n"
     )
     open(MANIFEST, "w", encoding="utf-8").write(out)
-    print(f"kept {len(kept)}, added {len(new_entries)}, removed {len(existing) - len(kept)} -> total {len(manifest)}")
+    assigned = sum(1 for e in manifest if e.get("sheet"))
+    print(f"kept {len(kept)}, added {len(new_entries)}, removed {len(existing) - len(kept)} -> total {len(manifest)} (assigned {assigned}, unassigned {len(manifest) - assigned})")
 
 
 if __name__ == "__main__":

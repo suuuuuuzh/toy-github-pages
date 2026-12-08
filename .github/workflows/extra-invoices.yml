@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - "expense-report/invoices/extra/**"
+      - "expense-report/invoices/extra-sheets.json"
       - "supernova/invoices/extra/**"
   workflow_dispatch:
 

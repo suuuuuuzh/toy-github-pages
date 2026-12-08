@@ -5,13 +5,19 @@
 const fmt = (n) =>
   Number(n || 0).toLocaleString("zh-CN", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 
-// 追加发票库（invoices-extra.js，两份报销单共用）：并进本页的发票列表，挂发票弹窗里就能选到。
-// 一键下载的 zip 是预先打包好的，只含本单原有发票，数量单独记下。
+// 追加发票库（invoices-extra.js，按报销单分库）：只把本表的 + 未分配的并进本页发票列表，
+// 别的报销单传的票不会出现在这里。一键下载的 zip 是预先打包好的，只含本单原有发票，数量单独记下。
 let baseInvoiceCount = typeof invoiceList !== "undefined" ? invoiceList.length : 0;
 if (typeof invoiceListExtra !== "undefined" && typeof invoiceList !== "undefined") {
+  const mySheet = currentSheetSlug();
   invoiceListExtra.forEach((v) => {
-    if (!invoiceList.some((x) => x.file === v.file)) invoiceList.push(v);
+    if (v.sheet && v.sheet !== mySheet) return;
+    if (!invoiceList.some((x) => x.file === v.file)) invoiceList.push(Object.assign({ sheet: null }, v));
   });
+}
+// 未分配的旧票（各表都能看到，在哪张表挂上就归到哪张表）
+function isUnassignedInvoice(v) {
+  return !!v && "sheet" in v && !v.sheet;
 }
 
 const esc = (s) =>
@@ -298,6 +304,7 @@ function attachInvoice(itemId, file) {
   map[itemId] = map[itemId] || [];
   if (!map[itemId].includes(file)) map[itemId].push(file);
   saveAttach(map);
+  if (typeof queueSheetClaim === "function") queueSheetClaim([file]);
 }
 function detachInvoice(itemId, file) {
   // 先从本地人工挂载里移除
@@ -1104,7 +1111,7 @@ function openInvoicePicker(itemId) {
           });
           // 立刻挂上并加入后台队列，不用等上传完成
           const names = enqueueLibraryUpload(renamed, kind, itemId);
-          names.forEach((name) => already.add("invoices/extra/" + name));
+          names.forEach((name) => already.add((typeof sheetLibDir === "function" ? sheetLibDir() : "invoices/extra") + "/" + name));
           hint.textContent = `已挂上 ${names.length} 个${kindLabel} ✓ 文件在后台排队上传（进度见表格上方蓝色状态行），可以继续操作。`;
           draw();
           renderFilterBar();
@@ -1150,11 +1157,14 @@ function openInvoicePicker(itemId) {
     const q = search.value.trim().toLowerCase();
     const rows = library
       .slice()
-      // 金额吻合的排最前，其次按日期
+      // 金额吻合的排最前，其次本表的排在未分配的前面，再按日期
       .sort((a, b) => {
         const am = Math.abs((a.amount || 0) - item.amount) < 0.01 ? 0 : 1;
         const bm = Math.abs((b.amount || 0) - item.amount) < 0.01 ? 0 : 1;
         if (am !== bm) return am - bm;
+        const au = isUnassignedInvoice(a) ? 1 : 0;
+        const bu = isUnassignedInvoice(b) ? 1 : 0;
+        if (au !== bu) return au - bu;
         return (a.date || "").localeCompare(b.date || "");
       })
       .filter((v) => {
@@ -1164,7 +1174,9 @@ function openInvoicePicker(itemId) {
     listBox.innerHTML = rows
       .map((v) => {
         const on = already.has(v.file);
-        const near = Math.abs((v.amount || 0) - item.amount) < 0.01 ? ' <span class="pick-near">金额吻合</span>' : "";
+        const near =
+          (Math.abs((v.amount || 0) - item.amount) < 0.01 ? ' <span class="pick-near">金额吻合</span>' : "") +
+          (isUnassignedInvoice(v) ? ' <span class="pick-unassigned" title="早期上传、还没归到任何报销单；挂上后就归到这张表">未分配</span>' : "");
         return `<div class="pick-row">
           <div class="pick-info"><b>${esc(v.merchant || "发票")}</b>${near}<br><span class="muted">${esc(v.date || "")} · ${esc(v.kind || "")} · ${v.amount != null ? "¥" + fmt(v.amount) : "金额见文件"}</span></div>
           <a class="btn" href="${esc(invoiceHref(v.file))}" download target="_blank" rel="noopener">看</a>
@@ -1277,14 +1289,14 @@ function renderInvoiceList() {
       <tr>
         <td>${esc(v.date || "-")}</td>
         <td>${esc(v.merchant || "-")}</td>
-        <td>${esc(v.kind || "-")}</td>
+        <td>${esc(v.kind || "-")}${isUnassignedInvoice(v) ? ' <span class="pick-unassigned">未分配</span>' : ""}</td>
         <td class="amount-cell">${v.amount != null ? fmt(v.amount) : "-"}</td>
         <td><a class="btn inv-list-link" href="${esc(v.file)}" download target="_blank" rel="noopener">下载</a></td>
       </tr>`
     )
     .join("");
   box.innerHTML = `
-    <h2>发票清单（已托管 ${invoiceList.length} 张）</h2>
+    <h2>发票清单（本表 ${invoiceList.filter((v) => !isUnassignedInvoice(v)).length} 张${invoiceList.some(isUnassignedInvoice) ? " · 未分配 " + invoiceList.filter(isUnassignedInvoice).length + " 张" : ""}）</h2>
     <p class="muted" style="margin-top:-6px;font-size:13px;">这些发票已上传到网页、可直接下载。上表未自动挂上的（酒店分晚、美团餐费等），可对照日期/商户/金额人工匹配。</p>
     <div style="overflow-x:auto"><table>
       <thead><tr><th>日期</th><th>商户</th><th>类型</th><th>金额（元）</th><th>操作</th></tr></thead>

@@ -6,6 +6,21 @@ const GH_REPO = typeof siteConfig !== "undefined" ? siteConfig.ghRepo : "suuuuuu
 const GH_DIR = typeof siteConfig !== "undefined" ? siteConfig.ghDir : "expense-report/invoices/extra";
 const GH_TOKEN_KEY = "gh-upload-token";
 const LIB_DIR = typeof siteConfig !== "undefined" ? siteConfig.invoiceDir : "invoices/extra";
+// 按报销单分库：在哪张表上传，就存进 invoices/extra/<报销单slug>/，只在那张表里出现。
+// 早期平铺在 invoices/extra/ 下的票，归属记在 invoices/extra-sheets.json；没记的算「未分配」，各表都能看到。
+const SHEET_MAP_PATH = GH_DIR.replace(/\/[^/]+$/, "") + "/extra-sheets.json";
+function uploadSheetSlug() {
+  const s = typeof currentSheetSlug === "function" ? currentSheetSlug() : "";
+  return /^[\w-]+$/.test(s || "") && s !== "index" ? s : "";
+}
+function sheetLibDir() {
+  const s = uploadSheetSlug();
+  return s ? LIB_DIR + "/" + s : LIB_DIR;
+}
+function sheetGhDir() {
+  const s = uploadSheetSlug();
+  return s ? GH_DIR + "/" + s : GH_DIR;
+}
 
 function askGhToken(forceAsk) {
   let t = (localStorage.getItem(GH_TOKEN_KEY) || "").trim();
@@ -130,12 +145,12 @@ function enqueueLibraryUpload(fileList, kind, itemId) {
   const taken = libTakenNames();
   const files = Array.from(fileList).map((f) => ({ file: f, name: pickUploadName(f.name, kind, taken) }));
   files.forEach((en) => {
-    const path = LIB_DIR + "/" + en.name;
+    const path = sheetLibDir() + "/" + en.name;
     if (typeof invoiceList !== "undefined" && !invoiceList.some((v) => v.file === path)) {
       const meta = guessInvoiceMeta(en.name);
       if (kind === "dipiao") meta.kind = "抵票";
       if (kind === "screenshot") meta.kind = "付款截图";
-      invoiceList.push({ file: path, date: meta.date, merchant: meta.merchant, amount: meta.amount, kind: meta.kind });
+      invoiceList.push({ file: path, date: meta.date, merchant: meta.merchant, amount: meta.amount, kind: meta.kind, sheet: uploadSheetSlug() || null });
     }
     if (itemId != null) attachInvoice(itemId, path);
   });
@@ -148,8 +163,13 @@ function enqueueLibraryUpload(fileList, kind, itemId) {
 // 一批文件一次 commit；422（提交撞车）自动换最新基础重试
 async function commitJob(job, onStatus) {
   // 远端同名检查（防止覆盖别的设备刚传的同名文件）
-  const existing = await ghApi("/contents/" + GH_DIR + "?ref=main");
-  const remote = new Set(existing.map((f) => f.name));
+  let existing = [];
+  try {
+    existing = await ghApi("/contents/" + sheetGhDir() + "?ref=main");
+  } catch (e) {
+    if (e.status !== 404) throw e; // 这张表的文件夹还不存在（第一次上传），当作空的
+  }
+  const remote = new Set((Array.isArray(existing) ? existing : []).map((f) => f.name));
   job.files.forEach((en) => {
     if (remote.has(en.name)) {
       const dot = en.name.lastIndexOf(".");
@@ -157,7 +177,7 @@ async function commitJob(job, onStatus) {
       const ext = dot > 0 ? en.name.slice(dot) : "";
       let name = en.name;
       for (let n = 2; remote.has(name); n++) name = stem + "-" + n + ext;
-      renameLibraryPath(LIB_DIR + "/" + en.name, LIB_DIR + "/" + name);
+      renameLibraryPath(sheetLibDir() + "/" + en.name, sheetLibDir() + "/" + name);
       en.name = name;
     }
     remote.add(en.name);
@@ -167,7 +187,7 @@ async function commitJob(job, onStatus) {
     onStatus("正在上传 " + (i + 1) + "/" + job.files.length + "：" + job.files[i].name);
     const b64 = await fileToBase64(job.files[i].file);
     const blob = await ghApi("/git/blobs", { method: "POST", body: JSON.stringify({ content: b64, encoding: "base64" }) });
-    treeItems.push({ path: GH_DIR + "/" + job.files[i].name, mode: "100644", type: "blob", sha: blob.sha });
+    treeItems.push({ path: sheetGhDir() + "/" + job.files[i].name, mode: "100644", type: "blob", sha: blob.sha });
   }
   for (let attempt = 1; ; attempt++) {
     onStatus(attempt > 1 ? "仓库刚有新提交，正在重试（第 " + attempt + " 次）…" : "正在提交…");
@@ -296,7 +316,7 @@ async function migrateLocalUploads(onStatus) {
   const job = { files: files, kind: "invoice", itemId: null, tries: 0 };
   await withGhLock(() => commitJob(job, onStatus));
   const refMap = {};
-  entries.forEach((en, i) => (refMap["upload:" + en[0]] = LIB_DIR + "/" + files[i].name));
+  entries.forEach((en, i) => (refMap["upload:" + en[0]] = sheetLibDir() + "/" + files[i].name));
   const swap = (f) => refMap[f] || f;
   const attach = typeof loadAttach !== "undefined" ? loadAttach() : {};
   Object.keys(attach).forEach((k) => (attach[k] = attach[k].map(swap)));
@@ -312,11 +332,11 @@ async function migrateLocalUploads(onStatus) {
   saveAttach(attach);
   if (typeof saveMerges !== "undefined") saveMerges(merges);
   files.forEach((en, i) => {
-    const path = LIB_DIR + "/" + en.name;
+    const path = sheetLibDir() + "/" + en.name;
     const kind = entries[i][1].kind === "dipiao" ? "抵票" : entries[i][1].kind === "screenshot" ? "付款截图" : "发票";
     if (typeof invoiceList !== "undefined" && !invoiceList.some((v) => v.file === path)) {
       const meta = guessInvoiceMeta(en.name);
-      invoiceList.push({ file: path, date: meta.date, merchant: meta.merchant, amount: meta.amount, kind: kind });
+      invoiceList.push({ file: path, date: meta.date, merchant: meta.merchant, amount: meta.amount, kind: kind, sheet: uploadSheetSlug() || null });
     }
   });
   if (typeof rebuildItems !== "undefined") rebuildItems();
@@ -379,6 +399,79 @@ async function commitTextFilesToRepo(files, message) {
   });
 }
 
+// ---- 未分配的旧票：在哪张表挂上，就归到哪张表（写进 invoices/extra-sheets.json，Actions 会重建清单）----
+function isUnassignedExtra(file) {
+  if (typeof invoiceList === "undefined" || !file) return false;
+  const v = invoiceList.find((x) => x.file === file);
+  if (!v || !("sheet" in v) || v.sheet) return false;
+  const rest = file.slice(LIB_DIR.length + 1);
+  return file.indexOf(LIB_DIR + "/") === 0 && rest.indexOf("/") === -1;
+}
+const pendingClaims = new Set();
+let claimTimer = null;
+function queueSheetClaim(files) {
+  const slug = uploadSheetSlug();
+  if (!slug) return;
+  (files || []).forEach((f) => {
+    if (!isUnassignedExtra(f)) return;
+    const v = invoiceList.find((x) => x.file === f);
+    v.sheet = slug; // 本页立刻算本表的
+    pendingClaims.add(f);
+  });
+  if (!pendingClaims.size || !(localStorage.getItem(GH_TOKEN_KEY) || "").trim()) return;
+  clearTimeout(claimTimer);
+  claimTimer = setTimeout(flushSheetClaims, 3000); // 连着挂好几张时合成一次提交
+}
+async function flushSheetClaims() {
+  const slug = uploadSheetSlug();
+  const files = Array.from(pendingClaims);
+  if (!slug || !files.length) return;
+  pendingClaims.clear();
+  try {
+    await withGhLock(async () => {
+      for (let attempt = 1; ; attempt++) {
+        let map = {};
+        let sha;
+        try {
+          const cur = await ghApi("/contents/" + SHEET_MAP_PATH + "?ref=main");
+          sha = cur.sha;
+          const bin = atob(String(cur.content || "").replace(/\s/g, ""));
+          map = JSON.parse(new TextDecoder().decode(Uint8Array.from(bin, (c) => c.charCodeAt(0))) || "{}");
+        } catch (e) {
+          if (e.status !== 404) throw e;
+        }
+        const fresh = files.filter((f) => !map[f]); // 别的设备已经归过的不改
+        if (!fresh.length) return;
+        fresh.forEach((f) => (map[f] = slug));
+        const sorted = {};
+        Object.keys(map).sort().forEach((k) => (sorted[k] = map[k]));
+        const body = { message: "发票归到报销单 " + slug + "：" + fresh.length + " 张", content: b64utf8(JSON.stringify(sorted, null, 1) + "\n"), branch: "main" };
+        if (sha) body.sha = sha;
+        try {
+          await ghApi("/contents/" + SHEET_MAP_PATH, { method: "PUT", body: JSON.stringify(body) });
+          return;
+        } catch (e) {
+          if ((e.status === 409 || e.status === 422) && attempt < 4) {
+            await new Promise((r) => setTimeout(r, 1200 * attempt));
+            continue;
+          }
+          throw e;
+        }
+      }
+    });
+  } catch (e) {
+    files.forEach((f) => pendingClaims.add(f)); // 下次挂票或刷新时再试
+    console.warn("发票归属没存上：", e.message);
+  }
+}
+// 打开某张表时：这张表里已经挂着、但还算「未分配」的旧票，自动归到这张表（只在本设备有令牌时做，不弹框）
+function autoClaimAttached() {
+  if (!uploadSheetSlug() || typeof expenseItems === "undefined" || typeof itemInvoices !== "function") return;
+  const files = [];
+  expenseItems.forEach((it) => itemInvoices(it).forEach((f) => files.push(f)));
+  queueSheetClaim(files);
+}
+
 function setupLibraryUpload() {
   const input = document.getElementById("lib-upload-input");
   const status = document.getElementById("lib-upload-status");
@@ -400,3 +493,4 @@ function setupLibraryUpload() {
 
 setupLibraryUpload();
 maybeOfferMigration();
+setTimeout(autoClaimAttached, 1500);
