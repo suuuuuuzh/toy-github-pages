@@ -2705,5 +2705,21 @@ const invoiceListExtra = [
   "amount": 31.23,
   "kind": "发票",
   "sheet": null
+ },
+ {
+  "file": "invoices/extra/yff/2026-08-05_青年电影周回程晚饭_付款截图_实付0-1.png",
+  "date": "2026-08-05",
+  "merchant": "青年电影周回程晚饭_付款截图_实付0",
+  "amount": 1.0,
+  "kind": "付款截图",
+  "sheet": "yff"
+ },
+ {
+  "file": "invoices/extra/yff/2026-08-05_青年电影周回程晚饭_付款截图_实付0-2.png",
+  "date": "2026-08-05",
+  "merchant": "青年电影周回程晚饭_付款截图_实付0",
+  "amount": 2.0,
+  "kind": "付款截图",
+  "sheet": "yff"
  }
 ];
