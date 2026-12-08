@@ -17,7 +17,7 @@ function crc32(bytes) {
   for (let i = 0; i < bytes.length; i++) c = CRC_TABLE[(c ^ bytes[i]) & 0xff] ^ (c >>> 8);
   return (c ^ 0xffffffff) >>> 0;
 }
-function zipStore(files) {
+function zipStore(files, mime) {
   const enc = new TextEncoder();
   const chunks = [];
   const central = [];
@@ -26,7 +26,7 @@ function zipStore(files) {
   const u32 = (n) => [n & 0xff, (n >> 8) & 0xff, (n >> 16) & 0xff, (n >>> 24) & 0xff];
   files.forEach((f) => {
     const nameBytes = enc.encode(f.name);
-    const data = enc.encode(f.data);
+    const data = f.data instanceof Uint8Array ? f.data : enc.encode(f.data);
     const crc = crc32(data);
     const local = [].concat(
       u32(0x04034b50), u16(20), u16(0x0800), u16(0), u16(0), u16(0),
@@ -51,7 +51,7 @@ function zipStore(files) {
     u32(offset - cdStart), u32(cdStart), u16(0)
   );
   chunks.push(new Uint8Array(end));
-  return new Blob(chunks, { type: "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" });
+  return new Blob(chunks, { type: mime || "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" });
 }
 
 // ---------- 工具 ----------
@@ -301,8 +301,8 @@ function downloadBlob(blob, filename) {
   setTimeout(() => URL.revokeObjectURL(a.href), 1000);
 }
 
-// 当前报销单 → 实支单 Excel
-function exportShizhidan() {
+// 当前报销单 → 实支单 Excel（返回 Blob）
+function shizhidanBlob() {
   const rows = expenseItems.map((it) => ({
     date: it.date,
     cat: it.category,
@@ -317,13 +317,97 @@ function exportShizhidan() {
     "实支单", title, rows, reportInfo.loan || 0, total, "",
     reportInfo.submitter || "水素", reportInfo.reportDate || today
   );
-  const slug = (location.search.match(/[?&]r=([\w-]+)/) || [])[1] ||
+  return buildWorkbook([ws], SZD_WIDTHS);
+}
+function exportSlug() {
+  return (location.search.match(/[?&]r=([\w-]+)/) || [])[1] ||
     (location.pathname.split("/").pop() || "report").replace(/\.html$/, "");
-  downloadBlob(buildWorkbook([ws], SZD_WIDTHS), "实支单-" + slug + "-" + today + ".xlsx");
+}
+function exportShizhidan() {
+  const today = new Date().toISOString().slice(0, 10);
+  downloadBlob(shizhidanBlob(), "实支单-" + exportSlug() + "-" + today + ".xlsx");
+}
+
+// ---------- 一键导出报销包：实支单 Excel + 每笔挂的发票/抵票/截图（按序号改名）+ 明细清单 ----------
+// 序号和实支单里的行号一致；文件名 = 序号-日期_说明_[抵票/付款截图]_票面_实付.扩展名
+async function exportPackage(btn) {
+  const d0 = new Date();
+  const today = d0.getFullYear() + "-" + String(d0.getMonth() + 1).padStart(2, "0") + "-" + String(d0.getDate()).padStart(2, "0"); // 本地日期（北京时间早上不会变成前一天）
+  const slug = exportSlug();
+  const title = (reportInfo.reportTitle || "报销单").replace(/^报销单\s*·\s*/, "");
+  const folder = "报销包-" + title + "-" + today;
+  const label = btn ? btn.textContent : "";
+  const say = (t) => btn && (btn.textContent = t);
+  const files = [];
+  const csv = [["序号", "日期", "类目", "说明", "实付金额", "发票金额", "票据文件"]];
+  const missing = [];
+  const used = new Set();
+  const seen = {};
+  const pad = String(expenseItems.length).length < 2 ? 2 : String(expenseItems.length).length;
+  let total = 0;
+  expenseItems.forEach((it) => (total += typeof itemInvoices === "function" ? itemInvoices(it).length : 0));
+  let done = 0;
+  try {
+    for (let i = 0; i < expenseItems.length; i++) {
+      const it = expenseItems[i];
+      const no = String(i + 1).padStart(pad, "0");
+      const names = [];
+      const list = typeof itemInvoices === "function" ? itemInvoices(it) : [];
+      for (const f of list) {
+        done++;
+        say("正在打包 " + done + "/" + total + "…");
+        let name = no + "-" + (typeof downloadName === "function" ? downloadName(it, f) : f.split("/").pop());
+        while (used.has(name)) {
+          const dot = name.lastIndexOf(".");
+          name = (dot > 0 ? name.slice(0, dot) : name) + "-2" + (dot > 0 ? name.slice(dot) : "");
+        }
+        if (seen[f]) {
+          // 共用的同一张票（如共用抵票）只放一份，清单里注明
+          names.push("（同 " + seen[f] + "）");
+          continue;
+        }
+        try {
+          const href = typeof invoiceHref === "function" ? invoiceHref(f) : f;
+          const r = await fetch(href);
+          if (!r.ok) throw new Error(String(r.status));
+          files.push({ name: folder + "/发票/" + name, data: new Uint8Array(await r.arrayBuffer()) });
+          used.add(name);
+          seen[f] = name;
+          names.push(name);
+        } catch (e) {
+          missing.push(no + "  " + (it.description || "") + "  →  " + f.split("/").pop() + "（" + e.message + "）");
+          names.push("【缺】" + f.split("/").pop());
+        }
+      }
+      const inv = it.invoiceAmount === "" || it.invoiceAmount == null ? "" : Number(it.invoiceAmount);
+      csv.push([i + 1, it.date || "", it.category || "", it.description || "", Number(it.amount || 0), inv, names.join(" ; ")]);
+    }
+    say("正在生成 Excel…");
+    const xlsx = new Uint8Array(await shizhidanBlob().arrayBuffer());
+    files.unshift({ name: folder + "/实支单-" + title + ".xlsx", data: xlsx });
+    const csvText = "\ufeff" + csv.map((row) => row.map((c) => {
+      const v = String(c);
+      return /[",\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v;
+    }).join(",")).join("\r\n");
+    files.splice(1, 0, { name: folder + "/明细清单.csv", data: csvText });
+    if (missing.length) files.push({ name: folder + "/缺失的文件.txt", data: "这些票没下载下来（可能刚上传还在部署，过 2-3 分钟再导一次）：\n\n" + missing.join("\n") + "\n" });
+    downloadBlob(zipStore(files, "application/zip"), folder + ".zip");
+    say(missing.length ? "已导出，有 " + missing.length + " 个文件没下下来（见包里的说明）" : "已导出 ✓（" + Object.keys(seen).length + " 个票据文件）");
+  } catch (e) {
+    say("导出失败：" + e.message);
+  }
+  setTimeout(() => say(label), 6000);
 }
 
 function setupXlsxExport() {
   const btn = document.getElementById("xlsx-export-btn");
   if (btn) btn.addEventListener("click", exportShizhidan);
+  const pkg = document.getElementById("pkg-export-btn");
+  if (pkg)
+    pkg.addEventListener("click", () => {
+      if (pkg.dataset.busy) return;
+      pkg.dataset.busy = "1";
+      exportPackage(pkg).finally(() => delete pkg.dataset.busy);
+    });
 }
 setupXlsxExport();
