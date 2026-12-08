@@ -2729,5 +2729,13 @@ const invoiceListExtra = [
   "amount": null,
   "kind": "付款截图",
   "sheet": "yff"
+ },
+ {
+  "file": "invoices/extra/yff/2026-08-05_青年电影周回程晚饭_抵票_实付86.5.pdf",
+  "date": "2026-08-05",
+  "merchant": "青年电影周回程晚饭_抵票_实付",
+  "amount": 86.5,
+  "kind": "抵票",
+  "sheet": "yff"
  }
 ];
