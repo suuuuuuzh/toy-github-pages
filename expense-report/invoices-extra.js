@@ -2359,5 +2359,12 @@ const invoiceListExtra = [
   "merchant": "上海奥磨稼餐饮管理有限公司",
   "amount": null,
   "kind": "发票"
+ },
+ {
+  "file": "invoices/extra/31.23.pdf",
+  "date": "2026-08-12",
+  "merchant": "31.23",
+  "amount": 31.23,
+  "kind": "发票"
  }
 ];
