@@ -32,7 +32,9 @@
    "invoices/extra/shoot/2026-12-19_天猫物流服务费_抵票_6.00.jpg": 6.0,
    "invoices/extra/pool-hangzhou/2026-12-19_北京盒马网络科技有限公司_1604.78.pdf": 1604.78,
    "invoices/extra/pool-hangzhou/2026-12-19_北京盒马网络科技有限公司_274.31.pdf": 274.31,
-   "invoices/extra/shoot/2026-12-25_杭州象鲜饮料_抵票_43.30.pdf": 43.3
+   "invoices/extra/shoot/2026-12-25_杭州象鲜饮料_抵票_43.30.pdf": 43.3,
+   "invoices/extra/pool-hangzhou/2026-12-23_江西顺丰速运有限公司_203.52.pdf": 203.52,
+   "invoices/extra/pool-hangzhou/2026-12-23_北京顺丰速运有限公司_189.00.pdf": 189.0
   },
   "差旅": {
    "invoices/extra/shoot/2026-12-25_飞猪_九江-北京_机票_抵票_728.00.pdf": 728.0,
@@ -49,6 +51,13 @@
    "invoices/extra/shoot/2026-12-25_飞猪_景德镇-北京_机票_抵票_740.00.pdf": 740.0,
    "invoices/extra/shoot/2026-12-25_飞猪_纽约-匹兹堡_机票_抵票_935.00.pdf": 935.0,
    "invoices/extra/shoot/2026-12-25_飞猪_襄阳-杭州_机票_抵票_666.00.pdf": 666.0
+  },
+  "场地及置景": {
+   "invoices/extra/shoot/2026-11-02_京东_世达螺丝刀套装_抵票_71.98.pdf": 71.98,
+   "invoices/extra/shoot/2026-11-06_京东_德力西羊角锤_抵票_26.88.pdf": 26.88
+  },
+  "道具购买": {
+   "invoices/extra/shoot/2026-08-26_杭州首信顺程_茶叶_抵票_468.00.jpg": 468.0
   }
  },
  "hz08": {}

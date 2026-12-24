@@ -4088,11 +4088,7 @@ const invoiceListExtra = [
   "merchant": "北京顺丰速运有限公司",
   "amount": 189.0,
   "kind": "发票",
-  "sheet": null,
-  "pool": [
-   "hz08",
-   "shoot"
-  ]
+  "sheet": "shoot"
  },
  {
   "file": "invoices/extra/pool-hangzhou/2026-12-23_山西顺丰速运有限公司_23.00.pdf",
@@ -4132,11 +4128,7 @@ const invoiceListExtra = [
   "merchant": "江西顺丰速运有限公司",
   "amount": 203.52,
   "kind": "发票",
-  "sheet": null,
-  "pool": [
-   "hz08",
-   "shoot"
-  ]
+  "sheet": "shoot"
  },
  {
   "file": "invoices/extra/pool-hangzhou/2026-12-23_深圳市顺丰同城物流有限公司北京分公司_169.74.pdf",
@@ -6487,6 +6479,30 @@ const invoiceListExtra = [
   "date": "2026-12-25",
   "merchant": "杭州象鲜饮料_抵票",
   "amount": 43.3,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-26_杭州首信顺程_茶叶_抵票_468.00.jpg",
+  "date": "2026-08-26",
+  "merchant": "杭州首信顺程_茶叶_抵票",
+  "amount": 468.0,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-11-02_京东_世达螺丝刀套装_抵票_71.98.pdf",
+  "date": "2026-11-02",
+  "merchant": "京东_世达螺丝刀套装_抵票",
+  "amount": 71.98,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-11-06_京东_德力西羊角锤_抵票_26.88.pdf",
+  "date": "2026-11-06",
+  "merchant": "京东_德力西羊角锤_抵票",
+  "amount": 26.88,
   "kind": "抵票",
   "sheet": "shoot"
  }
