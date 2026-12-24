@@ -4925,5 +4925,21 @@ const invoiceListExtra = [
   "amount": 113.1,
   "kind": "发票",
   "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-08-13_0813_咖啡三人（周海纳、丘麓川、赵馨_实付21.8-1.png",
+  "date": "2026-08-13",
+  "merchant": "0813_咖啡三人（周海纳、丘麓川、赵馨_实付",
+  "amount": 21.8,
+  "kind": "发票",
+  "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-08-13_0813_咖啡三人（周海纳、丘麓川、赵馨_实付21.8-2.png",
+  "date": "2026-08-13",
+  "merchant": "0813_咖啡三人（周海纳、丘麓川、赵馨_实付",
+  "amount": 21.8,
+  "kind": "发票",
+  "sheet": "hz08"
  }
 ];
