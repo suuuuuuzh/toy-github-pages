@@ -138,6 +138,7 @@ function renameLibraryPath(oldPath, newPath) {
     });
     if (changed) saveAttach(at);
   }
+  if (typeof renameCatdpPath === "function") renameCatdpPath(oldPath, newPath);
 }
 
 // 立刻挂上并排队。返回最终文件名数组（同名自动加 -2/-3）。
@@ -228,6 +229,7 @@ async function runUploadWorker() {
       currentJobMsg = "";
       updateQueueStatus();
       if (typeof renderInvoiceList === "function") renderInvoiceList();
+      if (typeof scheduleCatdpFlush === "function") scheduleCatdpFlush(500);
     } catch (e) {
       job.tries = (job.tries || 0) + 1;
       if (job.tries < 3) {
@@ -495,3 +497,4 @@ function setupLibraryUpload() {
 setupLibraryUpload();
 maybeOfferMigration();
 setTimeout(autoClaimAttached, 1500);
+if (typeof setupCatdp === "function") setupCatdp();

@@ -635,6 +635,7 @@ function renderExpenseTable() {
     const group = rows.filter((r) => r.category === cat).sort(rowCompare);
     const sub = group.reduce((s, i) => s + Number(i.amount || 0), 0);
     body += `<tr class="cat-row"><td colspan="10"><span class="cat-row-name">${esc(cat)}</span><span class="cat-row-meta">${group.length} 笔 · ¥${fmt(sub)}</span></td></tr>`;
+    if (typeof catdpStripTr === "function") body += catdpStripTr(cat);
     if (group.length && isTimedMeal(group[0])) {
       Array.from(new Set(group.map((i) => i.date || ""))).forEach((day) => {
         const list = group.filter((i) => (i.date || "") === day);
@@ -657,6 +658,7 @@ function renderExpenseTable() {
   table.innerHTML = head + body + foot;
   wireRowInputs(table);
   updateMergeBtn();
+  if (typeof refreshCatdp === "function") refreshCatdp();
 }
 
 // 一行的 HTML（主表和类目展开表共用）
@@ -738,6 +740,7 @@ function wireRowInputs(root) {
     inp.addEventListener("change", () => {
       const raw = String(inp.value).replace(/[,，¥￥\s]/g, "");
       setField(Number(inp.getAttribute("data-id")), "invoiceAmount", raw === "" ? "" : parseFloat(raw) || 0);
+      if (typeof refreshCatdp === "function") refreshCatdp();
     })
   );
   root.querySelectorAll(".amt-input").forEach((inp) =>
@@ -993,7 +996,16 @@ function renderTpiaoTable() {
     .filter((it) => isDipiaoFlagged(it) && classifyFiles(it).dipiao.length === 0)
     .sort((a, b) => (numMap[a.id] || 0) - (numMap[b.id] || 0));
 
-  if (!fileOrder.length && !flaggedNoFile.length) {
+  // 直接抵一整个大类的票
+  const catList = [];
+  if (typeof catdpMap === "function")
+    Object.keys(catdpMap()).forEach((cat) =>
+      categoryDipiao(cat).forEach((d) => {
+        if (!byFile[d.file]) catList.push(Object.assign({ cat: cat }, d));
+      })
+    );
+
+  if (!fileOrder.length && !flaggedNoFile.length && !catList.length) {
     tbody.innerHTML = "";
     if (emptyHint) emptyHint.style.display = "block";
     return;
@@ -1017,6 +1029,18 @@ function renderTpiaoTable() {
         <td class="amount-cell">${meta && meta.amount != null ? fmt(meta.amount) : '<span class="muted">见文件</span>'}</td>
         <td><a class="btn inv-list-link" href="${esc(invoiceHref(f))}" download="${esc(f.split("/").pop())}" target="_blank" rel="noopener">看 / 下载</a></td>
       </tr>`;
+  });
+  catList.forEach((d, i) => {
+    if (d.amount != null) faceTotal += d.amount;
+    rows.push(`
+      <tr>
+        <td>D${fileOrder.length + i + 1}</td>
+        <td>${esc(d.meta ? d.meta.merchant || "抵票" : d.file.split("/").pop())}</td>
+        <td>整类</td>
+        <td>${esc(d.cat)}</td>
+        <td class="amount-cell">${d.amount != null ? fmt(d.amount) : '<span class="muted">没填</span>'}</td>
+        <td><a class="btn inv-list-link" href="${esc(invoiceHref(d.file))}" download="${esc(d.file.split("/").pop())}" target="_blank" rel="noopener">看 / 下载</a></td>
+      </tr>`);
   });
   const pending = flaggedNoFile.map(
     (it) => `
@@ -1364,6 +1388,7 @@ function setupExportAll() {
       order: loadOrder(),
       deleted: loadDeleted(),
       dipiao: loadDipiaoFlags(),
+      categoryDipiao: typeof catdpMap === "function" ? catdpMap() : {},
       meta: meta,
     };
     const blob = new Blob([JSON.stringify(out, null, 2)], { type: "application/json" });

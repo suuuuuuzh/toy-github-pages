@@ -400,14 +400,37 @@ async function exportPackage(btn) {
       const inv = it.invoiceAmount === "" || it.invoiceAmount == null ? "" : Number(it.invoiceAmount);
       csv.push([i + 1, it.date || "", it.payTime || "", it.category || "", it.description || "", Number(it.amount || 0), inv, names.join(" ; ")]);
     }
+    // 直接抵一整个大类的票，单独放一个文件夹；另附各大类的票和支出统计
+    let statsCsv = null;
+    if (typeof catdpOn === "function" && catdpOn()) {
+      const stats = categoryTicketStats();
+      statsCsv = [["大类", "支出", "发票", "单笔抵票", "大类抵票", "票合计", "张数", "还差（负数=多出）"]];
+      for (const s of stats) {
+        statsCsv.push([s.cat, s.spent.toFixed(2), s.invoice.toFixed(2), s.rowDipiao.toFixed(2), s.catDipiao.toFixed(2), s.tickets.toFixed(2), s.files.size, s.gap.toFixed(2)]);
+        for (const d of categoryDipiao(s.cat)) {
+          if (seen[d.file]) continue;
+          const stem = d.file.split("/").pop();
+          const dir = "/大类抵票/" + s.cat.replace(/[\\/:*?"<>|]/g, "-") + "/";
+          try {
+            const r = await fetch(invoiceHref(d.file));
+            if (!r.ok) throw new Error(String(r.status));
+            files.push({ name: folder + dir + stem, data: new Uint8Array(await r.arrayBuffer()) });
+            seen[d.file] = stem;
+          } catch (e) {
+            missing.push("大类抵票  " + s.cat + "  →  " + stem + "（" + e.message + "）");
+          }
+        }
+      }
+    }
     say("正在生成 Excel…");
     const xlsx = new Uint8Array(await shizhidanBlob().arrayBuffer());
     files.unshift({ name: folder + "/实支单-" + title + ".xlsx", data: xlsx });
-    const csvText = "\ufeff" + csv.map((row) => row.map((c) => {
+    const toCsv = (rows) => "\ufeff" + rows.map((row) => row.map((c) => {
       const v = String(c);
       return /[",\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v;
     }).join(",")).join("\r\n");
-    files.splice(1, 0, { name: folder + "/明细清单.csv", data: csvText });
+    files.splice(1, 0, { name: folder + "/明细清单.csv", data: toCsv(csv) });
+    if (statsCsv) files.splice(2, 0, { name: folder + "/票和支出统计.csv", data: toCsv(statsCsv) });
     if (missing.length) files.push({ name: folder + "/缺失的文件.txt", data: "这些票没下载下来（可能刚上传还在部署，过 2-3 分钟再导一次）：\n\n" + missing.join("\n") + "\n" });
     downloadBlob(zipStore(files, "application/zip"), folder + ".zip");
     say(missing.length ? "已导出，有 " + missing.length + " 个文件没下下来（见包里的说明）" : "已导出 ✓（" + Object.keys(seen).length + " 个票据文件）");
