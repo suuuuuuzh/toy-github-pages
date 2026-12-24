@@ -5369,5 +5369,37 @@ const invoiceListExtra = [
   "amount": 280.0,
   "kind": "发票",
   "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-17_莫干山龙湘餐厅_午饭_140.00.pdf",
+  "date": "2026-08-17",
+  "merchant": "莫干山龙湘餐厅_午饭",
+  "amount": 140.0,
+  "kind": "发票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-18_莫干山龙湘餐厅_午饭_143.00.pdf",
+  "date": "2026-08-18",
+  "merchant": "莫干山龙湘餐厅_午饭",
+  "amount": 143.0,
+  "kind": "发票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-22_觅享咖啡馆_主创和演员咖啡_500.00.pdf",
+  "date": "2026-08-22",
+  "merchant": "觅享咖啡馆_主创和演员咖啡",
+  "amount": 500.0,
+  "kind": "发票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-25_莫干山龙湘餐厅_午饭_550.00.pdf",
+  "date": "2026-08-25",
+  "merchant": "莫干山龙湘餐厅_午饭",
+  "amount": 550.0,
+  "kind": "发票",
+  "sheet": "shoot"
  }
 ];
