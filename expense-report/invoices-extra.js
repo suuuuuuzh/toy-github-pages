@@ -5281,5 +5281,21 @@ const invoiceListExtra = [
   "amount": 126.94,
   "kind": "发票",
   "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-08-12_音频线_付款截图_实付74.75-1.png",
+  "date": "2026-08-12",
+  "merchant": "音频线_付款截图_实付",
+  "amount": 74.75,
+  "kind": "付款截图",
+  "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-08-12_音频线_付款截图_实付74.75-2.png",
+  "date": "2026-08-12",
+  "merchant": "音频线_付款截图_实付",
+  "amount": 74.75,
+  "kind": "付款截图",
+  "sheet": "hz08"
  }
 ];
