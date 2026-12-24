@@ -4369,5 +4369,13 @@ const invoiceListExtra = [
   "amount": null,
   "kind": "发票",
   "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-08-09_8_9_邱、水三人高铁，北京-杭州_实付1336-2.pdf",
+  "date": "2026-08-09",
+  "merchant": "8_9_邱、水三人高铁，北京-杭州_实付1336",
+  "amount": 2.0,
+  "kind": "发票",
+  "sheet": "hz08"
  }
 ];
