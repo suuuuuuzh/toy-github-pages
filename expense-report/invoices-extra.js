@@ -3169,5 +3169,21 @@ const invoiceListExtra = [
   "amount": null,
   "kind": "付款截图",
   "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-19_忆栖商务酒店住宿发票_23520.00.pdf",
+  "date": "2026-12-19",
+  "merchant": "忆栖商务酒店住宿发票",
+  "amount": 23520.0,
+  "kind": "发票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-19_忆栖商务酒店结账明细单.pdf",
+  "date": "2026-12-19",
+  "merchant": "忆栖商务酒店结账明细单",
+  "amount": null,
+  "kind": "发票",
+  "sheet": "shoot"
  }
 ];
