@@ -5489,5 +5489,29 @@ const invoiceListExtra = [
   "amount": 27.4,
   "kind": "发票",
   "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/京东_秋叶原音频线_付款截图_82.72.jpg",
+  "date": null,
+  "merchant": "京东_秋叶原音频线_付款截图",
+  "amount": 82.72,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/京东_绿联品字尾电源线_付款截图_15.88.jpg",
+  "date": null,
+  "merchant": "京东_绿联品字尾电源线_付款截图",
+  "amount": 15.88,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/京东_绿联梅花尾电源线_付款截图_15.88.jpg",
+  "date": null,
+  "merchant": "京东_绿联梅花尾电源线_付款截图",
+  "amount": 15.88,
+  "kind": "付款截图",
+  "sheet": "shoot"
  }
 ];
