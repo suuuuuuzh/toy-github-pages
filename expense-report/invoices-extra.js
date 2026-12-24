@@ -6025,5 +6025,69 @@ const invoiceListExtra = [
   "amount": 2.0,
   "kind": "付款截图",
   "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-20_雨衣运费_付款截图_46.00.png",
+  "date": "2026-08-20",
+  "merchant": "雨衣运费_付款截图",
+  "amount": 46.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-25_顺丰寄书籍-宁波_付款截图_13.00.png",
+  "date": "2026-08-25",
+  "merchant": "顺丰寄书籍-宁波_付款截图",
+  "amount": 13.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-25_顺丰寄书籍-滨江_付款截图_13.00.png",
+  "date": "2026-08-25",
+  "merchant": "顺丰寄书籍-滨江_付款截图",
+  "amount": 13.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-25_顺丰寄储存卡-航拍_付款截图_12.00.png",
+  "date": "2026-08-25",
+  "merchant": "顺丰寄储存卡-航拍_付款截图",
+  "amount": 12.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-25_顺丰寄还假发-静静造型_付款截图_12.00.png",
+  "date": "2026-08-25",
+  "merchant": "顺丰寄还假发-静静造型_付款截图",
+  "amount": 12.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-09-02_顺丰退鼓风机-无锡_付款截图_17.00.png",
+  "date": "2026-09-02",
+  "merchant": "顺丰退鼓风机-无锡_付款截图",
+  "amount": 17.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-09-02_顺丰退鼓风机-金华_付款截图_17.00.png",
+  "date": "2026-09-02",
+  "merchant": "顺丰退鼓风机-金华_付款截图",
+  "amount": 17.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-09-09_顺丰到付-硬盘_付款截图_16.00.png",
+  "date": "2026-09-09",
+  "merchant": "顺丰到付-硬盘_付款截图",
+  "amount": 16.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
  }
 ];
