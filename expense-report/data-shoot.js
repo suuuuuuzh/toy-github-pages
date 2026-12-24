@@ -330,7 +330,7 @@ const expenseItems = [
     invoiceCategory: "",
     invoiceAmount: 9300,
     tpiaoIds: [],
-    remark: "[水素] 微信流水 · sjj · 08/21 15:18。发票已挂。发票票面 9300，比首付款 4500 多",
+    remark: "[水素] 微信流水 · sjj · 08/21 15:18。发票已挂。发票票面 9300 = 首付款 4500（水素付）+ 尾款 4800（公司公对公付，不在这张表的支出里）",
   },
   {
     id: 22,
@@ -872,7 +872,8 @@ const expenseItems = [
     invoiceCategory: "",
     invoiceAmount: 252,
     tpiaoIds: [],
-    remark: "[水素] 微信流水 · 杭州余杭多米懿餐饮店 · 08/25 02:17。发票已挂。与 1800 那笔共用一张 3000 发票（莎宝靓餐饮），这里分 252",
+    dipiaoFlag: true,
+    remark: "[水素] 微信流水 · 杭州余杭多米懿餐饮店 · 08/25 02:17。抵票已挂。与 1800 那笔共用一张 3000 发票（莎宝靓餐饮），这里分 252",
   },
   {
     id: 58,
@@ -889,7 +890,8 @@ const expenseItems = [
     invoiceCategory: "",
     invoiceAmount: 2748,
     tpiaoIds: [],
-    remark: "[水素] 微信流水 · 杭州余杭多米懿餐饮店 · 08/25 02:17。发票已挂。与 252 那笔共用一张 3000 发票（莎宝靓餐饮），这里记 2748",
+    dipiaoFlag: true,
+    remark: "[水素] 微信流水 · 杭州余杭多米懿餐饮店 · 08/25 02:17。抵票已挂。与 252 那笔共用一张 3000 发票（莎宝靓餐饮），这里记 2748",
   },
   {
     id: 59,
@@ -2967,11 +2969,12 @@ const expenseItems = [
     invoiceFile: "invoices/extra/shoot/2026-08-14_电解质饮料_付款截图_40.30.jpg",
     invoiceFiles: [
       "invoices/extra/shoot/2026-08-14_电解质饮料_付款截图_40.30.jpg",
+      "invoices/extra/shoot/2026-08-14_电解质饮料闲鱼订单_付款截图_40.30.jpg",
     ],
     invoiceCategory: "",
     invoiceAmount: "",
     tpiaoIds: [],
-    remark: "[水素] 闲鱼，8/14 16:41 付（二手平台，一般没有发票）。与第 42 行 8/22 美团电解质水同为 40.30，是两笔。付款截图已存",
+    remark: "[水素] 闲鱼，订单 5127191247051006333，8/14 16:41 付（二手平台，一般没有发票）。与第 42 行 8/22 美团电解质水同为 40.30，是两笔。付款截图已存",
   },
   {
     id: 195,

@@ -3271,7 +3271,7 @@ const invoiceListExtra = [
   "date": "2026-08-25",
   "merchant": "杭州莎宝靓餐饮有限公司",
   "amount": null,
-  "kind": "发票",
+  "kind": "抵票",
   "sheet": "shoot"
  },
  {
@@ -5435,6 +5435,14 @@ const invoiceListExtra = [
   "date": "2026-08-18",
   "merchant": "电解质水两箱闲鱼_付款截图",
   "amount": 79.5,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-14_电解质饮料闲鱼订单_付款截图_40.30.jpg",
+  "date": "2026-08-14",
+  "merchant": "电解质饮料闲鱼订单_付款截图",
+  "amount": 40.3,
   "kind": "付款截图",
   "sheet": "shoot"
  }
