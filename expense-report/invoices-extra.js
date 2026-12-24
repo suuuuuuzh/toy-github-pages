@@ -3225,5 +3225,13 @@ const invoiceListExtra = [
   "amount": 2488.99,
   "kind": "发票",
   "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-21_器材租赁费用_实付4500.pdf",
+  "date": "2026-08-21",
+  "merchant": "东阳龙耀星程文化传媒有限公司",
+  "amount": null,
+  "kind": "发票",
+  "sheet": "shoot"
  }
 ];
