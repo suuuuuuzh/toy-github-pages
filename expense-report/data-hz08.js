@@ -724,14 +724,15 @@ const expenseItems = [
     date: "2026-08-13",
     amount: 54,
     voucherType: "invoice",
-    invoiceFile: "invoices/extra/hz08/2026-08-13_面包CycleCycle天目里_付款截图_54.00.jpg",
+    invoiceFile: "invoices/extra/hz08/2026-08-13_8_13_面包（第二天堪景补给）_实付54.pdf",
     invoiceFiles: [
+      "invoices/extra/hz08/2026-08-13_8_13_面包（第二天堪景补给）_实付54.pdf",
       "invoices/extra/hz08/2026-08-13_面包CycleCycle天目里_付款截图_54.00.jpg",
     ],
     invoiceCategory: "",
-    invoiceAmount: "",
+    invoiceAmount: 54,
     tpiaoIds: [],
-    remark: "[水素] 宁波梅山保税港区乐知餐饮管理有限公司杭州分公司，微信零钱通支付。次日堪景路上补给。发票待开。付款 8/13 19:17，Cycle&Cycle 杭州天目里店（杭州第八分公司），交易单号 4200003236202608136389220406。付款截图已存",
+    remark: "[水素] 宁波梅山保税港区乐知餐饮管理有限公司杭州分公司，微信零钱通支付。次日堪景路上补给。发票已挂。付款 8/13 19:17，Cycle&Cycle 杭州天目里店（杭州第八分公司），交易单号 4200003236202608136389220406。付款截图已存",
   },
   {
     id: 46,
