@@ -5865,5 +5865,21 @@ const invoiceListExtra = [
   "amount": 1.0,
   "kind": "抵票",
   "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/抵票-eb091f09727b49c802baf9b858d587bf.jpg",
+  "date": null,
+  "merchant": "eb091f09727b49c802baf9b858d587bf",
+  "amount": null,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/抵票-北京多肉葡萄餐饮管理有限公司_发票金额30.00元.pdf",
+  "date": "2026-12-25",
+  "merchant": "北京多肉葡萄餐饮管理有限公司",
+  "amount": 30.0,
+  "kind": "抵票",
+  "sheet": "shoot"
  }
 ];
