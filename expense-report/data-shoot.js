@@ -2790,7 +2790,7 @@ const expenseItems = [
   {
     id: 187,
     category: "道具购买",
-    description: "美术：暴风机退货邮费（暴风机 406 已退款）",
+    description: "美术：暴风机退货邮费",
     date: "2026-08-23",
     amount: 30,
     voucherType: "invoice",
@@ -2798,12 +2798,11 @@ const expenseItems = [
     invoiceFiles: [
       "invoices/extra/shoot/2026-08-23_美术_暴风机退货邮费-暴风机-406-已退款_付款截图_30.00.jpg",
       "invoices/extra/shoot/2026-08-23_美术_暴风机退货邮费-暴风机-406-已退款_付款截图_30.00-2.jpg",
-      "invoices/extra/shoot/2026-08-23_美术_暴风机退货邮费-暴风机-406-已退款_付款截图_30.00-3.jpg",
     ],
     invoiceCategory: "",
     invoiceAmount: "",
     tpiaoIds: [],
-    remark: "[美术] 罗芸报销表 · 罗芸付 · 淘宝。暴风机 8/21 付 406，她表里按全额退款不计；截图当时只显示已退 200",
+    remark: "[美术] 罗芸报销表 · 罗芸付 · 淘宝",
   },
   {
     id: 188,
@@ -2868,6 +2867,22 @@ const expenseItems = [
     invoiceAmount: "",
     tpiaoIds: [],
     remark: "[美术] 竹林美术成本 · 小缺付 · 转账",
+  },
+  {
+    id: 192,
+    category: "道具购买",
+    description: "美术：暴风机（付 406，退回 200）",
+    date: "2026-08-21",
+    amount: 206,
+    voucherType: "invoice",
+    invoiceFile: "invoices/extra/shoot/2026-08-23_美术_暴风机退货邮费-暴风机-406-已退款_付款截图_30.00-3.jpg",
+    invoiceFiles: [
+      "invoices/extra/shoot/2026-08-23_美术_暴风机退货邮费-暴风机-406-已退款_付款截图_30.00-3.jpg",
+    ],
+    invoiceCategory: "",
+    invoiceAmount: "",
+    tpiaoIds: [],
+    remark: "[美术] 罗芸报销表 · 罗芸付 · 淘宝。她表里按全额退款没计，水素 12-24 确认只退了 200，补 206",
   },
 ];
 
