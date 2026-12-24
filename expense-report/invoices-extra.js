@@ -3193,5 +3193,13 @@ const invoiceListExtra = [
   "amount": 8.21,
   "kind": "付款截图",
   "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-23_航拍飞机租赁&飞手劳务_付款截图_实付1000.png",
+  "date": "2026-08-23",
+  "merchant": "航拍飞机租赁&飞手劳务_付款截图_实付1000",
+  "amount": null,
+  "kind": "付款截图",
+  "sheet": "shoot"
  }
 ];
