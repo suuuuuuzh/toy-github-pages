@@ -4096,11 +4096,7 @@ const invoiceListExtra = [
   "merchant": "一嗨租车服务管理(上海)有限公司",
   "amount": 1029.11,
   "kind": "发票",
-  "sheet": null,
-  "pool": [
-   "hz08",
-   "shoot"
-  ]
+  "sheet": "shoot"
  },
  {
   "file": "invoices/extra/pool-hangzhou/2026-12-23_上海一嗨汽车租赁有限公司杭州第八分公司_1150.00.pdf",
@@ -4108,11 +4104,7 @@ const invoiceListExtra = [
   "merchant": "上海一嗨汽车租赁有限公司杭州第八分公司",
   "amount": 1150.0,
   "kind": "发票",
-  "sheet": null,
-  "pool": [
-   "hz08",
-   "shoot"
-  ]
+  "sheet": "shoot"
  },
  {
   "file": "invoices/extra/pool-hangzhou/2026-12-23_上海顺泰速运有限公司_74.00.pdf",

@@ -2912,6 +2912,23 @@ const expenseItems = [
     tpiaoIds: [],
     remark: "[美术] 罗芸报销表 · 罗芸付 · 淘宝。她表里按全额退款没计，水素 12-24 确认只退了 200，补 206",
   },
+  {
+    id: 193,
+    category: "拍摄用车",
+    description: "一嗨租车 8/17–8/25 比亚迪宋Pro（含油费 241.8、ETC 410.6）",
+    date: "2026-08-25",
+    amount: 2179.4,
+    voucherType: "invoice",
+    invoiceFile: "invoices/extra/pool-hangzhou/2026-12-23_一嗨租车服务管理(上海)有限公司_1029.11.pdf",
+    invoiceFiles: [
+      "invoices/extra/pool-hangzhou/2026-12-23_一嗨租车服务管理(上海)有限公司_1029.11.pdf",
+      "invoices/extra/pool-hangzhou/2026-12-23_上海一嗨汽车租赁有限公司杭州第八分公司_1150.00.pdf",
+    ],
+    invoiceCategory: "",
+    invoiceAmount: 2179.11,
+    tpiaoIds: [],
+    remark: "[水素] 一嗨订单 1244964971，结算单应付 2179.40，可开票 2179.11（差 0.29）。发票两张 1029.11 + 1150.00 已挂。付款人按订单姓名记水素，待确认",
+  },
 ];
 
 const tpiaoList = [];
