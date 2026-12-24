@@ -5387,18 +5387,18 @@ const invoiceListExtra = [
   "sheet": "shoot"
  },
  {
-  "file": "invoices/extra/shoot/2026-08-22_觅享咖啡馆_主创和演员咖啡_500.00.pdf",
-  "date": "2026-08-22",
-  "merchant": "觅享咖啡馆_主创和演员咖啡",
-  "amount": 500.0,
-  "kind": "发票",
-  "sheet": "shoot"
- },
- {
   "file": "invoices/extra/shoot/2026-08-25_莫干山龙湘餐厅_午饭_550.00.pdf",
   "date": "2026-08-25",
   "merchant": "莫干山龙湘餐厅_午饭",
   "amount": 550.0,
+  "kind": "发票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-26_觅享咖啡馆_主创和演员咖啡0819-0826_500.00.pdf",
+  "date": "2026-08-26",
+  "merchant": "觅享咖啡馆_主创和演员咖啡0819-0826",
+  "amount": 500.0,
   "kind": "发票",
   "sheet": "shoot"
  }
