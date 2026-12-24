@@ -6473,5 +6473,37 @@ const invoiceListExtra = [
   "amount": null,
   "kind": "发票",
   "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-25_携程机票_房宇博_1_900.00.pdf",
+  "date": "2026-12-25",
+  "merchant": "携程机票_房宇博_1",
+  "amount": 900.0,
+  "kind": "发票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-25_携程机票_房宇博_2_580.00.pdf",
+  "date": "2026-12-25",
+  "merchant": "携程机票_房宇博_2",
+  "amount": 580.0,
+  "kind": "发票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-25_携程机票_章梓琪_770.00.pdf",
+  "date": "2026-12-25",
+  "merchant": "携程机票_章梓琪",
+  "amount": 770.0,
+  "kind": "发票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-25_携程机票_罗芸_670.00.pdf",
+  "date": "2026-12-25",
+  "merchant": "携程机票_罗芸",
+  "amount": 670.0,
+  "kind": "发票",
+  "sheet": "shoot"
  }
 ];
