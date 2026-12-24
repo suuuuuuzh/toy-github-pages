@@ -4353,5 +4353,13 @@ const invoiceListExtra = [
   "amount": null,
   "kind": "付款截图",
   "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-08-11_设备邮寄北京-杭州_抵票_实付56.pdf",
+  "date": "2026-08-11",
+  "merchant": "深圳市顺丰同城物流有限公司",
+  "amount": null,
+  "kind": "抵票",
+  "sheet": "hz08"
  }
 ];
