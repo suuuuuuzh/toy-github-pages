@@ -5953,5 +5953,13 @@ const invoiceListExtra = [
   "amount": 44.78,
   "kind": "抵票",
   "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-23_0823拍摄停车费_付款截图_实付40.png",
+  "date": "2026-08-23",
+  "merchant": "0823拍摄停车费_付款截图_实付40",
+  "amount": null,
+  "kind": "付款截图",
+  "sheet": "shoot"
  }
 ];
