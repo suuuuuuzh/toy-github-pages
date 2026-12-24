@@ -4377,5 +4377,13 @@ const invoiceListExtra = [
   "amount": 2.0,
   "kind": "发票",
   "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-17_章梓琪_罗芸_2人_机票_昆明-杭州_付款截图_实付2278.png",
+  "date": "2026-08-17",
+  "merchant": "章梓琪_罗芸_2人_机票_昆明-杭州_付款截图_实付2278",
+  "amount": null,
+  "kind": "付款截图",
+  "sheet": "shoot"
  }
 ];
