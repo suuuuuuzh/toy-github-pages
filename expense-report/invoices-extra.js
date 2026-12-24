@@ -3241,5 +3241,13 @@ const invoiceListExtra = [
   "amount": null,
   "kind": "付款截图",
   "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-09-09_摄影配件补购买费用_付款截图_实付300.jpg",
+  "date": "2026-09-09",
+  "merchant": "摄影配件补购买费用_付款截图_实付300",
+  "amount": null,
+  "kind": "付款截图",
+  "sheet": "shoot"
  }
 ];
