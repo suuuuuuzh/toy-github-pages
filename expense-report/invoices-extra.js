@@ -3265,5 +3265,13 @@ const invoiceListExtra = [
   "amount": 387.9,
   "kind": "发票",
   "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-25_0824_杀青宴_实付2052.pdf",
+  "date": "2026-08-25",
+  "merchant": "杭州莎宝靓餐饮有限公司",
+  "amount": null,
+  "kind": "发票",
+  "sheet": "shoot"
  }
 ];
