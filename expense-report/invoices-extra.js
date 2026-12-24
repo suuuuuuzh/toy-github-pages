@@ -2737,5 +2737,429 @@ const invoiceListExtra = [
   "amount": 86.5,
   "kind": "抵票",
   "sheet": "yff"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-08-10_出发高铁站用餐_付款截图_实付91.5.jpg",
+  "date": "2026-08-10",
+  "merchant": "出发高铁站用餐_付款截图_实付",
+  "amount": 91.5,
+  "kind": "付款截图",
+  "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-08-10_高铁北京南-杭州西G47_668.00.pdf",
+  "date": "2026-08-10",
+  "merchant": "高铁北京南-杭州西G47",
+  "amount": 668.0,
+  "kind": "发票",
+  "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-08-12_晚餐_付款截图_实付168.jpg",
+  "date": "2026-08-12",
+  "merchant": "晚餐_付款截图_实付168",
+  "amount": null,
+  "kind": "付款截图",
+  "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-08-17_给导演报销_付款截图_实付240.jpg",
+  "date": "2026-08-17",
+  "merchant": "给导演报销_付款截图_实付240",
+  "amount": null,
+  "kind": "付款截图",
+  "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-19_买药_付款截图_实付54.jpg",
+  "date": "2026-08-19",
+  "merchant": "买药_付款截图_实付54",
+  "amount": null,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-20_现场补给_付款截图_实付168.18.jpg",
+  "date": "2026-08-20",
+  "merchant": "现场补给_付款截图_实付",
+  "amount": 168.18,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-20_现场补给_付款截图_实付346.52.jpg",
+  "date": "2026-08-20",
+  "merchant": "现场补给_付款截图_实付",
+  "amount": 346.52,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-22_现场买水_付款截图_实付90.2.jpg",
+  "date": "2026-08-22",
+  "merchant": "现场买水_付款截图_实付",
+  "amount": 90.2,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-24_妆造打车_微信支付凭证1_26.00.pdf",
+  "date": "2026-08-24",
+  "merchant": "妆造打车_微信支付凭证1",
+  "amount": 26.0,
+  "kind": "发票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-24_妆造打车_微信支付凭证2_26.00.pdf",
+  "date": "2026-08-24",
+  "merchant": "妆造打车_微信支付凭证2",
+  "amount": 26.0,
+  "kind": "发票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-25_妆造打车_滴滴杭州_35.70.jpg",
+  "date": "2026-08-25",
+  "merchant": "妆造打车_滴滴杭州",
+  "amount": 35.7,
+  "kind": "发票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-25_妆造打车_滴滴横店_31.90.jpg",
+  "date": "2026-08-25",
+  "merchant": "妆造打车_滴滴横店",
+  "amount": 31.9,
+  "kind": "发票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-25_徐氏打车_T3出行_30.99.pdf",
+  "date": "2026-08-25",
+  "merchant": "徐氏打车_T3出行",
+  "amount": 30.99,
+  "kind": "发票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-25_徐氏打车_滴滴A_31.00.pdf",
+  "date": "2026-08-25",
+  "merchant": "徐氏打车_滴滴A",
+  "amount": 31.0,
+  "kind": "发票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-25_徐氏打车_滴滴B_35.00.pdf",
+  "date": "2026-08-25",
+  "merchant": "徐氏打车_滴滴B",
+  "amount": 35.0,
+  "kind": "发票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-25_徐氏打车_阳光出行_25.33.pdf",
+  "date": "2026-08-25",
+  "merchant": "徐氏打车_阳光出行",
+  "amount": 25.33,
+  "kind": "发票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-26_副导演打车_滴滴A_52.00.pdf",
+  "date": "2026-08-26",
+  "merchant": "副导演打车_滴滴A",
+  "amount": 52.0,
+  "kind": "发票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-26_副导演打车_滴滴B_92.50.pdf",
+  "date": "2026-08-26",
+  "merchant": "副导演打车_滴滴B",
+  "amount": 92.5,
+  "kind": "发票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-26_副导演打车_行程单A.pdf",
+  "date": "2026-08-26",
+  "merchant": "副导演打车_行程单A",
+  "amount": null,
+  "kind": "发票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-26_副导演打车_行程单B.pdf",
+  "date": "2026-08-26",
+  "merchant": "副导演打车_行程单B",
+  "amount": null,
+  "kind": "发票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-26_嵇康打车_滴滴A_23.80.pdf",
+  "date": "2026-08-26",
+  "merchant": "嵇康打车_滴滴A",
+  "amount": 23.8,
+  "kind": "发票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-26_嵇康打车_滴滴B_32.60.pdf",
+  "date": "2026-08-26",
+  "merchant": "嵇康打车_滴滴B",
+  "amount": 32.6,
+  "kind": "发票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-26_嵇康打车_行程单A.pdf",
+  "date": "2026-08-26",
+  "merchant": "嵇康打车_行程单A",
+  "amount": null,
+  "kind": "发票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-26_嵇康打车_行程单B.pdf",
+  "date": "2026-08-26",
+  "merchant": "嵇康打车_行程单B",
+  "amount": null,
+  "kind": "发票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-26_房子打车_滴滴A_102.80.pdf",
+  "date": "2026-08-26",
+  "merchant": "房子打车_滴滴A",
+  "amount": 102.8,
+  "kind": "发票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-26_房子打车_滴滴B_112.40.pdf",
+  "date": "2026-08-26",
+  "merchant": "房子打车_滴滴B",
+  "amount": 112.4,
+  "kind": "发票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-26_房子打车_行程单A.pdf",
+  "date": "2026-08-26",
+  "merchant": "房子打车_行程单A",
+  "amount": null,
+  "kind": "发票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-26_房子打车_行程单B.pdf",
+  "date": "2026-08-26",
+  "merchant": "房子打车_行程单B",
+  "amount": null,
+  "kind": "发票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-26_顺丰速运_付款截图_实付39.jpg",
+  "date": "2026-08-26",
+  "merchant": "顺丰速运_付款截图_实付39",
+  "amount": null,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-26_高铁杭州东-北京南G46_673.00.pdf",
+  "date": "2026-08-26",
+  "merchant": "高铁杭州东-北京南G46",
+  "amount": 673.0,
+  "kind": "发票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-26_高铁退票费G40_134.50.pdf",
+  "date": "2026-08-26",
+  "merchant": "高铁退票费G40",
+  "amount": 134.5,
+  "kind": "发票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-26_高铁退票费G48_215.00.pdf",
+  "date": "2026-08-26",
+  "merchant": "高铁退票费G48",
+  "amount": 215.0,
+  "kind": "发票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-27_吕安打车_滴滴_181.40.pdf",
+  "date": "2026-08-27",
+  "merchant": "吕安打车_滴滴",
+  "amount": 181.4,
+  "kind": "发票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-31_摄影跟机打车_滴滴_41.70.pdf",
+  "date": "2026-08-31",
+  "merchant": "摄影跟机打车_滴滴",
+  "amount": 41.7,
+  "kind": "发票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-31_摄影跟机打车_滴滴_53.00.pdf",
+  "date": "2026-08-31",
+  "merchant": "摄影跟机打车_滴滴",
+  "amount": 53.0,
+  "kind": "发票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-09-11_美术罗_八面汉剑_300.00.pdf",
+  "date": "2026-09-11",
+  "merchant": "美术罗_八面汉剑",
+  "amount": 300.0,
+  "kind": "发票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-09-11_美术罗_羽毛_37.40.pdf",
+  "date": "2026-09-11",
+  "merchant": "美术罗_羽毛",
+  "amount": 37.4,
+  "kind": "发票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-09-14_美术罗_打印_1082.00.pdf",
+  "date": "2026-09-14",
+  "merchant": "美术罗_打印",
+  "amount": 1082.0,
+  "kind": "发票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-09-14_美术罗_道具租赁_360.00.pdf",
+  "date": "2026-09-14",
+  "merchant": "美术罗_道具租赁",
+  "amount": 360.0,
+  "kind": "发票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-09_制片打车_滴滴A_73.10.pdf",
+  "date": "2026-12-09",
+  "merchant": "制片打车_滴滴A",
+  "amount": 73.1,
+  "kind": "发票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-09_制片打车_滴滴B_96.90.pdf",
+  "date": "2026-12-09",
+  "merchant": "制片打车_滴滴B",
+  "amount": 96.9,
+  "kind": "发票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-09_制片打车_用车_63.00.pdf",
+  "date": "2026-12-09",
+  "merchant": "制片打车_用车",
+  "amount": 63.0,
+  "kind": "发票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-09_制片打车_用车行程单.pdf",
+  "date": "2026-12-09",
+  "merchant": "制片打车_用车行程单",
+  "amount": null,
+  "kind": "发票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-09_制片打车_行程单A.pdf",
+  "date": "2026-12-09",
+  "merchant": "制片打车_行程单A",
+  "amount": null,
+  "kind": "发票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-09_制片打车_行程单B.pdf",
+  "date": "2026-12-09",
+  "merchant": "制片打车_行程单B",
+  "amount": null,
+  "kind": "发票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/吕安演员酬金_付款截图_实付2000.jpg",
+  "date": null,
+  "merchant": "吕安演员酬金_付款截图_实付2000",
+  "amount": null,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/器材车费用_付款截图_实付2176.jpg",
+  "date": null,
+  "merchant": "器材车费用_付款截图_实付2176",
+  "amount": null,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/妆造酬金_付款截图_实付5000.jpg",
+  "date": null,
+  "merchant": "妆造酬金_付款截图_实付5000",
+  "amount": null,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/导演酬金_付款截图_实付5000.jpg",
+  "date": null,
+  "merchant": "导演酬金_付款截图_实付5000",
+  "amount": null,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/徐氏演员酬金_付款截图_实付2000.jpg",
+  "date": null,
+  "merchant": "徐氏演员酬金_付款截图_实付2000",
+  "amount": null,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/摄影大助_付款截图_实付2400.jpg",
+  "date": null,
+  "merchant": "摄影大助_付款截图_实付2400",
+  "amount": null,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/美术道具人员酬金_付款截图_实付3000.jpg",
+  "date": null,
+  "merchant": "美术道具人员酬金_付款截图_实付3000",
+  "amount": null,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/长乐亭主演员酬金_付款截图_实付2000.jpg",
+  "date": null,
+  "merchant": "长乐亭主演员酬金_付款截图_实付2000",
+  "amount": null,
+  "kind": "付款截图",
+  "sheet": "shoot"
  }
 ];
