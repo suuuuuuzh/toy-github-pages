@@ -5673,5 +5673,13 @@ const invoiceListExtra = [
   "amount": 2.0,
   "kind": "抵票",
   "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-08-10_8_10_出行午餐（Lexie_付）_抵票_实付91.5.jpg",
+  "date": "2026-08-10",
+  "merchant": "8_10_出行午餐（Lexie_付）_抵票_实付",
+  "amount": 91.5,
+  "kind": "抵票",
+  "sheet": "hz08"
  }
 ];
