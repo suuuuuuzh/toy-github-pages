@@ -5029,5 +5029,13 @@ const invoiceListExtra = [
   "amount": 29.9,
   "kind": "发票",
   "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-08-12_0812_三人奶茶（周海纳、丘麓川、赵馨_实付51.2.pdf",
+  "date": "2026-08-12",
+  "merchant": "0812_三人奶茶（周海纳、丘麓川、赵馨_实付",
+  "amount": 51.2,
+  "kind": "发票",
+  "sheet": "hz08"
  }
 ];
