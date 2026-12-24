@@ -2624,7 +2624,7 @@ const invoiceListExtra = [
   "merchant": "北京京铁列车服务有限公司",
   "amount": null,
   "kind": "发票",
-  "sheet": null
+  "sheet": "hz08"
  },
  {
   "file": "invoices/extra/2026-08-11_堪景租车含保险_付款截图_387.90.png",
@@ -2648,7 +2648,7 @@ const invoiceListExtra = [
   "merchant": "杭州市西湖区大柚作为餐饮店（个体工商户",
   "amount": null,
   "kind": "发票",
-  "sheet": null
+  "sheet": "hz08"
  },
  {
   "file": "invoices/extra/2026-08-12_堪景咖啡_付款截图_30.52.png",
@@ -3576,11 +3576,7 @@ const invoiceListExtra = [
   "merchant": "上海三快智送科技有限公司",
   "amount": 0.7,
   "kind": "发票",
-  "sheet": null,
-  "pool": [
-   "hz08",
-   "shoot"
-  ]
+  "sheet": "hz08"
  },
  {
   "file": "invoices/extra/pool-hangzhou/2026-08-16_上海三快智送科技有限公司_1.20.pdf",
@@ -3648,11 +3644,7 @@ const invoiceListExtra = [
   "merchant": "杭州市西湖区哇哇鹿咖啡馆(个体工商户)",
   "amount": 29.82,
   "kind": "发票",
-  "sheet": null,
-  "pool": [
-   "hz08",
-   "shoot"
-  ]
+  "sheet": "hz08"
  },
  {
   "file": "invoices/extra/pool-hangzhou/2026-08-16_杭州萧山面线制餐饮店_15.90.jpg",
@@ -3672,11 +3664,7 @@ const invoiceListExtra = [
   "merchant": "浙江象鲜科技有限公司",
   "amount": 38.2,
   "kind": "发票",
-  "sheet": null,
-  "pool": [
-   "hz08",
-   "shoot"
-  ]
+  "sheet": "hz08"
  },
  {
   "file": "invoices/extra/pool-hangzhou/2026-08-18_上海三快智送科技有限公司_5.50.pdf",
@@ -3684,11 +3672,7 @@ const invoiceListExtra = [
   "merchant": "上海三快智送科技有限公司",
   "amount": 5.5,
   "kind": "发票",
-  "sheet": null,
-  "pool": [
-   "hz08",
-   "shoot"
-  ]
+  "sheet": "shoot"
  },
  {
   "file": "invoices/extra/pool-hangzhou/2026-08-18_杭州邻家大药房连锁有限公司_25.50.pdf",
@@ -3696,11 +3680,7 @@ const invoiceListExtra = [
   "merchant": "杭州邻家大药房连锁有限公司",
   "amount": 25.5,
   "kind": "发票",
-  "sheet": null,
-  "pool": [
-   "hz08",
-   "shoot"
-  ]
+  "sheet": "shoot"
  },
  {
   "file": "invoices/extra/pool-hangzhou/2026-08-20_杭州盒马网络科技有限公司_106.30.pdf",
@@ -3732,11 +3712,7 @@ const invoiceListExtra = [
   "merchant": "杭州亿川贸易有限公司",
   "amount": 76.0,
   "kind": "发票",
-  "sheet": null,
-  "pool": [
-   "hz08",
-   "shoot"
-  ]
+  "sheet": "shoot"
  },
  {
   "file": "invoices/extra/pool-hangzhou/2026-08-24_杭州勒购汪超市有限公司_38.80.pdf",
@@ -3744,11 +3720,7 @@ const invoiceListExtra = [
   "merchant": "杭州勒购汪超市有限公司",
   "amount": 38.8,
   "kind": "发票",
-  "sheet": null,
-  "pool": [
-   "hz08",
-   "shoot"
-  ]
+  "sheet": "shoot"
  },
  {
   "file": "invoices/extra/pool-hangzhou/2026-08-31_上海泓弈信息科技有限公司_10.00.pdf",
@@ -3864,11 +3836,7 @@ const invoiceListExtra = [
   "merchant": "上海三快智送科技有限公司",
   "amount": 2.4,
   "kind": "发票",
-  "sheet": null,
-  "pool": [
-   "hz08",
-   "shoot"
-  ]
+  "sheet": "hz08"
  },
  {
   "file": "invoices/extra/pool-hangzhou/2026-12-08_上海三快智送科技有限公司_33.10.pdf",
@@ -3888,11 +3856,7 @@ const invoiceListExtra = [
   "merchant": "上海三快智送科技有限公司",
   "amount": 5.3,
   "kind": "发票",
-  "sheet": null,
-  "pool": [
-   "hz08",
-   "shoot"
-  ]
+  "sheet": "hz08"
  },
  {
   "file": "invoices/extra/pool-hangzhou/2026-12-08_上海三快智送科技有限公司_6.30.pdf",
@@ -3900,11 +3864,7 @@ const invoiceListExtra = [
   "merchant": "上海三快智送科技有限公司",
   "amount": 6.3,
   "kind": "发票",
-  "sheet": null,
-  "pool": [
-   "hz08",
-   "shoot"
-  ]
+  "sheet": "hz08"
  },
  {
   "file": "invoices/extra/pool-hangzhou/2026-12-08_抱抱(北京)餐饮管理有限公司_107.20.pdf",
@@ -3972,11 +3932,7 @@ const invoiceListExtra = [
   "merchant": "杭州余杭灶昌小吃店",
   "amount": 404.2,
   "kind": "发票",
-  "sheet": null,
-  "pool": [
-   "hz08",
-   "shoot"
-  ]
+  "sheet": "shoot"
  },
  {
   "file": "invoices/extra/pool-hangzhou/2026-12-09_杭州市西湖区信奋咖啡店_26.48.jpg",
@@ -3984,11 +3940,7 @@ const invoiceListExtra = [
   "merchant": "杭州市西湖区信奋咖啡店(个体工商户)",
   "amount": 26.48,
   "kind": "发票",
-  "sheet": null,
-  "pool": [
-   "hz08",
-   "shoot"
-  ]
+  "sheet": "hz08"
  },
  {
   "file": "invoices/extra/pool-hangzhou/2026-12-09_杭州市西湖区牧成饮品店_54.90.png",
@@ -4032,11 +3984,7 @@ const invoiceListExtra = [
   "merchant": "杭州璞门餐饮管理有限公司",
   "amount": 93.7,
   "kind": "发票",
-  "sheet": null,
-  "pool": [
-   "hz08",
-   "shoot"
-  ]
+  "sheet": "hz08"
  },
  {
   "file": "invoices/extra/pool-hangzhou/2026-12-11_杭州市西湖区舒咖饮品店_12.50.pdf",
@@ -4044,11 +3992,7 @@ const invoiceListExtra = [
   "merchant": "杭州市西湖区舒咖饮品店",
   "amount": 12.5,
   "kind": "发票",
-  "sheet": null,
-  "pool": [
-   "hz08",
-   "shoot"
-  ]
+  "sheet": "hz08"
  },
  {
   "file": "invoices/extra/pool-hangzhou/2026-12-11_杭州市西湖区舒咖饮品店_14.50.pdf",
@@ -4056,11 +4000,7 @@ const invoiceListExtra = [
   "merchant": "杭州市西湖区舒咖饮品店",
   "amount": 14.5,
   "kind": "发票",
-  "sheet": null,
-  "pool": [
-   "hz08",
-   "shoot"
-  ]
+  "sheet": "hz08"
  },
  {
   "file": "invoices/extra/pool-hangzhou/2026-12-13_杭州余杭青萍居小吃店_388.00.jpg",
@@ -4260,11 +4200,7 @@ const invoiceListExtra = [
   "merchant": "杭州文选酒店管理有限公司",
   "amount": 5047.2,
   "kind": "发票",
-  "sheet": null,
-  "pool": [
-   "hz08",
-   "shoot"
-  ]
+  "sheet": "hz08"
  },
  {
   "file": "invoices/extra/pool-hangzhou/2026-12-23_江西顺丰速运有限公司_203.52.pdf",
