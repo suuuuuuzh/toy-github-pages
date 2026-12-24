@@ -4377,5 +4377,21 @@ const invoiceListExtra = [
   "amount": 40.0,
   "kind": "付款截图",
   "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-23_依维柯过路费票据_付款截图_59.00.jpg",
+  "date": "2026-08-23",
+  "merchant": "依维柯过路费票据_付款截图",
+  "amount": 59.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-24_依维柯租车_超时手写单_付款截图_共3110.jpg",
+  "date": "2026-08-24",
+  "merchant": "依维柯租车_超时手写单_付款截图_共3110",
+  "amount": null,
+  "kind": "付款截图",
+  "sheet": "shoot"
  }
 ];

@@ -1890,6 +1890,23 @@ const expenseItems = [
     tpiaoIds: [],
     remark: "[水素] 微信流水 · 美团 · 08/17 18:45。发票待整理",
   },
+  {
+    id: 131,
+    category: "拍摄用车",
+    description: "依维柯租车（超时 12 小时 + 过路费）（Lexie 付）",
+    date: "2026-08-24",
+    amount: 3105,
+    voucherType: "invoice",
+    invoiceFile: "invoices/extra/shoot/2026-08-24_依维柯租车_超时手写单_付款截图_共3110.jpg",
+    invoiceFiles: [
+      "invoices/extra/shoot/2026-08-24_依维柯租车_超时手写单_付款截图_共3110.jpg",
+      "invoices/extra/shoot/2026-08-23_依维柯过路费票据_付款截图_59.00.jpg",
+    ],
+    invoiceCategory: "",
+    invoiceAmount: "",
+    tpiaoIds: [],
+    remark: "[Lexie] 先导片花销整理1210 记 3105；司机手写单写共 3110，差 5 元待确认。23 号留下-阜溪过路费票据 59 元（浙A57K13）。租车发票待开",
+  },
 ];
 
 const tpiaoList = [];
