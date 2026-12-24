@@ -5745,5 +5745,13 @@ const invoiceListExtra = [
   "amount": 98.88,
   "kind": "抵票",
   "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-08-17_8_17_导演花销（Lexie_付）_抵票_实付240.pdf",
+  "date": "2026-08-17",
+  "merchant": "北京京东金禾贸易有限公司",
+  "amount": null,
+  "kind": "抵票",
+  "sheet": "hz08"
  }
 ];
