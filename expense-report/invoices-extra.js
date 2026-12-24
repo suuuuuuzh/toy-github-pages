@@ -5737,5 +5737,13 @@ const invoiceListExtra = [
   "amount": 98.88,
   "kind": "抵票",
   "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-08-09_蕉下户外驱蚊器+3支驱蚊液（堪景户外用）_抵票_实付98.88.pdf",
+  "date": "2026-08-09",
+  "merchant": "蕉下户外驱蚊器+3支驱蚊液（堪景户外用）_抵票_实付",
+  "amount": 98.88,
+  "kind": "抵票",
+  "sheet": "hz08"
  }
 ];
