@@ -1308,7 +1308,7 @@ const expenseItems = [
   {
     id: 89,
     category: "燃油/过路/打车",
-    description: "摄影跟机打车（2 张滴滴发票，Lexie 表里没列）",
+    description: "摄影跟机打车（2 张滴滴发票）",
     date: "2026-08-21",
     amount: 94.7,
     voucherType: "invoice",
@@ -1320,7 +1320,7 @@ const expenseItems = [
     invoiceCategory: "",
     invoiceAmount: 94.7,
     tpiaoIds: [],
-    remark: "⚠ 发票在 Lexie 的先导片整理包里，但她的花销表没这笔，确认要不要报",
+    remark: "发票在 Lexie 的先导片整理包里（她的花销表没列），水素 12-24 确认要报",
   },
   {
     id: 90,
