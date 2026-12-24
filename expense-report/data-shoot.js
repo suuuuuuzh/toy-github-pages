@@ -1905,7 +1905,7 @@ const expenseItems = [
     invoiceCategory: "",
     invoiceAmount: "",
     tpiaoIds: [],
-    remark: "[Lexie] 先导片花销整理1210 记 3105；司机手写单写共 3110，差 5 元待确认。23 号留下-阜溪过路费票据 59 元（浙A57K13）。租车发票待开",
+    remark: "[Lexie] 先导片花销整理1210 记 3105；司机手写单写共 3110，按 Lexie 实付 3105 算。23 号留下-阜溪过路费票据 59 元（浙A57K13）。租车发票待开",
   },
 ];
 
