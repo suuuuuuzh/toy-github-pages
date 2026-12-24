@@ -4997,5 +4997,29 @@ const invoiceListExtra = [
   "amount": null,
   "kind": "发票",
   "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-08-11_堪景停车费长乐森林公园_付款截图_6.00.png",
+  "date": "2026-08-11",
+  "merchant": "堪景停车费长乐森林公园_付款截图",
+  "amount": 6.0,
+  "kind": "付款截图",
+  "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-08-11_晚饭停车费联合大厦_付款截图_16.00.png",
+  "date": "2026-08-11",
+  "merchant": "晚饭停车费联合大厦_付款截图",
+  "amount": 16.0,
+  "kind": "付款截图",
+  "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-08-16_堪景停车费长乐森林公园_付款截图_6.00.png",
+  "date": "2026-08-16",
+  "merchant": "堪景停车费长乐森林公园_付款截图",
+  "amount": 6.0,
+  "kind": "付款截图",
+  "sheet": "hz08"
  }
 ];
