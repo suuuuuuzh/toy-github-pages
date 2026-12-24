@@ -3664,11 +3664,7 @@ const invoiceListExtra = [
   "merchant": "杭州盒马网络科技有限公司",
   "amount": 106.3,
   "kind": "发票",
-  "sheet": null,
-  "pool": [
-   "hz08",
-   "shoot"
-  ]
+  "sheet": "shoot"
  },
  {
   "file": "invoices/extra/pool-hangzhou/2026-08-22_上海三快智送科技有限公司_9.50.pdf",
