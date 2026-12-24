@@ -6009,5 +6009,21 @@ const invoiceListExtra = [
   "amount": 14.9,
   "kind": "抵票",
   "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/无日期_剧组人员保险（Coco_办）_付款截图_实付253-1.png",
+  "date": null,
+  "merchant": "无日期_剧组人员保险（Coco_办）_付款截图_实付253",
+  "amount": 1.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/无日期_剧组人员保险（Coco_办）_付款截图_实付253-2.png",
+  "date": null,
+  "merchant": "无日期_剧组人员保险（Coco_办）_付款截图_实付253",
+  "amount": 2.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
  }
 ];
