@@ -5769,5 +5769,13 @@ const invoiceListExtra = [
   "amount": 2.0,
   "kind": "抵票",
   "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-21_Allan_打印费_实付1200.pdf",
+  "date": "2026-08-21",
+  "merchant": "杭州乐图文化艺术策划有限公司",
+  "amount": null,
+  "kind": "发票",
+  "sheet": "shoot"
  }
 ];
