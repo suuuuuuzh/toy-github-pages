@@ -5305,5 +5305,13 @@ const invoiceListExtra = [
   "amount": 622.0,
   "kind": "发票",
   "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-08-11_8_11_晚饭停车_联合大厦_抵票_实付16.pdf",
+  "date": "2026-08-11",
+  "merchant": "北京滴滴出行科技有限公司",
+  "amount": 86.3,
+  "kind": "抵票",
+  "sheet": "hz08"
  }
 ];
