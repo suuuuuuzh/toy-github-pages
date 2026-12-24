@@ -5905,5 +5905,13 @@ const invoiceListExtra = [
   "amount": 18.5,
   "kind": "抵票",
   "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-08-18_杭州云上泗溪民宿有限公司_68.00.pdf",
+  "date": "2026-08-18",
+  "merchant": "杭州云上泗溪民宿有限公司",
+  "amount": 68.0,
+  "kind": "发票",
+  "sheet": "hz08"
  }
 ];
