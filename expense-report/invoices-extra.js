@@ -6465,5 +6465,13 @@ const invoiceListExtra = [
   "amount": 666.0,
   "kind": "抵票",
   "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-16_周泓熹_高铁_北京南-杭州东_实付668.png",
+  "date": "2026-08-16",
+  "merchant": "周泓熹_高铁_北京南-杭州东_实付668",
+  "amount": null,
+  "kind": "发票",
+  "sheet": "shoot"
  }
 ];
