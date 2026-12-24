@@ -4345,5 +4345,13 @@ const invoiceListExtra = [
   "amount": 2179.11,
   "kind": "发票",
   "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-08-11_设备邮寄北京-杭州_付款截图_实付56.png",
+  "date": "2026-08-11",
+  "merchant": "设备邮寄北京-杭州_付款截图_实付56",
+  "amount": null,
+  "kind": "付款截图",
+  "sheet": "hz08"
  }
 ];
