@@ -5913,5 +5913,13 @@ const invoiceListExtra = [
   "amount": 68.0,
   "kind": "发票",
   "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/shoot/抵票-北京象鲜科技有限公司_发票金额1385.92元.pdf",
+  "date": "2026-12-25",
+  "merchant": "北京象鲜科技有限公司",
+  "amount": 1385.92,
+  "kind": "抵票",
+  "sheet": "shoot"
  }
 ];
