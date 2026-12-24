@@ -1058,14 +1058,12 @@ const expenseItems = [
     invoiceFile: "invoices/extra/hz08/2026-08-13_0813_午饭_3人（周海纳、丘麓川、赵_付款截图_实付68.png",
     invoiceFiles: [
       "invoices/extra/hz08/2026-08-13_0813_午饭_3人（周海纳、丘麓川、赵_付款截图_实付68.png",
-      "invoices/extra/hz08/2026-08-13_0813_午饭_3人（周海纳、丘麓川、赵_抵票_实付68.jpg",
-      "invoices/extra/hz08/2026-08-13_0813_午饭_3人（周海纳、丘麓川、赵_抵票_实付68-2.jpg",
+      "invoices/extra/hz08/2026-08-18_杭州云上泗溪民宿有限公司_68.00.pdf",
     ],
     invoiceCategory: "",
-    invoiceAmount: 59,
+    invoiceAmount: 68,
     tpiaoIds: [],
-    dipiaoFlag: true,
-    remark: "[水素] 微信流水 · 百丈竹家陈姐19857430970 · 08/13 15:35。付款截图已存",
+    remark: "[水素] 微信流水 · 百丈竹家陈姐19857430970 · 08/13 15:35。付款截图已存。12-25 换上真发票 68.00（杭州云上泗溪民宿），原两张抵票撤下",
   },
   {
     id: 60,
