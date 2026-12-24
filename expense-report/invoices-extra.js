@@ -6145,5 +6145,13 @@ const invoiceListExtra = [
   "amount": 371.2,
   "kind": "付款截图",
   "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-20_户外野餐垫_防潮垫_付款截图_实付11.62.png",
+  "date": "2026-08-20",
+  "merchant": "户外野餐垫_防潮垫_付款截图_实付",
+  "amount": 11.62,
+  "kind": "付款截图",
+  "sheet": "shoot"
  }
 ];
