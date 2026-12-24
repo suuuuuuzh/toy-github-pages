@@ -5361,5 +5361,13 @@ const invoiceListExtra = [
   "amount": 702.0,
   "kind": "付款截图",
   "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-20_杭州余杭米渥餐饮店_280.00.pdf",
+  "date": "2026-08-20",
+  "merchant": "杭州余杭米渥餐饮店",
+  "amount": 280.0,
+  "kind": "发票",
+  "sheet": "shoot"
  }
 ];
