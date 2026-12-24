@@ -3267,6 +3267,23 @@ const expenseItems = [
     tpiaoIds: [],
     remark: "[水素] 杭州启智堂中医诊所，发票 10/13 开，已挂。取药跑腿费另见第 5 行。微信流水里没有这笔，付款人和付款记录待补",
   },
+  {
+    id: 213,
+    category: "差旅",
+    description: "章梓琪、罗芸 2人 机票 昆明-杭州",
+    date: "2026-08-17",
+    amount: 2278,
+    voucherType: "invoice",
+    invoiceFile: "invoices/extra/shoot/2026-08-17_章梓琪_罗芸_2人_机票_昆明-杭州_抵票_实付2278.png",
+    invoiceFiles: [
+      "invoices/extra/shoot/2026-08-17_章梓琪_罗芸_2人_机票_昆明-杭州_抵票_实付2278.png",
+      "invoices/extra/shoot/2026-08-17_章梓琪_罗芸_2人_机票_昆明-杭州_付款截图_实付2278.png",
+    ],
+    invoiceCategory: "",
+    invoiceAmount: 2280,
+    tpiaoIds: [],
+    remark: "[水素] 携程 MU5694，订单总价 2280，按实付 2278 记。发票是 16477 的合并票（含别的行程），这里只记这张机票的 2280。付款截图已存",
+  },
 ];
 
 const tpiaoList = [];
