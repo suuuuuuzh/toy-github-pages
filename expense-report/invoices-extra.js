@@ -6281,5 +6281,21 @@ const invoiceListExtra = [
   "amount": 200.0,
   "kind": "发票",
   "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-17_0817_筹备期物资药品_付款截图_实付395.7-1.png",
+  "date": "2026-08-17",
+  "merchant": "0817_筹备期物资药品_付款截图_实付",
+  "amount": 395.7,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-17_0817_筹备期物资药品_付款截图_实付395.7-2.png",
+  "date": "2026-08-17",
+  "merchant": "0817_筹备期物资药品_付款截图_实付",
+  "amount": 395.7,
+  "kind": "付款截图",
+  "sheet": "shoot"
  }
 ];
