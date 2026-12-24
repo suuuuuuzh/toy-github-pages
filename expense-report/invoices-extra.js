@@ -4304,7 +4304,7 @@ const invoiceListExtra = [
   "merchant": "0817-0825_实付",
   "amount": 2179.11,
   "kind": "发票",
-  "sheet": "hz08"
+  "sheet": "_archive"
  },
  {
   "file": "invoices/extra/hz08/2026-08-25_0817-0825_实付2179.11-2.pdf",
@@ -4312,7 +4312,7 @@ const invoiceListExtra = [
   "merchant": "0817-0825_实付",
   "amount": 2179.11,
   "kind": "发票",
-  "sheet": "hz08"
+  "sheet": "_archive"
  },
  {
   "file": "invoices/extra/hz08/2026-08-11_设备邮寄北京-杭州_付款截图_实付56.png",

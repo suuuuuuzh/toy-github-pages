@@ -2917,7 +2917,7 @@ const expenseItems = [
     category: "拍摄用车",
     description: "一嗨租车 8/17–8/25 比亚迪宋Pro（含油费 241.8、ETC 410.6）",
     date: "2026-08-25",
-    amount: 2179.4,
+    amount: 2179.11,
     voucherType: "invoice",
     invoiceFile: "invoices/extra/pool-hangzhou/2026-12-23_一嗨租车服务管理(上海)有限公司_1029.11.pdf",
     invoiceFiles: [
@@ -2927,7 +2927,7 @@ const expenseItems = [
     invoiceCategory: "",
     invoiceAmount: 2179.11,
     tpiaoIds: [],
-    remark: "[水素] 一嗨订单 1244964971，结算单应付 2179.40，可开票 2179.11（差 0.29）。发票两张 1029.11 + 1150.00 已挂。付款人按订单姓名记水素，待确认",
+    remark: "[水素] 一嗨订单 1244964971，按发票金额 2179.11 记（结算单写 2179.40）。发票两张 1029.11 + 1150.00 已挂。水素付",
   },
   {
     id: 194,
@@ -3177,7 +3177,7 @@ const expenseItems = [
   {
     id: 209,
     category: "差旅",
-    description: "高铁 杭州东-北京南 9/1",
+    description: "9/1 水素高铁 杭州东-北京南",
     date: "2026-09-01",
     amount: 622,
     voucherType: "none",
@@ -3188,7 +3188,7 @@ const expenseItems = [
     invoiceCategory: "",
     invoiceAmount: "",
     tpiaoIds: [],
-    remark: "[水素] 12306，8/29 12:02 付。乘车人待确认。发票可在 12306 开。付款截图已存",
+    remark: "[水素] 12306，8/29 12:02 付。水素本人返程。发票可在 12306 开。付款截图已存",
   },
 ];
 

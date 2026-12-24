@@ -96,6 +96,8 @@ def load_sheet_map():
 
 
 def sheet_of(rel, sheet_map):
+    if sheet_map.get(rel) == "_archive":  # 重复副本，哪张表都不显示
+        return "_archive"
     parts = rel.split("/")  # invoices/extra/<slug>/file 或 invoices/extra/file
     if len(parts) >= 4 and parts[2] not in POOLS:
         return parts[2]
