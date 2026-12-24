@@ -6369,5 +6369,101 @@ const invoiceListExtra = [
   "amount": 109.0,
   "kind": "付款截图",
   "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-25_飞猪_九江-北京_改签费_抵票_178.00.pdf",
+  "date": "2026-12-25",
+  "merchant": "飞猪_九江-北京_改签费_抵票",
+  "amount": 178.0,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-25_飞猪_九江-北京_机票_抵票_728.00.pdf",
+  "date": "2026-12-25",
+  "merchant": "飞猪_九江-北京_机票_抵票",
+  "amount": 728.0,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-25_飞猪_北京-南昌_机票_抵票_846.00.pdf",
+  "date": "2026-12-25",
+  "merchant": "飞猪_北京-南昌_机票_抵票",
+  "amount": 846.0,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-25_飞猪_北京-南昌_退票费_抵票_539.00.pdf",
+  "date": "2026-12-25",
+  "merchant": "飞猪_北京-南昌_退票费_抵票",
+  "amount": 539.0,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-25_飞猪_北京-深圳_机票_抵票_1430.00.pdf",
+  "date": "2026-12-25",
+  "merchant": "飞猪_北京-深圳_机票_抵票",
+  "amount": 1430.0,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-25_飞猪_匹兹堡-纽约_机票_抵票_1172.00.pdf",
+  "date": "2026-12-25",
+  "merchant": "飞猪_匹兹堡-纽约_机票_抵票",
+  "amount": 1172.0,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-25_飞猪_拉萨-宜昌_机票_抵票_2032.00.pdf",
+  "date": "2026-12-25",
+  "merchant": "飞猪_拉萨-宜昌_机票_抵票",
+  "amount": 2032.0,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-25_飞猪_景德镇-北京_机票_抵票_740.00.pdf",
+  "date": "2026-12-25",
+  "merchant": "飞猪_景德镇-北京_机票_抵票",
+  "amount": 740.0,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-25_飞猪_景德镇-北京_机票_抵票_790.00.pdf",
+  "date": "2026-12-25",
+  "merchant": "飞猪_景德镇-北京_机票_抵票",
+  "amount": 790.0,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-25_飞猪_杭州-北京_退票费_抵票_160.00.pdf",
+  "date": "2026-12-25",
+  "merchant": "飞猪_杭州-北京_退票费_抵票",
+  "amount": 160.0,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-25_飞猪_纽约-匹兹堡_机票_抵票_935.00.pdf",
+  "date": "2026-12-25",
+  "merchant": "飞猪_纽约-匹兹堡_机票_抵票",
+  "amount": 935.0,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-25_飞猪_襄阳-杭州_机票_抵票_666.00.pdf",
+  "date": "2026-12-25",
+  "merchant": "飞猪_襄阳-杭州_机票_抵票",
+  "amount": 666.0,
+  "kind": "抵票",
+  "sheet": "shoot"
  }
 ];
