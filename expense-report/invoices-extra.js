@@ -3353,5 +3353,1029 @@ const invoiceListExtra = [
   "amount": null,
   "kind": "付款截图",
   "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-06-27_机票_周海纳_北京-成都_780.00.pdf",
+  "date": "2026-06-27",
+  "merchant": "机票_周海纳_北京-成都",
+  "amount": 780.0,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-07-01_机票_周海纳_成都-北京_758.00.pdf",
+  "date": "2026-07-01",
+  "merchant": "机票_周海纳_成都-北京",
+  "amount": 758.0,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-07-02_北京重古餐饮管理有限公司_618.00.pdf",
+  "date": "2026-07-02",
+  "merchant": "北京重古餐饮管理有限公司",
+  "amount": 618.0,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-07-08_北京零号健康管理中心有限公司五棵松店_22.60.pdf",
+  "date": "2026-07-08",
+  "merchant": "北京零号健康管理中心有限公司五棵松店",
+  "amount": 22.6,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-07-28_上海华程西南国际旅行社有限公司_940.00.pdf",
+  "date": "2026-07-28",
+  "merchant": "上海华程西南国际旅行社有限公司",
+  "amount": 940.0,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-08-02_上海三快智送科技有限公司_8.50.pdf",
+  "date": "2026-08-02",
+  "merchant": "上海三快智送科技有限公司",
+  "amount": 8.5,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-08-02_济南金桔国际酒店管理有限公司_242.65.pdf",
+  "date": "2026-08-02",
+  "merchant": "济南金桔国际酒店管理有限公司",
+  "amount": 242.65,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-08-02_瑞幸咖啡(上海)有限公司_109.50.pdf",
+  "date": "2026-08-02",
+  "merchant": "瑞幸咖啡(上海)有限公司",
+  "amount": 109.5,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-08-02_瑞幸咖啡(上海)有限公司_51.60.pdf",
+  "date": "2026-08-02",
+  "merchant": "瑞幸咖啡(上海)有限公司",
+  "amount": 51.6,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-08-02_瑞幸咖啡(上海)有限公司_57.90.pdf",
+  "date": "2026-08-02",
+  "merchant": "瑞幸咖啡(上海)有限公司",
+  "amount": 57.9,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-08-02_腾讯云计算(北京)有限责任公司_988.00.pdf",
+  "date": "2026-08-02",
+  "merchant": "腾讯云计算(北京)有限责任公司",
+  "amount": 988.0,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-08-03_北京瑞吉咖啡有限公司_52.50.pdf",
+  "date": "2026-08-03",
+  "merchant": "北京瑞吉咖啡有限公司",
+  "amount": 52.5,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-08-03_杭州凌动逸行科技有限公司_41.03.pdf",
+  "date": "2026-08-03",
+  "merchant": "杭州凌动逸行科技有限公司",
+  "amount": 41.03,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-08-03_瑞幸咖啡(北京)有限公司_31.70.pdf",
+  "date": "2026-08-03",
+  "merchant": "瑞幸咖啡(北京)有限公司",
+  "amount": 31.7,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-08-03_瑞幸咖啡(太原)有限公司_9.90.pdf",
+  "date": "2026-08-03",
+  "merchant": "瑞幸咖啡(太原)有限公司",
+  "amount": 9.9,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-08-06_上海千易通商贸有限公司_139.20.pdf",
+  "date": "2026-08-06",
+  "merchant": "上海千易通商贸有限公司",
+  "amount": 139.2,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-08-09_青岛瀚海供应链管理有限公司_57.20.pdf",
+  "date": "2026-08-09",
+  "merchant": "青岛瀚海供应链管理有限公司",
+  "amount": 57.2,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-08-10_上海三快智送科技有限公司_0.50.pdf",
+  "date": "2026-08-10",
+  "merchant": "上海三快智送科技有限公司",
+  "amount": 0.5,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-08-16_上海三快智送科技有限公司_0.70.pdf",
+  "date": "2026-08-16",
+  "merchant": "上海三快智送科技有限公司",
+  "amount": 0.7,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-08-16_上海三快智送科技有限公司_1.20.pdf",
+  "date": "2026-08-16",
+  "merchant": "上海三快智送科技有限公司",
+  "amount": 1.2,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-08-16_上海三快智送科技有限公司_3.00.pdf",
+  "date": "2026-08-16",
+  "merchant": "上海三快智送科技有限公司",
+  "amount": 3.0,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-08-16_上海三快智送科技有限公司_5.30.pdf",
+  "date": "2026-08-16",
+  "merchant": "上海三快智送科技有限公司",
+  "amount": 5.3,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-08-16_上海三快智送科技有限公司_6.50.pdf",
+  "date": "2026-08-16",
+  "merchant": "上海三快智送科技有限公司",
+  "amount": 6.5,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-08-16_杭州市西湖区哇哇鹿咖啡馆_20.30.pdf",
+  "date": "2026-08-16",
+  "merchant": "杭州市西湖区哇哇鹿咖啡馆(个体工商户)",
+  "amount": 20.3,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-08-16_杭州市西湖区哇哇鹿咖啡馆_29.82.pdf",
+  "date": "2026-08-16",
+  "merchant": "杭州市西湖区哇哇鹿咖啡馆(个体工商户)",
+  "amount": 29.82,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-08-16_杭州萧山面线制餐饮店_15.90.jpg",
+  "date": "2026-08-16",
+  "merchant": "杭州萧山面线制餐饮店(个体工商户)",
+  "amount": 15.9,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-08-16_浙江象鲜科技有限公司_38.20.pdf",
+  "date": "2026-08-16",
+  "merchant": "浙江象鲜科技有限公司",
+  "amount": 38.2,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-08-18_上海三快智送科技有限公司_5.50.pdf",
+  "date": "2026-08-18",
+  "merchant": "上海三快智送科技有限公司",
+  "amount": 5.5,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-08-18_杭州邻家大药房连锁有限公司_25.50.pdf",
+  "date": "2026-08-18",
+  "merchant": "杭州邻家大药房连锁有限公司",
+  "amount": 25.5,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-08-20_杭州盒马网络科技有限公司_106.30.pdf",
+  "date": "2026-08-20",
+  "merchant": "杭州盒马网络科技有限公司",
+  "amount": 106.3,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-08-22_上海三快智送科技有限公司_9.50.pdf",
+  "date": "2026-08-22",
+  "merchant": "上海三快智送科技有限公司",
+  "amount": 9.5,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-08-24_杭州亿川贸易有限公司_76.00.pdf",
+  "date": "2026-08-24",
+  "merchant": "杭州亿川贸易有限公司",
+  "amount": 76.0,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-08-24_杭州勒购汪超市有限公司_38.80.pdf",
+  "date": "2026-08-24",
+  "merchant": "杭州勒购汪超市有限公司",
+  "amount": 38.8,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-08-31_上海泓弈信息科技有限公司_10.00.pdf",
+  "date": "2026-08-31",
+  "merchant": "上海泓弈信息科技有限公司",
+  "amount": 10.0,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-09-01_杭州市西湖区舒咖饮品店_37.20.pdf",
+  "date": "2026-09-01",
+  "merchant": "杭州市西湖区舒咖饮品店",
+  "amount": 37.2,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-09-07_上海泓弈信息科技有限公司_0.40.pdf",
+  "date": "2026-09-07",
+  "merchant": "上海泓弈信息科技有限公司",
+  "amount": 0.4,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-09-10_北京盒马网络科技有限公司_346.09.pdf",
+  "date": "2026-09-10",
+  "merchant": "北京盒马网络科技有限公司",
+  "amount": 346.09,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-09-13_北京利通出行科技有限公司_17.68.pdf",
+  "date": "2026-09-13",
+  "merchant": "北京利通出行科技有限公司",
+  "amount": 17.68,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-10-20_北京礼宴祯华餐饮有限公司_94.90.pdf",
+  "date": "2026-10-20",
+  "merchant": "北京礼宴祯华餐饮有限公司",
+  "amount": 94.9,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-10-23_北京里丁生活餐饮管理有限公司_101.00.pdf",
+  "date": "2026-10-23",
+  "merchant": "北京里丁生活餐饮管理有限公司",
+  "amount": 101.0,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-12-08_上海三快智送科技有限公司_1.00.pdf",
+  "date": "2026-12-08",
+  "merchant": "上海三快智送科技有限公司",
+  "amount": 1.0,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-12-08_上海三快智送科技有限公司_1.40.pdf",
+  "date": "2026-12-08",
+  "merchant": "上海三快智送科技有限公司",
+  "amount": 1.4,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-12-08_上海三快智送科技有限公司_2.40.pdf",
+  "date": "2026-12-08",
+  "merchant": "上海三快智送科技有限公司",
+  "amount": 2.4,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-12-08_上海三快智送科技有限公司_33.10.pdf",
+  "date": "2026-12-08",
+  "merchant": "上海三快智送科技有限公司",
+  "amount": 33.1,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-12-08_上海三快智送科技有限公司_5.30.pdf",
+  "date": "2026-12-08",
+  "merchant": "上海三快智送科技有限公司",
+  "amount": 5.3,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-12-08_上海三快智送科技有限公司_6.30.pdf",
+  "date": "2026-12-08",
+  "merchant": "上海三快智送科技有限公司",
+  "amount": 6.3,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-12-08_抱抱(北京)餐饮管理有限公司_107.20.pdf",
+  "date": "2026-12-08",
+  "merchant": "抱抱(北京)餐饮管理有限公司",
+  "amount": 107.2,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-12-08_抱抱(北京)餐饮管理有限公司_112.20.pdf",
+  "date": "2026-12-08",
+  "merchant": "抱抱(北京)餐饮管理有限公司",
+  "amount": 112.2,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-12-08_抱抱(北京)餐饮管理有限公司_136.20.pdf",
+  "date": "2026-12-08",
+  "merchant": "抱抱(北京)餐饮管理有限公司",
+  "amount": 136.2,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-12-08_抱抱(北京)餐饮管理有限公司_72.50.pdf",
+  "date": "2026-12-08",
+  "merchant": "抱抱(北京)餐饮管理有限公司",
+  "amount": 72.5,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-12-09_上海三快智送科技有限公司_6.30.pdf",
+  "date": "2026-12-09",
+  "merchant": "上海三快智送科技有限公司",
+  "amount": 6.3,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-12-09_杭州余杭灶昌小吃店_404.20.pdf",
+  "date": "2026-12-09",
+  "merchant": "杭州余杭灶昌小吃店",
+  "amount": 404.2,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-12-09_杭州市西湖区信奋咖啡店_26.48.jpg",
+  "date": "2026-12-09",
+  "merchant": "杭州市西湖区信奋咖啡店(个体工商户)",
+  "amount": 26.48,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-12-09_杭州市西湖区牧成饮品店_54.90.png",
+  "date": "2026-12-09",
+  "merchant": "杭州市西湖区牧成饮品店",
+  "amount": 54.9,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-12-10_北京昌平宝贝向前餐饮有限公司_29.80.pdf",
+  "date": "2026-12-10",
+  "merchant": "北京昌平宝贝向前餐饮有限公司",
+  "amount": 29.8,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-12-10_杭州余杭区五常街道徐志乔餐饮店_283.70.pdf",
+  "date": "2026-12-10",
+  "merchant": "杭州余杭区五常街道徐志乔餐饮店(个体工商户)",
+  "amount": 283.7,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-12-10_杭州璞门餐饮管理有限公司_93.70.png",
+  "date": "2026-12-10",
+  "merchant": "杭州璞门餐饮管理有限公司",
+  "amount": 93.7,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-12-11_杭州市西湖区舒咖饮品店_12.50.pdf",
+  "date": "2026-12-11",
+  "merchant": "杭州市西湖区舒咖饮品店",
+  "amount": 12.5,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-12-11_杭州市西湖区舒咖饮品店_14.50.pdf",
+  "date": "2026-12-11",
+  "merchant": "杭州市西湖区舒咖饮品店",
+  "amount": 14.5,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-12-13_杭州余杭青萍居小吃店_388.00.jpg",
+  "date": "2026-12-13",
+  "merchant": "杭州余杭青萍居小吃店(个体工商户)",
+  "amount": 388.0,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-12-17_深圳市百无量餐饮管理有限公司上海分公司_448.00.pdf",
+  "date": "2026-12-17",
+  "merchant": "深圳市百无量餐饮管理有限公司上海分公司",
+  "amount": 448.0,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-12-19_上海华程西南国际旅行社有限公司_16477.00.pdf",
+  "date": "2026-12-19",
+  "merchant": "上海华程西南国际旅行社有限公司",
+  "amount": 16477.0,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-12-19_上海盒马网络科技有限公司_8.90.pdf",
+  "date": "2026-12-19",
+  "merchant": "上海盒马网络科技有限公司",
+  "amount": 8.9,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-12-19_北京盒马网络科技有限公司_1604.78.pdf",
+  "date": "2026-12-19",
+  "merchant": "北京盒马网络科技有限公司",
+  "amount": 1604.78,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-12-19_北京盒马网络科技有限公司_274.31.pdf",
+  "date": "2026-12-19",
+  "merchant": "北京盒马网络科技有限公司",
+  "amount": 274.31,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-12-19_北京盒马网络科技有限公司_88.00.pdf",
+  "date": "2026-12-19",
+  "merchant": "北京盒马网络科技有限公司",
+  "amount": 88.0,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-12-19_华北盒马网络科技有限公司_102.20.pdf",
+  "date": "2026-12-19",
+  "merchant": "华北盒马网络科技有限公司",
+  "amount": 102.2,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-12-19_杭州盒马网络科技有限公司_28.10.pdf",
+  "date": "2026-12-19",
+  "merchant": "杭州盒马网络科技有限公司",
+  "amount": 28.1,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-12-23_一嗨租车服务管理(上海)有限公司_1029.11.pdf",
+  "date": "2026-12-23",
+  "merchant": "一嗨租车服务管理(上海)有限公司",
+  "amount": 1029.11,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-12-23_上海一嗨汽车租赁有限公司杭州第八分公司_1150.00.pdf",
+  "date": "2026-12-23",
+  "merchant": "上海一嗨汽车租赁有限公司杭州第八分公司",
+  "amount": 1150.0,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-12-23_上海顺泰速运有限公司_74.00.pdf",
+  "date": "2026-12-23",
+  "merchant": "上海顺泰速运有限公司",
+  "amount": 74.0,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-12-23_北京语捷科技有限公司_13.33.pdf",
+  "date": "2026-12-23",
+  "merchant": "北京语捷科技有限公司",
+  "amount": 13.33,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-12-23_北京顺丰速运有限公司_189.00.pdf",
+  "date": "2026-12-23",
+  "merchant": "北京顺丰速运有限公司",
+  "amount": 189.0,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-12-23_山西顺丰速运有限公司_23.00.pdf",
+  "date": "2026-12-23",
+  "merchant": "山西顺丰速运有限公司",
+  "amount": 23.0,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-12-23_广派商业(上海)有限公司北京第二十七分公司_315.00.pdf",
+  "date": "2026-12-23",
+  "merchant": "广派商业(上海)有限公司北京第二十七分公司",
+  "amount": 315.0,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-12-23_杭州文选酒店管理有限公司_5047.20.pdf",
+  "date": "2026-12-23",
+  "merchant": "杭州文选酒店管理有限公司",
+  "amount": 5047.2,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-12-23_江西顺丰速运有限公司_203.52.pdf",
+  "date": "2026-12-23",
+  "merchant": "江西顺丰速运有限公司",
+  "amount": 203.52,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-12-23_深圳市顺丰同城物流有限公司北京分公司_169.74.pdf",
+  "date": "2026-12-23",
+  "merchant": "深圳市顺丰同城物流有限公司北京分公司",
+  "amount": 169.74,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-12-23_顺丰速运有限公司_694.11.pdf",
+  "date": "2026-12-23",
+  "merchant": "顺丰速运有限公司",
+  "amount": 694.11,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/pool-hangzhou/2026-12-24_上海三快智送科技有限公司_0.50.pdf",
+  "date": "2026-12-24",
+  "merchant": "上海三快智送科技有限公司",
+  "amount": 0.5,
+  "kind": "发票",
+  "sheet": null,
+  "pool": [
+   "hz08",
+   "shoot"
+  ]
+ },
+ {
+  "file": "invoices/extra/hz08/2026-08-11_堪景停车费西溪乐谷_付款截图_5.00.png",
+  "date": "2026-08-11",
+  "merchant": "堪景停车费西溪乐谷_付款截图",
+  "amount": 5.0,
+  "kind": "付款截图",
+  "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-08-12_堪景停车费天目里_付款截图_20.00.png",
+  "date": "2026-08-12",
+  "merchant": "堪景停车费天目里_付款截图",
+  "amount": 20.0,
+  "kind": "付款截图",
+  "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-08-13_堪景停车费_付款截图_20.00.png",
+  "date": "2026-08-13",
+  "merchant": "堪景停车费_付款截图",
+  "amount": 20.0,
+  "kind": "付款截图",
+  "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-08-13_堪景停车费天目里_付款截图_10.00.png",
+  "date": "2026-08-13",
+  "merchant": "堪景停车费天目里_付款截图",
+  "amount": 10.0,
+  "kind": "付款截图",
+  "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-19_筹备期停车费_付款截图_20.00.png",
+  "date": "2026-08-19",
+  "merchant": "筹备期停车费_付款截图",
+  "amount": 20.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-21_堪景停车费_付款截图_20.00.png",
+  "date": "2026-08-21",
+  "merchant": "堪景停车费_付款截图",
+  "amount": 20.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-22_停车费_付款截图_60.00.png",
+  "date": "2026-08-22",
+  "merchant": "停车费_付款截图",
+  "amount": 60.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-23_大巴停车费_付款截图_40.00.png",
+  "date": "2026-08-23",
+  "merchant": "大巴停车费_付款截图",
+  "amount": 40.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
  }
 ];

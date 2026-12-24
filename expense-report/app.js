@@ -10,12 +10,27 @@ const fmt = (n) =>
 let baseInvoiceCount = typeof invoiceList !== "undefined" ? invoiceList.length : 0;
 if (typeof invoiceListExtra !== "undefined" && typeof invoiceList !== "undefined") {
   const mySheet = currentSheetSlug();
+  // 有些未分配的票限定了范围（v.pool = 能看到它的报销单）：范围外的表看不到；
+  // 反过来，这些表也不再显示没限定范围的旧票，除非这张表里已经挂着它。
+  const hasPool = invoiceListExtra.some((v) => (v.pool || []).includes(mySheet));
+  let attachedText = "";
+  if (hasPool) {
+    try {
+      attachedText = JSON.stringify(typeof expenseItems !== "undefined" ? expenseItems : []);
+      for (let i = 0; i < localStorage.length; i++) {
+        const k = localStorage.key(i);
+        if (k.endsWith(":" + reportInfo.reportTitle)) attachedText += localStorage.getItem(k);
+      }
+    } catch (e) {}
+  }
   invoiceListExtra.forEach((v) => {
     if (v.sheet && v.sheet !== mySheet) return;
+    if (!v.sheet && v.pool && !v.pool.includes(mySheet)) return;
+    if (!v.sheet && !v.pool && hasPool && !attachedText.includes(v.file)) return;
     if (!invoiceList.some((x) => x.file === v.file)) invoiceList.push(Object.assign({ sheet: null }, v));
   });
 }
-// 未分配的旧票（各表都能看到，在哪张表挂上就归到哪张表）
+// 未分配的票（在哪张表挂上就归到哪张表）
 function isUnassignedInvoice(v) {
   return !!v && "sheet" in v && !v.sheet;
 }
@@ -1107,7 +1122,7 @@ function openInvoicePicker(itemId) {
         <label class="btn-outline upload-lbl">上传抵票<input type="file" class="upload-input" data-kind="dipiao" accept=".pdf,.png,.jpg,.jpeg,.ofd,image/*" multiple hidden /></label>
         <label class="btn-outline upload-lbl">上传付款截图<input type="file" class="upload-input" data-kind="screenshot" accept=".pdf,.png,.jpg,.jpeg,image/*" multiple hidden /></label>
       </div>
-      <label class="picker-loose-toggle muted" style="display:${library.some(isUnassignedInvoice) ? "flex" : "none"}"><input type="checkbox" class="picker-loose" /> 也显示未分配的旧票（${library.filter(isUnassignedInvoice).length} 张）</label>
+      <label class="picker-loose-toggle muted" style="display:${library.some(isUnassignedInvoice) ? "flex" : "none"}"><input type="checkbox" class="picker-loose" /> 也显示未分配的票（${library.filter(isUnassignedInvoice).length} 张）</label>
       <div class="picker-hint muted">打车/机票可把发票和行程单一起选（可多选）。抵票和付款截图会分别标注，抵票下载时文件名带「抵票」前缀。</div>
       <div class="picker-list"></div>
     </div>`;
@@ -1212,7 +1227,7 @@ function openInvoicePicker(itemId) {
         const on = already.has(v.file);
         const near =
           (Math.abs((v.amount || 0) - item.amount) < 0.01 ? ' <span class="pick-near">金额吻合</span>' : "") +
-          (isUnassignedInvoice(v) ? ' <span class="pick-unassigned" title="早期上传、还没归到任何报销单；挂上后就归到这张表">未分配</span>' : "");
+          (isUnassignedInvoice(v) ? ' <span class="pick-unassigned" title="还没归到任何报销单；挂上后就归到这张表">未分配</span>' : "");
         return `<div class="pick-row">
           <div class="pick-info"><b>${esc(v.merchant || "发票")}</b>${near}<br><span class="muted">${esc(v.date || "")} · ${esc(v.kind || "")} · ${v.amount != null ? "¥" + fmt(v.amount) : "金额见文件"}</span></div>
           <a class="btn" href="${esc(invoiceHref(v.file))}" download target="_blank" rel="noopener">看</a>
@@ -1351,7 +1366,7 @@ function renderInvoiceList() {
     ${
       loose.length
         ? `<details class="inv-loose"${open ? " open" : ""}>
-      <summary>未分配的旧票（${loose.length} 张）<span class="muted">· 早期上传、还没归到任何报销单；在这张表挂上哪张，哪张就归到这张表</span></summary>
+      <summary>未分配的票（${loose.length} 张）<span class="muted">· 还没归到任何报销单；在这张表挂上哪张，哪张就归到这张表</span></summary>
       ${table(loose)}
     </details>`
         : ""

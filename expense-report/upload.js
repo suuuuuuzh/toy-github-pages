@@ -404,6 +404,7 @@ function isUnassignedExtra(file) {
   if (typeof invoiceList === "undefined" || !file) return false;
   const v = invoiceList.find((x) => x.file === file);
   if (!v || !("sheet" in v) || v.sheet) return false;
+  if (v.pool) return true;
   const rest = file.slice(LIB_DIR.length + 1);
   return file.indexOf(LIB_DIR + "/") === 0 && rest.indexOf("/") === -1;
 }

@@ -6,6 +6,8 @@
 #   · 新上传的在 invoices/extra/<slug>/ 子文件夹里，sheet = 子文件夹名
 #   · 早期平铺在 invoices/extra/ 下的，归属记在 invoices/extra-sheets.json（{"路径": "slug"}），
 #     页面上挂票时会自动补进去；没记的就是未分配
+#   · POOLS 里的子文件夹是「限定范围的未分配」：sheet 为 null，另带 "pool"（能看到它的报销单 slug 列表），
+#     挂到其中一张表后同样在 extra-sheets.json 里记归属
 import hashlib
 import json
 import os
@@ -16,6 +18,8 @@ ROOT = os.path.dirname(HERE)  # expense-report/
 EXTRA_DIR = os.path.join(ROOT, "invoices", "extra")
 MANIFEST = os.path.join(ROOT, "invoices-extra.js")
 SHEET_MAP = os.path.join(ROOT, "invoices", "extra-sheets.json")
+# 限定范围的未分配票：子文件夹名 → 哪些报销单能看到
+POOLS = {"pool-hangzhou": ["hz08", "shoot"]}
 EXTS = (".pdf", ".png", ".jpg", ".jpeg", ".ofd")
 
 try:
@@ -93,9 +97,14 @@ def load_sheet_map():
 
 def sheet_of(rel, sheet_map):
     parts = rel.split("/")  # invoices/extra/<slug>/file 或 invoices/extra/file
-    if len(parts) >= 4:
+    if len(parts) >= 4 and parts[2] not in POOLS:
         return parts[2]
     return sheet_map.get(rel) or None
+
+
+def pool_of(rel):
+    parts = rel.split("/")
+    return POOLS.get(parts[2]) if len(parts) >= 4 else None
 
 
 def main():
@@ -140,6 +149,12 @@ def main():
         new_entries.append({"file": rel, "date": date, "merchant": merchant, "amount": amount, "kind": kind, "sheet": sheet})
 
     manifest = kept + new_entries
+    for e in manifest:
+        pool = pool_of(e["file"])
+        if pool and not e.get("sheet"):
+            e["pool"] = pool
+        else:
+            e.pop("pool", None)
     out = (
         "// 追加发票库（按报销单分库）：用户分批上传的发票，每条的 sheet = 所属报销单 slug，null = 未分配。\n"
         "// 页面「＋挂发票」只列本表 + 未分配的票。\n"
