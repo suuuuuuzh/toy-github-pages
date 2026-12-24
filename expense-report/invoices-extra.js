@@ -6297,5 +6297,13 @@ const invoiceListExtra = [
   "amount": 395.7,
   "kind": "付款截图",
   "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-21_Coco采购_鲜花_付款截图_271.80.jpg",
+  "date": "2026-08-21",
+  "merchant": "Coco采购_鲜花_付款截图",
+  "amount": 271.8,
+  "kind": "付款截图",
+  "sheet": "shoot"
  }
 ];
