@@ -5053,5 +5053,13 @@ const invoiceListExtra = [
   "amount": 2.0,
   "kind": "付款截图",
   "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-08-10_堪景补给：饮用水、湿巾、电解质水_实付80.41.jpg",
+  "date": "2026-08-10",
+  "merchant": "堪景补给：饮用水、湿巾、电解质水_实付",
+  "amount": 80.41,
+  "kind": "发票",
+  "sheet": "hz08"
  }
 ];
