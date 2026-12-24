@@ -4393,5 +4393,509 @@ const invoiceListExtra = [
   "amount": null,
   "kind": "抵票",
   "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-12_美术_跑腿：酒店-裱画店_付款截图_23.00.jpg",
+  "date": "2026-08-12",
+  "merchant": "美术_跑腿：酒店-裱画店_付款截图",
+  "amount": 23.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-13_美术_木屐-4-双-含运费_付款截图_330.00.jpg",
+  "date": "2026-08-13",
+  "merchant": "美术_木屐-4-双-含运费_付款截图",
+  "amount": 330.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-14_美术_介帻_付款截图_128.80.jpg",
+  "date": "2026-08-14",
+  "merchant": "美术_介帻_付款截图",
+  "amount": 128.8,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-14_美术_八面汉剑_付款截图_300.00.jpg",
+  "date": "2026-08-14",
+  "merchant": "美术_八面汉剑_付款截图",
+  "amount": 300.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-14_美术_内搭-绿直裾-外纱-含运费_付款截图_412.00.jpg",
+  "date": "2026-08-14",
+  "merchant": "美术_内搭-绿直裾-外纱-含运费_付款截图",
+  "amount": 412.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-14_美术_地毯1-2-块_付款截图_170.00.jpg",
+  "date": "2026-08-14",
+  "merchant": "美术_地毯1-2-块_付款截图",
+  "amount": 170.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-14_美术_无字碑定金_付款截图_1300.00.jpg",
+  "date": "2026-08-14",
+  "merchant": "美术_无字碑定金_付款截图",
+  "amount": 1300.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-14_美术_汉服内搭_付款截图_137.20.jpg",
+  "date": "2026-08-14",
+  "merchant": "美术_汉服内搭_付款截图",
+  "amount": 137.2,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-14_美术_汉服分趾袜-6-双_付款截图_172.40.jpg",
+  "date": "2026-08-14",
+  "merchant": "美术_汉服分趾袜-6-双_付款截图",
+  "amount": 172.4,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-15_美术_上衣-纱衣-裙子_付款截图_550.00.jpg",
+  "date": "2026-08-15",
+  "merchant": "美术_上衣-纱衣-裙子_付款截图",
+  "amount": 550.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-15_美术_灰色下裙_付款截图_29.16.jpg",
+  "date": "2026-08-15",
+  "merchant": "美术_灰色下裙_付款截图",
+  "amount": 29.16,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-15_美术_薄直裾_付款截图_111.36.jpg",
+  "date": "2026-08-15",
+  "merchant": "美术_薄直裾_付款截图",
+  "amount": 111.36,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-16_美术_下裙_付款截图_278.00.jpg",
+  "date": "2026-08-16",
+  "merchant": "美术_下裙_付款截图",
+  "amount": 278.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-16_美术_包包_付款截图_150.00.jpg",
+  "date": "2026-08-16",
+  "merchant": "美术_包包_付款截图",
+  "amount": 150.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-16_美术_布条_付款截图_34.90.jpg",
+  "date": "2026-08-16",
+  "merchant": "美术_布条_付款截图",
+  "amount": 34.9,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-16_美术_怀谷居汉服补差价-用了腰带_付款截图_16.00.jpg",
+  "date": "2026-08-16",
+  "merchant": "美术_怀谷居汉服补差价-用了腰带_付款截图",
+  "amount": 16.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-16_美术_短纱衣-退款没成功_付款截图_248.00-2.jpg",
+  "date": "2026-08-16",
+  "merchant": "美术_短纱衣-退款没成功_付款截图",
+  "amount": 248.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-16_美术_短纱衣-退款没成功_付款截图_248.00.jpg",
+  "date": "2026-08-16",
+  "merchant": "美术_短纱衣-退款没成功_付款截图",
+  "amount": 248.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-16_美术_腰封_付款截图_49.00.jpg",
+  "date": "2026-08-16",
+  "merchant": "美术_腰封_付款截图",
+  "amount": 49.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-16_美术_长纱衣-退款没成功_付款截图_298.00-2.jpg",
+  "date": "2026-08-16",
+  "merchant": "美术_长纱衣-退款没成功_付款截图",
+  "amount": 298.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-16_美术_长纱衣-退款没成功_付款截图_298.00.jpg",
+  "date": "2026-08-16",
+  "merchant": "美术_长纱衣-退款没成功_付款截图",
+  "amount": 298.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-16_美术_鞋带-攀膊-发带-含减免_付款截图_85.00.jpg",
+  "date": "2026-08-16",
+  "merchant": "美术_鞋带-攀膊-发带-含减免_付款截图",
+  "amount": 85.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-17_美术_刀剪刀铅笔_付款截图_14.10.jpg",
+  "date": "2026-08-17",
+  "merchant": "美术_刀剪刀铅笔_付款截图",
+  "amount": 14.1,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-17_美术_地毯2-竹席-按尺寸_付款截图_73.92.jpg",
+  "date": "2026-08-17",
+  "merchant": "美术_地毯2-竹席-按尺寸_付款截图",
+  "amount": 73.92,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-17_美术_桌子_付款截图_145.00.jpg",
+  "date": "2026-08-17",
+  "merchant": "美术_桌子_付款截图",
+  "amount": 145.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-17_美术_油纸伞-3-把_付款截图_166.80.jpg",
+  "date": "2026-08-17",
+  "merchant": "美术_油纸伞-3-把_付款截图",
+  "amount": 166.8,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-17_美术_笔刷颜料喷壶_付款截图_88.28-2.jpg",
+  "date": "2026-08-17",
+  "merchant": "美术_笔刷颜料喷壶_付款截图",
+  "amount": 88.28,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-17_美术_笔刷颜料喷壶_付款截图_88.28.jpg",
+  "date": "2026-08-17",
+  "merchant": "美术_笔刷颜料喷壶_付款截图",
+  "amount": 88.28,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-17_美术_胶水毛笔墨汁_付款截图_27.75.jpg",
+  "date": "2026-08-17",
+  "merchant": "美术_胶水毛笔墨汁_付款截图",
+  "amount": 27.75,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-17_美术_花篮1_付款截图_101.00.jpg",
+  "date": "2026-08-17",
+  "merchant": "美术_花篮1_付款截图",
+  "amount": 101.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-18_美术_大漆葫芦_付款截图_88.00.jpg",
+  "date": "2026-08-18",
+  "merchant": "美术_大漆葫芦_付款截图",
+  "amount": 88.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-18_美术_装裱-现场工具-14-件_付款截图_217.86.jpg",
+  "date": "2026-08-18",
+  "merchant": "美术_装裱-现场工具-14-件_付款截图",
+  "amount": 217.86,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-18_美术_道具箱_付款截图_27.50.jpg",
+  "date": "2026-08-18",
+  "merchant": "美术_道具箱_付款截图",
+  "amount": 27.5,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-19_美术_山鸡羽毛_付款截图_30.40.jpg",
+  "date": "2026-08-19",
+  "merchant": "美术_山鸡羽毛_付款截图",
+  "amount": 30.4,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-19_美术_手套_付款截图_19.49.jpg",
+  "date": "2026-08-19",
+  "merchant": "美术_手套_付款截图",
+  "amount": 19.49,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-19_美术_抹布笔刷喷壶_付款截图_29.45.jpg",
+  "date": "2026-08-19",
+  "merchant": "美术_抹布笔刷喷壶_付款截图",
+  "amount": 29.45,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-19_美术_模型胶热熔胶_付款截图_73.60.jpg",
+  "date": "2026-08-19",
+  "merchant": "美术_模型胶热熔胶_付款截图",
+  "amount": 73.6,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-19_美术_紫色长直裾_付款截图_429.00.jpg",
+  "date": "2026-08-19",
+  "merchant": "美术_紫色长直裾_付款截图",
+  "amount": 429.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-19_美术_羽毛邮费_付款截图_7.00.jpg",
+  "date": "2026-08-19",
+  "merchant": "美术_羽毛邮费_付款截图",
+  "amount": 7.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-19_美术_胶带鱼线胶水针线_付款截图_35.66-2.jpg",
+  "date": "2026-08-19",
+  "merchant": "美术_胶带鱼线胶水针线_付款截图",
+  "amount": 35.66,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-19_美术_胶带鱼线胶水针线_付款截图_35.66.jpg",
+  "date": "2026-08-19",
+  "merchant": "美术_胶带鱼线胶水针线_付款截图",
+  "amount": 35.66,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-19_美术_高锰酸钾_付款截图_9.88.jpg",
+  "date": "2026-08-19",
+  "merchant": "美术_高锰酸钾_付款截图",
+  "amount": 9.88,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-20_美术_屏风微喷打印-第-2-单_付款截图_176.00.jpg",
+  "date": "2026-08-20",
+  "merchant": "美术_屏风微喷打印-第-2-单_付款截图",
+  "amount": 176.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-20_美术_屏风微喷打印_付款截图_876.00.jpg",
+  "date": "2026-08-20",
+  "merchant": "美术_屏风微喷打印_付款截图",
+  "amount": 876.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-20_美术_屏风打印补运费_付款截图_30.00.jpg",
+  "date": "2026-08-20",
+  "merchant": "美术_屏风打印补运费_付款截图",
+  "amount": 30.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-20_美术_屏风架子1_付款截图_768.00.jpg",
+  "date": "2026-08-20",
+  "merchant": "美术_屏风架子1_付款截图",
+  "amount": 768.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-20_美术_花瓶2_付款截图_168.00.jpg",
+  "date": "2026-08-20",
+  "merchant": "美术_花瓶2_付款截图",
+  "amount": 168.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-20_美术_调色用盆口罩_付款截图_16.70.jpg",
+  "date": "2026-08-20",
+  "merchant": "美术_调色用盆口罩_付款截图",
+  "amount": 16.7,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-20_美术_香炉_付款截图_260.00.jpg",
+  "date": "2026-08-20",
+  "merchant": "美术_香炉_付款截图",
+  "amount": 260.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-20_美术_鼓风机-测试用_付款截图_59.50.jpg",
+  "date": "2026-08-20",
+  "merchant": "美术_鼓风机-测试用_付款截图",
+  "amount": 59.5,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-21_美术_无字碑尾款-含运费_付款截图_1900.00.jpg",
+  "date": "2026-08-21",
+  "merchant": "美术_无字碑尾款-含运费_付款截图",
+  "amount": 1900.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-21_美术_花瓶1_付款截图_308.96.jpg",
+  "date": "2026-08-21",
+  "merchant": "美术_花瓶1_付款截图",
+  "amount": 308.96,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-21_美术_货拉拉：酒店-裱画店_付款截图_28.00.jpg",
+  "date": "2026-08-21",
+  "merchant": "美术_货拉拉：酒店-裱画店_付款截图",
+  "amount": 28.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-21_美术_跑腿：裁缝店-酒店_付款截图_11.00.jpg",
+  "date": "2026-08-21",
+  "merchant": "美术_跑腿：裁缝店-酒店_付款截图",
+  "amount": 11.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-21_美术_铲子箱子_付款截图_42.20.jpg",
+  "date": "2026-08-21",
+  "merchant": "美术_铲子箱子_付款截图",
+  "amount": 42.2,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-21_美术_顺丰运费：道具库-酒店_付款截图_22.50.jpg",
+  "date": "2026-08-21",
+  "merchant": "美术_顺丰运费：道具库-酒店_付款截图",
+  "amount": 22.5,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-22_美术_颜料胶水_付款截图_10.40.jpg",
+  "date": "2026-08-22",
+  "merchant": "美术_颜料胶水_付款截图",
+  "amount": 10.4,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-23_美术_屏风装裱费_付款截图_700.00.jpg",
+  "date": "2026-08-23",
+  "merchant": "美术_屏风装裱费_付款截图",
+  "amount": 700.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-23_美术_暴风机退货邮费-暴风机-406-已退款_付款截图_30.00-2.jpg",
+  "date": "2026-08-23",
+  "merchant": "美术_暴风机退货邮费-暴风机-406-已退款_付款截图",
+  "amount": 30.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-23_美术_暴风机退货邮费-暴风机-406-已退款_付款截图_30.00-3.jpg",
+  "date": "2026-08-23",
+  "merchant": "美术_暴风机退货邮费-暴风机-406-已退款_付款截图",
+  "amount": 30.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-23_美术_暴风机退货邮费-暴风机-406-已退款_付款截图_30.00.jpg",
+  "date": "2026-08-23",
+  "merchant": "美术_暴风机退货邮费-暴风机-406-已退款_付款截图",
+  "amount": 30.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-23_美术_货拉拉：裱画店-酒店_付款截图_28.00.jpg",
+  "date": "2026-08-23",
+  "merchant": "美术_货拉拉：裱画店-酒店_付款截图",
+  "amount": 28.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-09-11_美术_无字碑发票税点-3_付款截图_96.00.jpg",
+  "date": "2026-09-11",
+  "merchant": "美术_无字碑发票税点-3_付款截图",
+  "amount": 96.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
  }
 ];
