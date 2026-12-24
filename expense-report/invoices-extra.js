@@ -6089,5 +6089,61 @@ const invoiceListExtra = [
   "amount": 16.0,
   "kind": "付款截图",
   "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-08-10_顺丰寄耳机-北京到杭州_付款截图_51.00.png",
+  "date": "2026-08-10",
+  "merchant": "顺丰寄耳机-北京到杭州_付款截图",
+  "amount": 51.0,
+  "kind": "付款截图",
+  "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-19_Coco订餐_新白鹿_付款截图_336.20.jpg",
+  "date": "2026-08-19",
+  "merchant": "Coco订餐_新白鹿_付款截图",
+  "amount": 336.2,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-19_Coco订餐_施家八大碗_付款截图_400.10.jpg",
+  "date": "2026-08-19",
+  "merchant": "Coco订餐_施家八大碗_付款截图",
+  "amount": 400.1,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-20_Coco订餐_快鳄_付款截图_398.68.jpg",
+  "date": "2026-08-20",
+  "merchant": "Coco订餐_快鳄_付款截图",
+  "amount": 398.68,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-20_Coco订餐_新白鹿_付款截图_98.20.jpg",
+  "date": "2026-08-20",
+  "merchant": "Coco订餐_新白鹿_付款截图",
+  "amount": 98.2,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-21_Coco订餐_施家八大碗_付款截图_262.60.jpg",
+  "date": "2026-08-21",
+  "merchant": "Coco订餐_施家八大碗_付款截图",
+  "amount": 262.6,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-21_Coco订餐_沙县小吃_付款截图_371.20.jpg",
+  "date": "2026-08-21",
+  "merchant": "Coco订餐_沙县小吃_付款截图",
+  "amount": 371.2,
+  "kind": "付款截图",
+  "sheet": "shoot"
  }
 ];

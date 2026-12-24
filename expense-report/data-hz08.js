@@ -916,12 +916,13 @@ const expenseItems = [
     invoiceFiles: [
       "invoices/extra/hz08/2026-08-11_设备邮寄北京-杭州_抵票_实付56.pdf",
       "invoices/extra/hz08/2026-08-11_设备邮寄北京-杭州_付款截图_实付56.png",
+      "invoices/extra/hz08/2026-08-10_顺丰寄耳机-北京到杭州_付款截图_51.00.png",
     ],
     invoiceCategory: "",
     invoiceAmount: 169.74,
     tpiaoIds: [],
     dipiaoFlag: true,
-    remark: "[水素] 微信流水 · 顺丰速运 · 08/11 15:49。抵票已挂",
+    remark: "[水素] 微信流水 · 顺丰速运 · 08/11 15:49。抵票已挂。寄的是耳机，8/10 下单；实付 56 = 运费 51 + 保价费 5",
   },
   {
     id: 52,
