@@ -6001,5 +6001,13 @@ const invoiceListExtra = [
   "amount": 286.01,
   "kind": "抵票",
   "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/抵票-滴滴电子发票 1.pdf",
+  "date": "2026-12-25",
+  "merchant": "北京滴滴出行科技有限公司",
+  "amount": 14.9,
+  "kind": "抵票",
+  "sheet": "shoot"
  }
 ];
