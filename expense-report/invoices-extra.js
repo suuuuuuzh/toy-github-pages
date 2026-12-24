@@ -5817,5 +5817,21 @@ const invoiceListExtra = [
   "amount": 13.65,
   "kind": "付款截图",
   "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-20_制作费用-录音设备租金8.21-8.24_付款截图_实付119-1.jpg",
+  "date": "2026-08-20",
+  "merchant": "制作费用-录音设备租金-_付款截图_实付119",
+  "amount": 8.21,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-20_制作费用-录音设备租金8.21-8.24_付款截图_实付119-2.jpg",
+  "date": "2026-08-20",
+  "merchant": "制作费用-录音设备租金-_付款截图_实付119",
+  "amount": 8.21,
+  "kind": "付款截图",
+  "sheet": "shoot"
  }
 ];
