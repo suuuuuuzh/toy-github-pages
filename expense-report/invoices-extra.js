@@ -6161,5 +6161,13 @@ const invoiceListExtra = [
   "amount": 137.91,
   "kind": "付款截图",
   "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/抵票-IMG_7824.JPG",
+  "date": null,
+  "merchant": "IMG",
+  "amount": 7824.0,
+  "kind": "抵票",
+  "sheet": "shoot"
  }
 ];
