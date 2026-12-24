@@ -3233,5 +3233,13 @@ const invoiceListExtra = [
   "amount": null,
   "kind": "发票",
   "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-21_器材租赁费用_付款截图_实付9300.png",
+  "date": "2026-08-21",
+  "merchant": "器材租赁费用_付款截图_实付9300",
+  "amount": null,
+  "kind": "付款截图",
+  "sheet": "shoot"
  }
 ];
