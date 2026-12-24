@@ -3345,5 +3345,13 @@ const invoiceListExtra = [
   "amount": 23.0,
   "kind": "付款截图",
   "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-08-11_8_11_堪景高速费（浙江周大福创建公路_付款截图_实付11.png",
+  "date": "2026-08-11",
+  "merchant": "8_11_堪景高速费（浙江周大福创建公路_付款截图_实付11",
+  "amount": null,
+  "kind": "付款截图",
+  "sheet": "hz08"
  }
 ];
