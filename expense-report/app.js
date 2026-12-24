@@ -195,6 +195,7 @@ function mergeSelected() {
     category: src[0].category,
     description: src.map((s) => s.description).filter(Boolean).join("；") || src[0].description,
     date: src.map((s) => s.date).filter(Boolean).sort()[0] || src[0].date,
+    payTime: (src.slice().sort((a, b) => (payKey(a) < payKey(b) ? -1 : 1))[0] || {}).payTime,
     amount: Math.round(src.reduce((s, i) => s + Number(i.amount || 0), 0) * 100) / 100,
     voucherType: files.length ? "invoice" : "none",
     invoiceFile: files[0] || "",
@@ -252,6 +253,44 @@ function orderRank(id) {
   const arr = loadOrder();
   const i = arr.indexOf(id);
   return i === -1 ? 1e9 : i;
+}
+// ---- 餐费按实际支付时间排 ----
+// 数据里带 payTime 字段（"HH:MM:SS"，空串 = 只知道日期）的餐饮类目：固定按 日期+支付时间 排，页面上按天分组
+function isTimedMeal(item) {
+  return /餐饮/.test(item.category || "") && expenseItems.some((i) => i.category === item.category && i.payTime !== undefined);
+}
+function payKey(item) {
+  return (item.date || "9999") + " " + (item.payTime || "~");
+}
+function rowCompare(a, b) {
+  if (a.category === b.category && isTimedMeal(a)) {
+    const x = payKey(a), y = payKey(b);
+    if (x !== y) return x < y ? -1 : 1;
+  }
+  return orderRank(a.id) - orderRank(b.id);
+}
+// 导出用：餐费在原来的位置上按支付时间重排，其它行不动
+function itemsForExport() {
+  const out = expenseItems.slice();
+  Array.from(new Set(out.filter(isTimedMeal).map((i) => i.category))).forEach((cat) => {
+    const at = [];
+    out.forEach((it, i) => it.category === cat && at.push(i));
+    const sorted = at.map((i) => out[i]).sort(rowCompare);
+    at.forEach((i, k) => (out[i] = sorted[k]));
+  });
+  return out;
+}
+function dayHeadHtml(date, list) {
+  const d = /^\d{4}-\d\d-\d\d$/.test(date) ? new Date(date + "T00:00:00") : null;
+  const label = d ? `${d.getMonth() + 1}/${d.getDate()} 周${"日一二三四五六"[d.getDay()]}` : date || "没有日期";
+  const sum = list.reduce((s, i) => s + Number(i.amount || 0), 0);
+  return `<tr class="day-row"><td colspan="10"><b>${esc(label)}</b><span>${list.length} 笔 · ¥${fmt(sum)}</span></td></tr>`;
+}
+function payTimeHtml(item) {
+  if (!isTimedMeal(item)) return "";
+  return item.payTime
+    ? `<span class="pay-time">${esc(item.payTime.replace(/(\d\d:\d\d):\d\d/g, "$1"))}</span>`
+    : `<span class="pay-time pay-time-none">没有支付时间</span>`;
 }
 // 在同类目内上移/下移
 function moveRow(id, dir) {
@@ -586,17 +625,22 @@ function renderExpenseTable() {
     .forEach((cat) => {
       expenseItems
         .filter((r) => r.category === cat)
-        .sort((a, b) => orderRank(a.id) - orderRank(b.id))
+        .sort(rowCompare)
         .forEach((it) => (numMap[it.id] = ++seq));
     });
 
   const cats = Array.from(new Set(rows.map((r) => r.category))).sort((a, b) => prio(a) - prio(b));
   let body = "<tbody>";
   cats.forEach((cat) => {
-    const group = rows.filter((r) => r.category === cat).sort((a, b) => orderRank(a.id) - orderRank(b.id));
+    const group = rows.filter((r) => r.category === cat).sort(rowCompare);
     const sub = group.reduce((s, i) => s + Number(i.amount || 0), 0);
     body += `<tr class="cat-row"><td colspan="10"><span class="cat-row-name">${esc(cat)}</span><span class="cat-row-meta">${group.length} 笔 · ¥${fmt(sub)}</span></td></tr>`;
-    body += group.map(rowHtml).join("");
+    if (group.length && isTimedMeal(group[0])) {
+      Array.from(new Set(group.map((i) => i.date || ""))).forEach((day) => {
+        const list = group.filter((i) => (i.date || "") === day);
+        body += dayHeadHtml(day, list) + list.map(rowHtml).join("");
+      });
+    } else body += group.map(rowHtml).join("");
   });
   body += "</tbody>";
 
@@ -637,13 +681,14 @@ function rowHtml(item) {
   const opBtn = isMerged
     ? `<button class="row-op unmerge-btn" data-id="${item.id}" title="拆开合并">拆开</button>`
     : `<input type="checkbox" class="merge-cb" data-id="${item.id}" ${selectedForMerge.has(item.id) ? "checked" : ""} title="勾选后可与其他行合并" />${delBtn}`;
-  const grip = `<span class="drag-grip" data-id="${item.id}" title="按住拖动，可在同类目内调整顺序">⠿</span>`;
+  // 餐费固定按支付时间排，不给拖
+  const grip = isTimedMeal(item) ? "" : `<span class="drag-grip" data-id="${item.id}" title="按住拖动，可在同类目内调整顺序">⠿</span>`;
   return `
       <tr class="${hasInvoice(item) ? "row-invoice" : hasDipiao(item) ? "row-dipiao" : hasScreenshot(item) ? "row-shot" : "row-none"}" data-row-id="${item.id}" data-row-cat="${esc(item.category)}">
         <td><div class="num-cell">${grip}${opBtn}<span>${num}</span></div></td>
         <td>${catSelect(item)}</td>
         <td class="desc-cell"><input class="desc-input" data-id="${item.id}" value="${esc(item.description || "")}" placeholder="这笔花在哪…" /></td>
-        <td><input class="date-input" data-id="${item.id}" value="${esc(item.date || "")}" placeholder="YYYY-MM-DD" /></td>
+        <td><input class="date-input" data-id="${item.id}" value="${esc(item.date || "")}" placeholder="YYYY-MM-DD" />${payTimeHtml(item)}</td>
         <td class="amount-cell"><input class="amt-input" data-id="${item.id}" value="${item.amount}" inputmode="decimal" /></td>
         <td>${effectiveBadge(item)}</td>
         <td class="invoice-cell">${invoiceCell(item)}</td>
@@ -679,7 +724,12 @@ function wireRowInputs(root) {
     })
   );
   root.querySelectorAll(".date-input").forEach((inp) =>
-    inp.addEventListener("change", () => setField(Number(inp.getAttribute("data-id")), "date", inp.value.trim()))
+    inp.addEventListener("change", () => {
+      const id = Number(inp.getAttribute("data-id"));
+      setField(id, "date", inp.value.trim());
+      const it = expenseItems.find((i) => i.id === id);
+      if (it && isTimedMeal(it)) renderExpenseTable();
+    })
   );
   root.querySelectorAll(".invcat-input").forEach((inp) =>
     inp.addEventListener("change", () => setField(Number(inp.getAttribute("data-id")), "invoiceCategory", inp.value.trim()))

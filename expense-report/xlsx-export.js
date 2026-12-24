@@ -316,7 +316,7 @@ function downloadBlob(blob, filename) {
 
 // 当前报销单 → 实支单 Excel（返回 Blob）
 function shizhidanBlob() {
-  const rows = expenseItems.map((it) => ({
+  const rows = itemsForExport().map((it) => ({
     date: it.date,
     cat: it.category,
     desc: it.description || "",
@@ -356,7 +356,7 @@ async function exportPackage(btn) {
   const label = btn ? btn.textContent : "";
   const say = (t) => btn && (btn.textContent = t);
   const files = [];
-  const csv = [["序号", "日期", "类目", "说明", "实付金额", "发票金额", "票据文件"]];
+  const csv = [["序号", "日期", "支付时间", "类目", "说明", "实付金额", "发票金额", "票据文件"]];
   const missing = [];
   const used = new Set();
   const seen = {};
@@ -365,8 +365,9 @@ async function exportPackage(btn) {
   expenseItems.forEach((it) => (total += typeof itemInvoices === "function" ? itemInvoices(it).length : 0));
   let done = 0;
   try {
-    for (let i = 0; i < expenseItems.length; i++) {
-      const it = expenseItems[i];
+    const ordered = itemsForExport();
+    for (let i = 0; i < ordered.length; i++) {
+      const it = ordered[i];
       const no = String(i + 1).padStart(pad, "0");
       const names = [];
       const list = typeof itemInvoices === "function" ? itemInvoices(it) : [];
@@ -397,7 +398,7 @@ async function exportPackage(btn) {
         }
       }
       const inv = it.invoiceAmount === "" || it.invoiceAmount == null ? "" : Number(it.invoiceAmount);
-      csv.push([i + 1, it.date || "", it.category || "", it.description || "", Number(it.amount || 0), inv, names.join(" ; ")]);
+      csv.push([i + 1, it.date || "", it.payTime || "", it.category || "", it.description || "", Number(it.amount || 0), inv, names.join(" ; ")]);
     }
     say("正在生成 Excel…");
     const xlsx = new Uint8Array(await shizhidanBlob().arrayBuffer());

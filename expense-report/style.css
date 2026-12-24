@@ -492,3 +492,9 @@ tr.flash td { animation: flashbg 2s ease; }
 #expense-table .inv-chip { padding: 0 5px; font-size: 11px; max-width: 150px; flex: 0 0 auto; }
 #expense-table .attach-btn, #expense-table .dipiao-toggle { padding: 1px 7px; font-size: 11px; white-space: nowrap; flex: 0 0 auto; }
 #expense-table .row-op { padding: 0 5px; }
+
+/* 餐费按天分组 + 实际支付时间 */
+#expense-table tr.day-row td { background: #f8fafc; padding: 4px 12px; font-size: 13px; border-top: 1px solid #dbe3ee; }
+tr.day-row span { color: var(--color-muted); font-size: 12px; margin-left: 10px; font-variant-numeric: tabular-nums; }
+.pay-time { display: block; padding: 0 6px; font-size: 12px; line-height: 1.3; color: var(--color-muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.pay-time-none { color: #b45309; }
