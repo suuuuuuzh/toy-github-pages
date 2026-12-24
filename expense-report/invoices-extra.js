@@ -5429,5 +5429,13 @@ const invoiceListExtra = [
   "amount": 387.9,
   "kind": "付款截图",
   "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-18_电解质水两箱闲鱼_付款截图_79.50.jpg",
+  "date": "2026-08-18",
+  "merchant": "电解质水两箱闲鱼_付款截图",
+  "amount": 79.5,
+  "kind": "付款截图",
+  "sheet": "shoot"
  }
 ];

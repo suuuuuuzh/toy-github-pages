@@ -3284,6 +3284,22 @@ const expenseItems = [
     tpiaoIds: [],
     remark: "[水素] 携程 MU5694，订单总价 2280，按实付 2278 记。发票是 16477 的合并票（含别的行程），这里只记这张机票的 2280。付款截图已存",
   },
+  {
+    id: 214,
+    category: "杂费及备用金",
+    description: "电解质水 两箱（闲鱼）",
+    date: "2026-08-18",
+    amount: 79.5,
+    voucherType: "invoice",
+    invoiceFile: "invoices/extra/shoot/2026-08-18_电解质水两箱闲鱼_付款截图_79.50.jpg",
+    invoiceFiles: [
+      "invoices/extra/shoot/2026-08-18_电解质水两箱闲鱼_付款截图_79.50.jpg",
+    ],
+    invoiceCategory: "",
+    invoiceAmount: "",
+    tpiaoIds: [],
+    remark: "[水素] 8/18 买，闲鱼转账给杨***有，支付宝 8/29 16:14 付（二手平台，一般没有发票）。付款截图已存",
+  },
 ];
 
 const tpiaoList = [];
