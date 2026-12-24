@@ -5313,5 +5313,53 @@ const invoiceListExtra = [
   "amount": 86.3,
   "kind": "抵票",
   "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-08-13_喜茶第1单_付款截图_19.00.jpg",
+  "date": "2026-08-13",
+  "merchant": "喜茶第1单_付款截图",
+  "amount": 19.0,
+  "kind": "付款截图",
+  "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-08-13_喜茶第2单_付款截图_16.50.jpg",
+  "date": "2026-08-13",
+  "merchant": "喜茶第2单_付款截图",
+  "amount": 16.5,
+  "kind": "付款截图",
+  "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-08-13_喜茶第3单_付款截图_19.00.jpg",
+  "date": "2026-08-13",
+  "merchant": "喜茶第3单_付款截图",
+  "amount": 19.0,
+  "kind": "付款截图",
+  "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-08-13_堪景晚饭四粒豆子_付款截图_154.00.jpg",
+  "date": "2026-08-13",
+  "merchant": "堪景晚饭四粒豆子_付款截图",
+  "amount": 154.0,
+  "kind": "付款截图",
+  "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-08-13_面包CycleCycle天目里_付款截图_54.00.jpg",
+  "date": "2026-08-13",
+  "merchant": "面包CycleCycle天目里_付款截图",
+  "amount": 54.0,
+  "kind": "付款截图",
+  "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-08-14_堪景租车滴滴_付款截图_702.00.jpg",
+  "date": "2026-08-14",
+  "merchant": "堪景租车滴滴_付款截图",
+  "amount": 702.0,
+  "kind": "付款截图",
+  "sheet": "hz08"
  }
 ];
