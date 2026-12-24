@@ -5037,5 +5037,21 @@ const invoiceListExtra = [
   "amount": null,
   "kind": "付款截图",
   "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-08-13_0813_堪景门票三人（周海纳、丘麓川、_付款截图_实付179-1.png",
+  "date": "2026-08-13",
+  "merchant": "0813_堪景门票三人（周海纳、丘麓川、_付款截图_实付179",
+  "amount": 1.0,
+  "kind": "付款截图",
+  "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-08-13_0813_堪景门票三人（周海纳、丘麓川、_付款截图_实付179-2.png",
+  "date": "2026-08-13",
+  "merchant": "0813_堪景门票三人（周海纳、丘麓川、_付款截图_实付179",
+  "amount": 2.0,
+  "kind": "付款截图",
+  "sheet": "hz08"
  }
 ];
