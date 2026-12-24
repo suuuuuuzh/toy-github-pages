@@ -3161,5 +3161,13 @@ const invoiceListExtra = [
   "amount": null,
   "kind": "付款截图",
   "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/硬盘两笔_拼多多订单_付款截图.jpg",
+  "date": null,
+  "merchant": "硬盘两笔_拼多多订单_付款截图",
+  "amount": null,
+  "kind": "付款截图",
+  "sheet": "shoot"
  }
 ];
