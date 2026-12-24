@@ -4941,5 +4941,21 @@ const invoiceListExtra = [
   "amount": 21.8,
   "kind": "发票",
   "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-08-12_0812_夜宵（周海纳、丘麓川、赵馨怡）_实付22.4-1.jpg",
+  "date": "2026-08-12",
+  "merchant": "0812_夜宵（周海纳、丘麓川、赵馨怡）_实付",
+  "amount": 22.4,
+  "kind": "发票",
+  "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-08-12_0812_夜宵（周海纳、丘麓川、赵馨怡）_实付22.4-2.png",
+  "date": "2026-08-12",
+  "merchant": "0812_夜宵（周海纳、丘麓川、赵馨怡）_实付",
+  "amount": 22.4,
+  "kind": "发票",
+  "sheet": "hz08"
  }
 ];
