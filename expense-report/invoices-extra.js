@@ -6169,5 +6169,117 @@ const invoiceListExtra = [
   "amount": 7824.0,
   "kind": "抵票",
   "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-19_屈臣氏电解质水_56.05.jpg",
+  "date": "2026-08-19",
+  "merchant": "屈臣氏电解质水",
+  "amount": 56.05,
+  "kind": "发票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-09-04_砍柴刀大号_30.76.jpg",
+  "date": "2026-09-04",
+  "merchant": "砍柴刀大号",
+  "amount": 30.76,
+  "kind": "发票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-09-04_砍柴刀小号_26.01.jpg",
+  "date": "2026-09-04",
+  "merchant": "砍柴刀小号",
+  "amount": 26.01,
+  "kind": "发票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-09-05_农夫山泉整箱_31.10.jpg",
+  "date": "2026-09-05",
+  "merchant": "农夫山泉整箱",
+  "amount": 31.1,
+  "kind": "发票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-09-07_冷敷凝胶_抵票_185.95.jpg",
+  "date": "2026-09-07",
+  "merchant": "冷敷凝胶_抵票",
+  "amount": 185.95,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-09-17_胡记糕点_抵票_66.03.jpg",
+  "date": "2026-09-17",
+  "merchant": "胡记糕点_抵票",
+  "amount": 66.03,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-09-18_上山喝茶茶叶_抵票_185.70.jpg",
+  "date": "2026-09-18",
+  "merchant": "上山喝茶茶叶_抵票",
+  "amount": 185.7,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-09-18_微热山丘凤梨酥_抵票_76.25.jpg",
+  "date": "2026-09-18",
+  "merchant": "微热山丘凤梨酥_抵票",
+  "amount": 76.25,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-09-27_桂花绿豆糕_抵票_22.90.jpg",
+  "date": "2026-09-27",
+  "merchant": "桂花绿豆糕_抵票",
+  "amount": 22.9,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-19_北京昊超天猫超市_抵票_160.81.jpg",
+  "date": "2026-12-19",
+  "merchant": "北京昊超天猫超市_抵票",
+  "amount": 160.81,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-19_天津昊超抹茶液_抵票_17.32.jpg",
+  "date": "2026-12-19",
+  "merchant": "天津昊超抹茶液_抵票",
+  "amount": 17.32,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-19_天猫物流服务费_抵票_6.00.jpg",
+  "date": "2026-12-19",
+  "merchant": "天猫物流服务费_抵票",
+  "amount": 6.0,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-19_杭州昊超酒精棉片棉签_抵票_7.84.jpg",
+  "date": "2026-12-19",
+  "merchant": "杭州昊超酒精棉片棉签_抵票",
+  "amount": 7.84,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-25_天猫超市卡_200.00.jpg",
+  "date": "2026-12-25",
+  "merchant": "天猫超市卡",
+  "amount": 200.0,
+  "kind": "发票",
+  "sheet": "shoot"
  }
 ];
