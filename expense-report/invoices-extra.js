@@ -5297,5 +5297,13 @@ const invoiceListExtra = [
   "amount": 74.75,
   "kind": "付款截图",
   "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-09-01_高铁杭州东-北京南G46_622.00.pdf",
+  "date": "2026-09-01",
+  "merchant": "高铁杭州东-北京南G46",
+  "amount": 622.0,
+  "kind": "发票",
+  "sheet": "shoot"
  }
 ];

@@ -3180,15 +3180,16 @@ const expenseItems = [
     description: "9/1 水素高铁 杭州东-北京南",
     date: "2026-09-01",
     amount: 622,
-    voucherType: "none",
-    invoiceFile: "invoices/extra/shoot/2026-09-01_高铁杭州东-北京南_付款截图_622.00.jpg",
+    voucherType: "invoice",
+    invoiceFile: "invoices/extra/shoot/2026-09-01_高铁杭州东-北京南G46_622.00.pdf",
     invoiceFiles: [
+      "invoices/extra/shoot/2026-09-01_高铁杭州东-北京南G46_622.00.pdf",
       "invoices/extra/shoot/2026-09-01_高铁杭州东-北京南_付款截图_622.00.jpg",
     ],
     invoiceCategory: "",
-    invoiceAmount: "",
+    invoiceAmount: 622,
     tpiaoIds: [],
-    remark: "[水素] 12306，8/29 12:02 付。水素本人返程。发票可在 12306 开。付款截图已存",
+    remark: "[水素] 12306，8/29 12:02 付。水素本人返程。G46，发票已挂。付款截图已存",
   },
 ];
 
