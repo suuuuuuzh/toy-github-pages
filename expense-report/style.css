@@ -480,3 +480,15 @@ tr.flash td { animation: flashbg 2s ease; }
 .inv-loose > summary { cursor: pointer; font-weight: 600; font-size: 14px; padding: 6px 0; }
 .inv-loose > summary .muted { font-weight: 400; font-size: 12px; margin-left: 6px; }
 .picker-loose-toggle { align-items: center; gap: 6px; padding: 0 16px 6px; font-size: 12px; cursor: pointer; }
+
+/* ---- 明细表紧凑行高（12-24 她要求行矮一点）：缩内边距、票据小标签横排不换行、按钮变小 ---- */
+#expense-table td { padding: 3px 6px; }
+#expense-table th { padding: 6px 6px; white-space: nowrap; }
+#expense-table tr.cat-row td { padding: 5px 8px; }
+#expense-table .badge { white-space: nowrap; padding: 1px 7px; font-size: 11px; }
+#expense-table .desc-input, #expense-table .date-input, #expense-table .amt-input, #expense-table .cat-input,
+#expense-table .invcat-input, #expense-table .invamt-input, #expense-table .remark-input { padding: 2px 5px; font-size: 13px; }
+#expense-table .inv-wrap { gap: 3px; flex-wrap: nowrap; overflow-x: auto; max-width: 340px; scrollbar-width: thin; }
+#expense-table .inv-chip { padding: 0 5px; font-size: 11px; max-width: 150px; flex: 0 0 auto; }
+#expense-table .attach-btn, #expense-table .dipiao-toggle { padding: 1px 7px; font-size: 11px; white-space: nowrap; flex: 0 0 auto; }
+#expense-table .row-op { padding: 0 5px; }
