@@ -5937,5 +5937,21 @@ const invoiceListExtra = [
   "amount": null,
   "kind": "抵票",
   "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/抵票-摩拜信息技术有限公司_发票金额107.25元.pdf",
+  "date": "2026-12-25",
+  "merchant": "摩拜信息技术有限公司",
+  "amount": 107.25,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/抵票-摩拜信息技术有限公司_发票金额44.78元.pdf",
+  "date": "2026-12-25",
+  "merchant": "摩拜信息技术有限公司",
+  "amount": 44.78,
+  "kind": "抵票",
+  "sheet": "shoot"
  }
 ];
