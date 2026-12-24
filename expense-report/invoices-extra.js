@@ -5401,5 +5401,13 @@ const invoiceListExtra = [
   "amount": 500.0,
   "kind": "发票",
   "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-19_杭州启智堂中医诊所_中药_536.00.pdf",
+  "date": "2026-08-19",
+  "merchant": "杭州启智堂中医诊所_中药",
+  "amount": 536.0,
+  "kind": "发票",
+  "sheet": "shoot"
  }
 ];

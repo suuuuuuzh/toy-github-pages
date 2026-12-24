@@ -3229,6 +3229,22 @@ const expenseItems = [
     tpiaoIds: [],
     remark: "[水素] 杭州余杭觅享咖啡馆，发票 10/13 开，已挂。8/19–8/26 期间的咖啡合开一张；微信流水里没有这笔，付款人和付款记录待补",
   },
+  {
+    id: 212,
+    category: "杂费及备用金",
+    description: "0819 筹备期中药",
+    date: "2026-08-19",
+    amount: 536,
+    voucherType: "invoice",
+    invoiceFile: "invoices/extra/shoot/2026-08-19_杭州启智堂中医诊所_中药_536.00.pdf",
+    invoiceFiles: [
+      "invoices/extra/shoot/2026-08-19_杭州启智堂中医诊所_中药_536.00.pdf",
+    ],
+    invoiceCategory: "",
+    invoiceAmount: 536,
+    tpiaoIds: [],
+    remark: "[水素] 杭州启智堂中医诊所，发票 10/13 开，已挂。取药跑腿费另见第 5 行。微信流水里没有这笔，付款人和付款记录待补",
+  },
 ];
 
 const tpiaoList = [];
