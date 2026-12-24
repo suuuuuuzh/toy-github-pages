@@ -5961,5 +5961,45 @@ const invoiceListExtra = [
   "amount": null,
   "kind": "付款截图",
   "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/抵票-上汽享道出行电子发票.pdf",
+  "date": "2026-12-25",
+  "merchant": "享道出行（上海）科技股份有限公司",
+  "amount": null,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/抵票-滴滴电子发票A.pdf",
+  "date": "2026-12-25",
+  "merchant": "江西滴滴出行科技有限公司",
+  "amount": 18.8,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/抵票-滴滴电子发票B(1).pdf",
+  "date": "2026-12-25",
+  "merchant": "上海滴滴畅行科技有限公司",
+  "amount": 1.0,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/抵票-滴滴电子发票B(2).pdf",
+  "date": "2026-12-25",
+  "merchant": "上海滴滴畅行科技有限公司",
+  "amount": 2.0,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/抵票-滴滴电子发票C.pdf",
+  "date": "2026-12-25",
+  "merchant": "北京滴滴出行科技有限公司",
+  "amount": 286.01,
+  "kind": "抵票",
+  "sheet": "shoot"
  }
 ];
