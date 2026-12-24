@@ -5889,5 +5889,13 @@ const invoiceListExtra = [
   "amount": 31.3,
   "kind": "抵票",
   "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/抵票-上海三快智送科技有限公司_发票金额46.35元.pdf",
+  "date": "2026-12-25",
+  "merchant": "上海三快智送科技有限公司",
+  "amount": 46.35,
+  "kind": "抵票",
+  "sheet": "shoot"
  }
 ];
