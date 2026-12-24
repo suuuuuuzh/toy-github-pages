@@ -5577,5 +5577,13 @@ const invoiceListExtra = [
   "amount": null,
   "kind": "付款截图",
   "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-08-14_8_14_晚奶茶_实付31.8.pdf",
+  "date": "2026-08-14",
+  "merchant": "8_14_晚奶茶_实付",
+  "amount": 31.8,
+  "kind": "发票",
+  "sheet": "hz08"
  }
 ];
