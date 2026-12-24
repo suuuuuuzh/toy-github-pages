@@ -4989,5 +4989,13 @@ const invoiceListExtra = [
   "amount": 4.0,
   "kind": "发票",
   "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-08-15_8_15_堪景门票_3人_瑶琳国家森灵公_实付174.pdf",
+  "date": "2026-08-15",
+  "merchant": "万程（上海）旅行社有限公司",
+  "amount": null,
+  "kind": "发票",
+  "sheet": "hz08"
  }
 ];
