@@ -5481,5 +5481,13 @@ const invoiceListExtra = [
   "amount": 2028.81,
   "kind": "发票",
   "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-20_遮雨布_实付27.4.png",
+  "date": "2026-08-20",
+  "merchant": "遮雨布_实付",
+  "amount": 27.4,
+  "kind": "发票",
+  "sheet": "shoot"
  }
 ];
