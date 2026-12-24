@@ -4917,5 +4917,13 @@ const invoiceListExtra = [
   "amount": 42.5,
   "kind": "发票",
   "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-08-15_堪景晚饭3人_尹红餐饮_113.10.pdf",
+  "date": "2026-08-15",
+  "merchant": "堪景晚饭3人_尹红餐饮",
+  "amount": 113.1,
+  "kind": "发票",
+  "sheet": "hz08"
  }
 ];

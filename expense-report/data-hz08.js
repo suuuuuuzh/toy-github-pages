@@ -351,11 +351,12 @@ const expenseItems = [
     invoiceFile: "invoices/extra/2026-08-15_堪景晚饭3人_付款截图_132.83.png",
     invoiceFiles: [
       "invoices/extra/2026-08-15_堪景晚饭3人_付款截图_132.83.png",
+      "invoices/extra/hz08/2026-08-15_堪景晚饭3人_尹红餐饮_113.10.pdf",
     ],
     invoiceCategory: "",
-    invoiceAmount: "",
+    invoiceAmount: 113.1,
     tpiaoIds: [],
-    remark: "[水素] 美团外卖两单：张记肠粉店-广式生滚粥（西溪银泰店）113.10（6件）+ 面总管（西溪天街店）19.73（2件）= 132.83。发票待开",
+    remark: "[水素] 美团外卖两单：张记肠粉店-广式生滚粥（西溪银泰店）113.10（6件）+ 面总管（西溪天街店）19.73（2件）= 132.83。张记肠粉 113.10 的发票已挂（杭州尹红餐饮），面总管 19.73 发票待开",
   },
   {
     id: 23,
