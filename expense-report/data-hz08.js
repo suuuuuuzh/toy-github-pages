@@ -797,10 +797,10 @@ const expenseItems = [
     date: "2026-08-12",
     amount: 22.4,
     voucherType: "invoice",
-    invoiceFile: "invoices/extra/pool-hangzhou/2026-08-16_杭州萧山面线制餐饮店_15.90.jpg",
+    invoiceFile: "invoices/extra/hz08/2026-08-12_0812_夜宵（周海纳、丘麓川、赵馨怡）_实付22.4-1.jpg",
     invoiceFiles: [
-      "invoices/extra/pool-hangzhou/2026-08-16_杭州萧山面线制餐饮店_15.90.jpg",
-      "invoices/extra/pool-hangzhou/2026-08-16_上海三快智送科技有限公司_6.50.pdf",
+      "invoices/extra/hz08/2026-08-12_0812_夜宵（周海纳、丘麓川、赵馨怡）_实付22.4-1.jpg",
+      "invoices/extra/hz08/2026-08-12_0812_夜宵（周海纳、丘麓川、赵馨怡）_实付22.4-2.png",
     ],
     invoiceCategory: "",
     invoiceAmount: 22.4,
