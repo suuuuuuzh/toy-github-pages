@@ -5473,5 +5473,13 @@ const invoiceListExtra = [
   "amount": 60.97,
   "kind": "发票",
   "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-23_硬盘1_实付2028.81.pdf",
+  "date": "2026-08-23",
+  "merchant": "硬盘1_实付",
+  "amount": 2028.81,
+  "kind": "发票",
+  "sheet": "shoot"
  }
 ];
