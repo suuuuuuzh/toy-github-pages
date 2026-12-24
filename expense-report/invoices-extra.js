@@ -5061,5 +5061,13 @@ const invoiceListExtra = [
   "amount": 80.41,
   "kind": "发票",
   "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-08-09_驱蚊水喷雾_3瓶（堪景户外用）_付款截图_实付12.3.png",
+  "date": "2026-08-09",
+  "merchant": "驱蚊水喷雾_3瓶（堪景户外用）_付款截图_实付",
+  "amount": 12.3,
+  "kind": "付款截图",
+  "sheet": "hz08"
  }
 ];
