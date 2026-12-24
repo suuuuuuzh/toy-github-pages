@@ -5777,5 +5777,45 @@ const invoiceListExtra = [
   "amount": null,
   "kind": "发票",
   "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-19_均悦充充电_付款截图_8.75.jpg",
+  "date": "2026-08-19",
+  "merchant": "均悦充充电_付款截图",
+  "amount": 8.75,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-21_中石油加油_付款截图_343.94.jpg",
+  "date": "2026-08-21",
+  "merchant": "中石油加油_付款截图",
+  "amount": 343.94,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-21_均悦充充电_付款截图_11.77.jpg",
+  "date": "2026-08-21",
+  "merchant": "均悦充充电_付款截图",
+  "amount": 11.77,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-22_滴滴租车_付款截图_213.00.jpg",
+  "date": "2026-08-22",
+  "merchant": "滴滴租车_付款截图",
+  "amount": 213.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-23_均悦充充电_付款截图_13.65.jpg",
+  "date": "2026-08-23",
+  "merchant": "均悦充充电_付款截图",
+  "amount": 13.65,
+  "kind": "付款截图",
+  "sheet": "shoot"
  }
 ];
