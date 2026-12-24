@@ -6505,5 +6505,13 @@ const invoiceListExtra = [
   "amount": 26.88,
   "kind": "抵票",
   "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-25_北京昊超零食_抵票_57.61.jpg",
+  "date": "2026-12-25",
+  "merchant": "北京昊超零食_抵票",
+  "amount": 57.61,
+  "kind": "抵票",
+  "sheet": "shoot"
  }
 ];
