@@ -3,7 +3,7 @@
 // 金额为 null 时用发票库里认出来的票面金额。
 // 刚改的内容先记在本浏览器（CATDP_KEY），提交进仓库、线上更新后自动清掉。
 // 依赖 app.js / upload.js 的全局函数，都在运行时才调用。
-const CATDP_SHEETS = ["shoot"]; // 哪些报销单开这个功能
+const CATDP_SHEETS = ["shoot", "hz08"]; // 哪些报销单开这个功能
 const CATDP_FILE = "category-dipiao.json";
 const CATDP_KEY = "expense-catdipiao:" + (typeof reportInfo !== "undefined" ? reportInfo.reportTitle : "default");
 let catdpServer = {}; // 仓库里这张表的 { 大类: { 路径: 金额 } }
