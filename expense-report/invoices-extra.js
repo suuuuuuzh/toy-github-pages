@@ -5593,5 +5593,13 @@ const invoiceListExtra = [
   "amount": 72.6,
   "kind": "付款截图",
   "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-08-11_8_11_堪景午饭_3人_抵票_实付215.pdf",
+  "date": "2026-08-11",
+  "merchant": "北京元古下午茶餐饮管理有限公司",
+  "amount": null,
+  "kind": "抵票",
+  "sheet": "hz08"
  }
 ];
