@@ -5265,5 +5265,13 @@ const invoiceListExtra = [
   "amount": 49.9,
   "kind": "付款截图",
   "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-08-11_08_11_夜宵3人_实付84.9.png",
+  "date": "2026-08-11",
+  "merchant": "08_11_夜宵3人_实付",
+  "amount": 84.9,
+  "kind": "发票",
+  "sheet": "hz08"
  }
 ];
