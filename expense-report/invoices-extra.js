@@ -5929,5 +5929,13 @@ const invoiceListExtra = [
   "amount": 18.21,
   "kind": "抵票",
   "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-25_顺丰寄书籍（宁波）_抵票_实付13.pdf",
+  "date": "2026-08-25",
+  "merchant": "顺丰速运有限公司",
+  "amount": null,
+  "kind": "抵票",
+  "sheet": "shoot"
  }
 ];
