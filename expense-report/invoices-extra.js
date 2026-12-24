@@ -5421,5 +5421,13 @@ const invoiceListExtra = [
   "amount": null,
   "kind": "付款截图",
   "sheet": "_archive"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-08-11_堪景租车_8_11-8_13（含保险）_付款截图_实付387.9.png",
+  "date": "2026-08-11",
+  "merchant": "堪景租车_8_11-8_13（含保险）_付款截图_实付",
+  "amount": 387.9,
+  "kind": "付款截图",
+  "sheet": "hz08"
  }
 ];
