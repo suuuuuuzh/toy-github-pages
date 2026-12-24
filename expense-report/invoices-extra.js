@@ -5705,5 +5705,13 @@ const invoiceListExtra = [
   "amount": 74.75,
   "kind": "抵票",
   "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-08-16_8_16_堪景景点观光车票_3人_抵票_实付30.png",
+  "date": "2026-08-16",
+  "merchant": "8_16_堪景景点观光车票_3人_抵票_实付30",
+  "amount": null,
+  "kind": "抵票",
+  "sheet": "hz08"
  }
 ];
