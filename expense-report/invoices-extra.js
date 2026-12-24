@@ -4901,5 +4901,21 @@ const invoiceListExtra = [
   "amount": 42.5,
   "kind": "发票",
   "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-08-15_8_15_早饭咖啡_实付42.5-1.png",
+  "date": "2026-08-15",
+  "merchant": "8_15_早饭咖啡_实付",
+  "amount": 42.5,
+  "kind": "发票",
+  "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-08-15_8_15_早饭咖啡_实付42.5-2.png",
+  "date": "2026-08-15",
+  "merchant": "8_15_早饭咖啡_实付",
+  "amount": 42.5,
+  "kind": "发票",
+  "sheet": "hz08"
  }
 ];
