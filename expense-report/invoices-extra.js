@@ -3217,5 +3217,13 @@ const invoiceListExtra = [
   "amount": null,
   "kind": "付款截图",
   "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/无日期_硬盘：闪迪大师企业级桌面硬盘_8TB（拼_实付2488.99.png",
+  "date": null,
+  "merchant": "无日期_硬盘：闪迪大师企业级桌面硬盘_8TB（拼_实付",
+  "amount": 2488.99,
+  "kind": "发票",
+  "sheet": "shoot"
  }
 ];
