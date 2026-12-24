@@ -5465,5 +5465,13 @@ const invoiceListExtra = [
   "amount": null,
   "kind": "抵票",
   "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-08-13_8_13_堪景加油_实付60.97.pdf",
+  "date": "2026-08-13",
+  "merchant": "8_13_堪景加油_实付",
+  "amount": 60.97,
+  "kind": "发票",
+  "sheet": "hz08"
  }
 ];
