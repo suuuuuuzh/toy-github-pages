@@ -3273,5 +3273,77 @@ const invoiceListExtra = [
   "amount": null,
   "kind": "发票",
   "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-08-11_堪景高速费龙门古镇-仙宅_付款截图_29.00.png",
+  "date": "2026-08-11",
+  "merchant": "堪景高速费龙门古镇-仙宅_付款截图",
+  "amount": 29.0,
+  "kind": "付款截图",
+  "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-08-13_堪景加油中国石油_付款截图_236.45.png",
+  "date": "2026-08-13",
+  "merchant": "堪景加油中国石油_付款截图",
+  "amount": 236.45,
+  "kind": "付款截图",
+  "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-08-13_堪景加油中海联城西_付款截图_60.97.png",
+  "date": "2026-08-13",
+  "merchant": "堪景加油中海联城西_付款截图",
+  "amount": 60.97,
+  "kind": "付款截图",
+  "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-08-13_堪景高速费五常-阜溪_付款截图_30.00.png",
+  "date": "2026-08-13",
+  "merchant": "堪景高速费五常-阜溪_付款截图",
+  "amount": 30.0,
+  "kind": "付款截图",
+  "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-08-13_堪景高速费瓶窑-紫金港_付款截图_16.00.png",
+  "date": "2026-08-13",
+  "merchant": "堪景高速费瓶窑-紫金港_付款截图",
+  "amount": 16.0,
+  "kind": "付款截图",
+  "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-08-13_堪景高速费百丈-径山_付款截图_12.00.png",
+  "date": "2026-08-13",
+  "merchant": "堪景高速费百丈-径山_付款截图",
+  "amount": 12.0,
+  "kind": "付款截图",
+  "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-08-14_堪景高速费瓶窑-百丈_付款截图_17.00.png",
+  "date": "2026-08-14",
+  "merchant": "堪景高速费瓶窑-百丈_付款截图",
+  "amount": 17.0,
+  "kind": "付款截图",
+  "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-08-15_堪景高速费余杭-富阳西_付款截图_23.00.png",
+  "date": "2026-08-15",
+  "merchant": "堪景高速费余杭-富阳西_付款截图",
+  "amount": 23.0,
+  "kind": "付款截图",
+  "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-08-15_堪景高速费富阳西-余杭_付款截图_23.00.png",
+  "date": "2026-08-15",
+  "merchant": "堪景高速费富阳西-余杭_付款截图",
+  "amount": 23.0,
+  "kind": "付款截图",
+  "sheet": "hz08"
  }
 ];
