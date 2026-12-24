@@ -378,14 +378,15 @@ const expenseItems = [
     date: "2026-08-16",
     amount: 305.91,
     voucherType: "invoice",
-    invoiceFile: "invoices/extra/2026-08-16_堪景加油_付款截图_305.91.png",
+    invoiceFile: "invoices/extra/hz08/2026-08-16_杭州余杭杭石交通能源_汽油_305.91.pdf",
     invoiceFiles: [
+      "invoices/extra/hz08/2026-08-16_杭州余杭杭石交通能源_汽油_305.91.pdf",
       "invoices/extra/2026-08-16_堪景加油_付款截图_305.91.png",
     ],
     invoiceCategory: "",
-    invoiceAmount: "",
+    invoiceAmount: 305.91,
     tpiaoIds: [],
-    remark: "[水素] 中国石化销售股份有限公司浙江石油分公司，微信支付。发票待开",
+    remark: "[水素] 中国石化销售股份有限公司浙江石油分公司，微信支付。发票已挂（杭州余杭杭石交通能源，95 号 37.08 升）",
   },
   {
     id: 24,

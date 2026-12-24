@@ -5417,5 +5417,13 @@ const invoiceListExtra = [
   "amount": 54.5,
   "kind": "发票",
   "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-08-16_杭州余杭杭石交通能源_汽油_305.91.pdf",
+  "date": "2026-08-16",
+  "merchant": "杭州余杭杭石交通能源_汽油",
+  "amount": 305.91,
+  "kind": "发票",
+  "sheet": "hz08"
  }
 ];
