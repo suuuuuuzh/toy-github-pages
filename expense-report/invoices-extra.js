@@ -5641,5 +5641,13 @@ const invoiceListExtra = [
   "amount": 3.0,
   "kind": "抵票",
   "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-08-13_0813_午饭_3人（周海纳、丘麓川、赵_抵票_实付68.jpg",
+  "date": "2026-08-13",
+  "merchant": "0813_午饭_3人（周海纳、丘麓川、赵_抵票_实付68",
+  "amount": null,
+  "kind": "抵票",
+  "sheet": "hz08"
  }
 ];
