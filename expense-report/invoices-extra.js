@@ -3732,11 +3732,7 @@ const invoiceListExtra = [
   "merchant": "北京盒马网络科技有限公司",
   "amount": 346.09,
   "kind": "发票",
-  "sheet": null,
-  "pool": [
-   "hz08",
-   "shoot"
-  ]
+  "sheet": "shoot"
  },
  {
   "file": "invoices/extra/pool-hangzhou/2026-09-13_北京利通出行科技有限公司_17.68.pdf",
@@ -4004,11 +4000,7 @@ const invoiceListExtra = [
   "merchant": "上海盒马网络科技有限公司",
   "amount": 8.9,
   "kind": "发票",
-  "sheet": null,
-  "pool": [
-   "hz08",
-   "shoot"
-  ]
+  "sheet": "_archive"
  },
  {
   "file": "invoices/extra/pool-hangzhou/2026-12-19_北京盒马网络科技有限公司_1604.78.pdf",
@@ -4016,11 +4008,7 @@ const invoiceListExtra = [
   "merchant": "北京盒马网络科技有限公司",
   "amount": 1604.78,
   "kind": "发票",
-  "sheet": null,
-  "pool": [
-   "hz08",
-   "shoot"
-  ]
+  "sheet": "shoot"
  },
  {
   "file": "invoices/extra/pool-hangzhou/2026-12-19_北京盒马网络科技有限公司_274.31.pdf",
@@ -4028,11 +4016,7 @@ const invoiceListExtra = [
   "merchant": "北京盒马网络科技有限公司",
   "amount": 274.31,
   "kind": "发票",
-  "sheet": null,
-  "pool": [
-   "hz08",
-   "shoot"
-  ]
+  "sheet": "shoot"
  },
  {
   "file": "invoices/extra/pool-hangzhou/2026-12-19_北京盒马网络科技有限公司_88.00.pdf",
@@ -4040,11 +4024,7 @@ const invoiceListExtra = [
   "merchant": "北京盒马网络科技有限公司",
   "amount": 88.0,
   "kind": "发票",
-  "sheet": null,
-  "pool": [
-   "hz08",
-   "shoot"
-  ]
+  "sheet": "_archive"
  },
  {
   "file": "invoices/extra/pool-hangzhou/2026-12-19_华北盒马网络科技有限公司_102.20.pdf",
@@ -4052,11 +4032,7 @@ const invoiceListExtra = [
   "merchant": "华北盒马网络科技有限公司",
   "amount": 102.2,
   "kind": "发票",
-  "sheet": null,
-  "pool": [
-   "hz08",
-   "shoot"
-  ]
+  "sheet": "_archive"
  },
  {
   "file": "invoices/extra/pool-hangzhou/2026-12-19_杭州盒马网络科技有限公司_28.10.pdf",
@@ -6504,6 +6480,14 @@ const invoiceListExtra = [
   "merchant": "携程机票_罗芸",
   "amount": 670.0,
   "kind": "发票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-25_杭州象鲜饮料_抵票_43.30.pdf",
+  "date": "2026-12-25",
+  "merchant": "杭州象鲜饮料_抵票",
+  "amount": 43.3,
+  "kind": "抵票",
   "sheet": "shoot"
  }
 ];
