@@ -3584,11 +3584,7 @@ const invoiceListExtra = [
   "merchant": "上海三快智送科技有限公司",
   "amount": 1.2,
   "kind": "发票",
-  "sheet": null,
-  "pool": [
-   "hz08",
-   "shoot"
-  ]
+  "sheet": "_archive"
  },
  {
   "file": "invoices/extra/pool-hangzhou/2026-08-16_上海三快智送科技有限公司_3.00.pdf",
@@ -3596,11 +3592,7 @@ const invoiceListExtra = [
   "merchant": "上海三快智送科技有限公司",
   "amount": 3.0,
   "kind": "发票",
-  "sheet": null,
-  "pool": [
-   "hz08",
-   "shoot"
-  ]
+  "sheet": "_archive"
  },
  {
   "file": "invoices/extra/pool-hangzhou/2026-08-16_上海三快智送科技有限公司_5.30.pdf",
@@ -3624,11 +3616,7 @@ const invoiceListExtra = [
   "merchant": "杭州市西湖区哇哇鹿咖啡馆(个体工商户)",
   "amount": 20.3,
   "kind": "发票",
-  "sheet": null,
-  "pool": [
-   "hz08",
-   "shoot"
-  ]
+  "sheet": "_archive"
  },
  {
   "file": "invoices/extra/pool-hangzhou/2026-08-16_杭州市西湖区哇哇鹿咖啡馆_29.82.pdf",
@@ -4012,11 +4000,7 @@ const invoiceListExtra = [
   "merchant": "上海华程西南国际旅行社有限公司",
   "amount": 16477.0,
   "kind": "发票",
-  "sheet": null,
-  "pool": [
-   "hz08",
-   "shoot"
-  ]
+  "sheet": "_archive"
  },
  {
   "file": "invoices/extra/pool-hangzhou/2026-12-19_上海盒马网络科技有限公司_8.90.pdf",
@@ -4188,11 +4172,7 @@ const invoiceListExtra = [
   "merchant": "深圳市顺丰同城物流有限公司北京分公司",
   "amount": 169.74,
   "kind": "发票",
-  "sheet": null,
-  "pool": [
-   "hz08",
-   "shoot"
-  ]
+  "sheet": "_archive"
  },
  {
   "file": "invoices/extra/pool-hangzhou/2026-12-23_顺丰速运有限公司_694.11.pdf",
@@ -5433,5 +5413,13 @@ const invoiceListExtra = [
   "amount": null,
   "kind": "发票",
   "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-08-11_8_11_堪景景点摆渡车票_3人_付款截图_实付30.png",
+  "date": "2026-08-11",
+  "merchant": "8_11_堪景景点摆渡车票_3人_付款截图_实付30",
+  "amount": null,
+  "kind": "付款截图",
+  "sheet": "_archive"
  }
 ];
