@@ -3249,5 +3249,13 @@ const invoiceListExtra = [
   "amount": null,
   "kind": "付款截图",
   "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-09-08_硬盘检测_付款截图_实付100.jpg",
+  "date": "2026-09-08",
+  "merchant": "硬盘检测_付款截图_实付100",
+  "amount": null,
+  "kind": "付款截图",
+  "sheet": "shoot"
  }
 ];
