@@ -3185,5 +3185,13 @@ const invoiceListExtra = [
   "amount": null,
   "kind": "发票",
   "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-21_造型老师定金8.21晚-22-23-24_付款截图_实付500.png",
+  "date": "2026-08-21",
+  "merchant": "造型老师定金晚-22-23-24_付款截图_实付500",
+  "amount": 8.21,
+  "kind": "付款截图",
+  "sheet": "shoot"
  }
 ];
