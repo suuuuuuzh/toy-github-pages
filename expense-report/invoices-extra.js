@@ -5657,5 +5657,21 @@ const invoiceListExtra = [
   "amount": 2.0,
   "kind": "抵票",
   "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-08-12_8_12_晚餐（Lexie_付）_抵票_实付168-1.jpg",
+  "date": "2026-08-12",
+  "merchant": "8_12_晚餐（Lexie_付）_抵票_实付168",
+  "amount": 1.0,
+  "kind": "抵票",
+  "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-08-12_8_12_晚餐（Lexie_付）_抵票_实付168-2.jpg",
+  "date": "2026-08-12",
+  "merchant": "8_12_晚餐（Lexie_付）_抵票_实付168",
+  "amount": 2.0,
+  "kind": "抵票",
+  "sheet": "hz08"
  }
 ];
