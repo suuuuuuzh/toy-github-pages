@@ -5553,5 +5553,13 @@ const invoiceListExtra = [
   "amount": null,
   "kind": "抵票",
   "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-08-15_8_15_晚奶茶_2人_实付44.pdf",
+  "date": "2026-08-15",
+  "merchant": "杭州灵感之茶餐饮管理有限公司",
+  "amount": null,
+  "kind": "发票",
+  "sheet": "hz08"
  }
 ];
