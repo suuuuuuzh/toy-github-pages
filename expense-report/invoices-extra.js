@@ -5545,5 +5545,13 @@ const invoiceListExtra = [
   "amount": null,
   "kind": "付款截图",
   "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-08-16_8_16_堪景午饭_3人_抵票_实付43.pdf",
+  "date": "2026-08-16",
+  "merchant": "上海盒马网络科技有限公司",
+  "amount": null,
+  "kind": "抵票",
+  "sheet": "hz08"
  }
 ];
