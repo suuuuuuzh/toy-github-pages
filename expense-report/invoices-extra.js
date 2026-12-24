@@ -5425,5 +5425,13 @@ const invoiceListExtra = [
   "amount": 305.91,
   "kind": "发票",
   "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-08-13_8_13_面包（第二天堪景补给）_实付54.pdf",
+  "date": "2026-08-13",
+  "merchant": "宁波梅山保税港区乐知餐饮管理有限公司",
+  "amount": null,
+  "kind": "发票",
+  "sheet": "hz08"
  }
 ];
