@@ -5857,5 +5857,13 @@ const invoiceListExtra = [
   "amount": 17.0,
   "kind": "抵票",
   "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/shoot/抵票-dzfp_26362000002261081941_廿一影视文化传播（上海）有限公司_20261221154942(1).pdf",
+  "date": "2026-12-21",
+  "merchant": "上饶银行股份有限公司",
+  "amount": 1.0,
+  "kind": "抵票",
+  "sheet": "shoot"
  }
 ];
