@@ -5897,5 +5897,13 @@ const invoiceListExtra = [
   "amount": 46.35,
   "kind": "抵票",
   "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/抵票-北京灵感之茶餐饮管理有限公司_发票金额18.50元.pdf",
+  "date": "2026-12-25",
+  "merchant": "北京灵感之茶餐饮管理有限公司",
+  "amount": 18.5,
+  "kind": "抵票",
+  "sheet": "shoot"
  }
 ];
