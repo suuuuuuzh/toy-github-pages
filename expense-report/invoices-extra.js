@@ -3201,5 +3201,13 @@ const invoiceListExtra = [
   "amount": null,
   "kind": "付款截图",
   "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-24_造型劳务3天_付款截图_实付2300.png",
+  "date": "2026-08-24",
+  "merchant": "造型劳务3天_付款截图_实付2300",
+  "amount": null,
+  "kind": "付款截图",
+  "sheet": "shoot"
  }
 ];
