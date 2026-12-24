@@ -5249,5 +5249,21 @@ const invoiceListExtra = [
   "amount": 2.0,
   "kind": "付款截图",
   "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-08-10_8_10_买水（美团）_付款截图_实付49.9-1.png",
+  "date": "2026-08-10",
+  "merchant": "8_10_买水（美团）_付款截图_实付",
+  "amount": 49.9,
+  "kind": "付款截图",
+  "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-08-10_8_10_买水（美团）_付款截图_实付49.9-2.png",
+  "date": "2026-08-10",
+  "merchant": "8_10_买水（美团）_付款截图_实付",
+  "amount": 49.9,
+  "kind": "付款截图",
+  "sheet": "hz08"
  }
 ];
