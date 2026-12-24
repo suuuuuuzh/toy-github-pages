@@ -3608,7 +3608,7 @@ const invoiceListExtra = [
   "merchant": "上海三快智送科技有限公司",
   "amount": 5.3,
   "kind": "发票",
-  "sheet": "hz08"
+  "sheet": "_archive"
  },
  {
   "file": "invoices/extra/pool-hangzhou/2026-08-16_上海三快智送科技有限公司_6.50.pdf",
@@ -3728,7 +3728,7 @@ const invoiceListExtra = [
   "merchant": "杭州市西湖区舒咖饮品店",
   "amount": 37.2,
   "kind": "发票",
-  "sheet": "hz08"
+  "sheet": "_archive"
  },
  {
   "file": "invoices/extra/pool-hangzhou/2026-09-07_上海泓弈信息科技有限公司_0.40.pdf",
