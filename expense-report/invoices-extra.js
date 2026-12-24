@@ -5445,5 +5445,21 @@ const invoiceListExtra = [
   "amount": 40.3,
   "kind": "付款截图",
   "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-08-11_8_11_堪景高速费（杭州都市高速）_抵票_实付29-1.pdf",
+  "date": "2026-08-11",
+  "merchant": "8_11_堪景高速费（杭州都市高速）_抵票_实付29",
+  "amount": 1.0,
+  "kind": "抵票",
+  "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-08-11_8_11_堪景高速费（杭州都市高速）_抵票_实付29-2.pdf",
+  "date": "2026-08-11",
+  "merchant": "8_11_堪景高速费（杭州都市高速）_抵票_实付29",
+  "amount": 2.0,
+  "kind": "抵票",
+  "sheet": "hz08"
  }
 ];
