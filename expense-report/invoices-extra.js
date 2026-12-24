@@ -6153,5 +6153,13 @@ const invoiceListExtra = [
   "amount": 11.62,
   "kind": "付款截图",
   "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-21_买水：东鹏补水啦_555ml×15_付款截图_实付137.91.png",
+  "date": "2026-08-21",
+  "merchant": "买水：东鹏补水啦_555ml×15_付款截图_实付",
+  "amount": 137.91,
+  "kind": "付款截图",
+  "sheet": "shoot"
  }
 ];
