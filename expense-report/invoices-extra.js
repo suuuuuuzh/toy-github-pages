@@ -6305,5 +6305,69 @@ const invoiceListExtra = [
   "amount": 271.8,
   "kind": "付款截图",
   "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-20_Coco采购_降温喷雾_付款截图_113.80.jpg",
+  "date": "2026-08-20",
+  "merchant": "Coco采购_降温喷雾_付款截图",
+  "amount": 113.8,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-20_Coco采购_零食73.80与降温喷雾113.80_订单_付款截图.jpg",
+  "date": "2026-08-20",
+  "merchant": "Coco采购_零食与降温喷雾_订单_付款截图",
+  "amount": 73.8,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-20_Coco采购_驱蛇粉_付款截图_8.60.jpg",
+  "date": "2026-08-20",
+  "merchant": "Coco采购_驱蛇粉_付款截图",
+  "amount": 8.6,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-20_Coco采购_驱蛇粉订单_付款截图_8.60.jpg",
+  "date": "2026-08-20",
+  "merchant": "Coco采购_驱蛇粉订单_付款截图",
+  "amount": 8.6,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-21_Coco采购_鲜花订单_付款截图_271.80.jpg",
+  "date": "2026-08-21",
+  "merchant": "Coco采购_鲜花订单_付款截图",
+  "amount": 271.8,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-21_Coco采购_鼓风机_付款截图_109.00.jpg",
+  "date": "2026-08-21",
+  "merchant": "Coco采购_鼓风机_付款截图",
+  "amount": 109.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-21_Coco采购_鼓风机补运费_付款截图_20.00.jpg",
+  "date": "2026-08-21",
+  "merchant": "Coco采购_鼓风机补运费_付款截图",
+  "amount": 20.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-21_Coco采购_鼓风机订单_付款截图_109.00.jpg",
+  "date": "2026-08-21",
+  "merchant": "Coco采购_鼓风机订单_付款截图",
+  "amount": 109.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
  }
 ];
