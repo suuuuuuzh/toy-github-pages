@@ -5841,5 +5841,21 @@ const invoiceListExtra = [
   "amount": null,
   "kind": "付款截图",
   "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-08-16_8_16_晚上奶茶_2人_实付40.jpg",
+  "date": "2026-08-16",
+  "merchant": "8_16_晚上奶茶_2人_实付40",
+  "amount": null,
+  "kind": "发票",
+  "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-12-25_北京奈雪餐饮管理有限公司_抵票_17.00.pdf",
+  "date": "2026-12-25",
+  "merchant": "北京奈雪餐饮管理有限公司_抵票",
+  "amount": 17.0,
+  "kind": "抵票",
+  "sheet": "hz08"
  }
 ];
