@@ -37,12 +37,14 @@ const expenseItems = [
     date: "2026-08-09",
     amount: 12.3,
     voucherType: "none",
-    invoiceFile: "",
-    invoiceFiles: [],
+    invoiceFile: "invoices/extra/hz08/2026-08-09_驱蚊水喷雾3瓶_付款截图_12.30.jpg",
+    invoiceFiles: [
+      "invoices/extra/hz08/2026-08-09_驱蚊水喷雾3瓶_付款截图_12.30.jpg",
+    ],
     invoiceCategory: "",
     invoiceAmount: "",
     tpiaoIds: [],
-    remark: "[水素] 1688 绿壹(龙岩)生物技术 订单5127359942201006333，寄杭州桔子酒店前台",
+    remark: "[水素] 1688 绿壹(龙岩)生物技术 订单5127359942201006333，寄杭州桔子酒店前台。付款截图已存",
   },
   {
     id: 3,

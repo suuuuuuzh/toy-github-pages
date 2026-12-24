@@ -4084,11 +4084,7 @@ const invoiceListExtra = [
   "merchant": "杭州盒马网络科技有限公司",
   "amount": 28.1,
   "kind": "发票",
-  "sheet": null,
-  "pool": [
-   "hz08",
-   "shoot"
-  ]
+  "sheet": "shoot"
  },
  {
   "file": "invoices/extra/pool-hangzhou/2026-12-23_一嗨租车服务管理(上海)有限公司_1029.11.pdf",
@@ -5069,5 +5065,173 @@ const invoiceListExtra = [
   "amount": 12.3,
   "kind": "付款截图",
   "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-08-09_驱蚊水喷雾3瓶_付款截图_12.30.jpg",
+  "date": "2026-08-09",
+  "merchant": "驱蚊水喷雾3瓶_付款截图",
+  "amount": 12.3,
+  "kind": "付款截图",
+  "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-14_电解质饮料_付款截图_40.30.jpg",
+  "date": "2026-08-14",
+  "merchant": "电解质饮料_付款截图",
+  "amount": 40.3,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-16_一次性袜子_付款截图_37.32.jpg",
+  "date": "2026-08-16",
+  "merchant": "一次性袜子_付款截图",
+  "amount": 37.32,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-18_屈臣氏电解质水_付款截图_56.05.jpg",
+  "date": "2026-08-18",
+  "merchant": "屈臣氏电解质水_付款截图",
+  "amount": 56.05,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-18_户外蚊香棒_付款截图_31.20.jpg",
+  "date": "2026-08-18",
+  "merchant": "户外蚊香棒_付款截图",
+  "amount": 31.2,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-18_盒马点心_付款截图_28.10.jpg",
+  "date": "2026-08-18",
+  "merchant": "盒马点心_付款截图",
+  "amount": 28.1,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-18_砍柴刀大号_付款截图_30.76.jpg",
+  "date": "2026-08-18",
+  "merchant": "砍柴刀大号_付款截图",
+  "amount": 30.76,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-18_砍柴刀小号_付款截图_26.01.jpg",
+  "date": "2026-08-18",
+  "merchant": "砍柴刀小号_付款截图",
+  "amount": 26.01,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-18_胶带场记板马克笔_付款截图_301.30.jpg",
+  "date": "2026-08-18",
+  "merchant": "胶带场记板马克笔_付款截图",
+  "amount": 301.3,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-19_农夫山泉整箱_付款截图_31.10.jpg",
+  "date": "2026-08-19",
+  "merchant": "农夫山泉整箱_付款截图",
+  "amount": 31.1,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-20_一次性雨衣_付款截图_23.16.jpg",
+  "date": "2026-08-20",
+  "merchant": "一次性雨衣_付款截图",
+  "amount": 23.16,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-20_大号垃圾袋_付款截图_16.50.jpg",
+  "date": "2026-08-20",
+  "merchant": "大号垃圾袋_付款截图",
+  "amount": 16.5,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-20_广州全燕徒行雨具_一次性雨衣7件_23.16.pdf",
+  "date": "2026-08-20",
+  "merchant": "广州全燕徒行雨具_一次性雨衣7件",
+  "amount": 23.16,
+  "kind": "发票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-20_牛津布雨衣_付款截图_141.91.jpg",
+  "date": "2026-08-20",
+  "merchant": "牛津布雨衣_付款截图",
+  "amount": 141.91,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-20_虞城县雨墨防雨服饰_雨衣6件_141.91.pdf",
+  "date": "2026-08-20",
+  "merchant": "虞城县雨墨防雨服饰_雨衣6件",
+  "amount": 141.91,
+  "kind": "发票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-20_超大号雨伞_付款截图_31.60-1.jpg",
+  "date": "2026-08-20",
+  "merchant": "超大号雨伞_付款截图",
+  "amount": 31.6,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-20_超大号雨伞_付款截图_31.60-2.jpg",
+  "date": "2026-08-20",
+  "merchant": "超大号雨伞_付款截图",
+  "amount": 31.6,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-20_透明雨伞_付款截图_16.50.jpg",
+  "date": "2026-08-20",
+  "merchant": "透明雨伞_付款截图",
+  "amount": 16.5,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-21_享淘卡200_付款截图_200.00-1.jpg",
+  "date": "2026-08-21",
+  "merchant": "享淘卡200_付款截图",
+  "amount": 200.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-21_享淘卡200_付款截图_200.00-2.jpg",
+  "date": "2026-08-21",
+  "merchant": "享淘卡200_付款截图",
+  "amount": 200.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-09-01_高铁杭州东-北京南_付款截图_622.00.jpg",
+  "date": "2026-09-01",
+  "merchant": "高铁杭州东-北京南_付款截图",
+  "amount": 622.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
  }
 ];
