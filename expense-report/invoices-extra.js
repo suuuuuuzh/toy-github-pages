@@ -4839,30 +4839,6 @@ const invoiceListExtra = [
   "sheet": "shoot"
  },
  {
-  "file": "invoices/extra/shoot/2026-08-23_美术_暴风机退货邮费-暴风机-406-已退款_付款截图_30.00-2.jpg",
-  "date": "2026-08-23",
-  "merchant": "美术_暴风机退货邮费-暴风机-406-已退款_付款截图",
-  "amount": 30.0,
-  "kind": "付款截图",
-  "sheet": "shoot"
- },
- {
-  "file": "invoices/extra/shoot/2026-08-23_美术_暴风机退货邮费-暴风机-406-已退款_付款截图_30.00-3.jpg",
-  "date": "2026-08-23",
-  "merchant": "美术_暴风机退货邮费-暴风机-406-已退款_付款截图",
-  "amount": 30.0,
-  "kind": "付款截图",
-  "sheet": "shoot"
- },
- {
-  "file": "invoices/extra/shoot/2026-08-23_美术_暴风机退货邮费-暴风机-406-已退款_付款截图_30.00.jpg",
-  "date": "2026-08-23",
-  "merchant": "美术_暴风机退货邮费-暴风机-406-已退款_付款截图",
-  "amount": 30.0,
-  "kind": "付款截图",
-  "sheet": "shoot"
- },
- {
   "file": "invoices/extra/shoot/2026-08-23_美术_货拉拉：裱画店-酒店_付款截图_28.00.jpg",
   "date": "2026-08-23",
   "merchant": "美术_货拉拉：裱画店-酒店_付款截图",
@@ -4885,5 +4861,29 @@ const invoiceListExtra = [
   "amount": null,
   "kind": "付款截图",
   "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-21_美术_暴风机退回200_付款截图_406.00.jpg",
+  "date": "2026-08-21",
+  "merchant": "美术_暴风机退回200_付款截图",
+  "amount": 406.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-23_美术_暴风机退货邮费_付款截图_14.00.jpg",
+  "date": "2026-08-23",
+  "merchant": "美术_暴风机退货邮费_付款截图",
+  "amount": 14.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-23_美术_暴风机退货邮费_付款截图_16.00.jpg",
+  "date": "2026-08-23",
+  "merchant": "美术_暴风机退货邮费_付款截图",
+  "amount": 16.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
  }
 ];
