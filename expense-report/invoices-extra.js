@@ -4100,11 +4100,7 @@ const invoiceListExtra = [
   "merchant": "顺丰速运有限公司",
   "amount": 694.11,
   "kind": "发票",
-  "sheet": null,
-  "pool": [
-   "hz08",
-   "shoot"
-  ]
+  "sheet": "_archive"
  },
  {
   "file": "invoices/extra/pool-hangzhou/2026-12-24_上海三快智送科技有限公司_0.50.pdf",
@@ -7133,5 +7129,13 @@ const invoiceListExtra = [
   "amount": 1078.0,
   "kind": "抵票",
   "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-09-10_调色人员劳务（水素付）_付款截图_实付5000-2-2.png",
+  "date": "2026-09-10",
+  "merchant": "调色人员劳务（水素付）_付款截图_实付5000-2",
+  "amount": 2.0,
+  "kind": "付款截图",
+  "sheet": "_archive"
  }
 ];
