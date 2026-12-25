@@ -6893,5 +6893,13 @@ const invoiceListExtra = [
   "amount": 39.0,
   "kind": "付款截图",
   "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-22_电风扇美团订单4单_订单截图.jpg",
+  "date": "2026-08-22",
+  "merchant": "电风扇美团订单4单_订单截图",
+  "amount": null,
+  "kind": "付款截图",
+  "sheet": "shoot"
  }
 ];

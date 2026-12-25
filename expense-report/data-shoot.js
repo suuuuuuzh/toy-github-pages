@@ -558,7 +558,7 @@ const expenseItems = [
     description: "0822 拍摄日晚饭24人",
     date: "2026-08-22",
     payTime: "18:13:26",
-    amount: 145.5,
+    amount: 391,
     voucherType: "invoice",
     invoiceFile: "invoices/extra/shoot/2026-08-22_晚饭_稻香_付款截图_391.00.jpg",
     invoiceFiles: [
@@ -567,7 +567,7 @@ const expenseItems = [
     invoiceCategory: "",
     invoiceAmount: "",
     tpiaoIds: [],
-    remark: "[水素] 微信流水 · 美团 · 08/22 18:13。发票待整理。付款截图是 391（稻香，交易单号同这笔），表里记 145.5，待确认",
+    remark: "[水素] 微信流水 · 美团 · 08/22 18:13。发票待整理。稻香，付款截图已存。原记 145.5，水素 12-25 确认按实付 391",
   },
   {
     id: 35,
@@ -629,6 +629,7 @@ const expenseItems = [
     invoiceFile: "invoices/extra/shoot/2026-08-22_电风扇_汇购猫超市_付款截图_31.80.jpg",
     invoiceFiles: [
       "invoices/extra/shoot/2026-08-22_电风扇_汇购猫超市_付款截图_31.80.jpg",
+      "invoices/extra/shoot/2026-08-22_电风扇美团订单4单_订单截图.jpg",
     ],
     invoiceCategory: "",
     invoiceAmount: "",
@@ -646,6 +647,7 @@ const expenseItems = [
     invoiceFiles: [
       "invoices/extra/pool-hangzhou/2026-08-24_杭州勒购汪超市有限公司_38.80.pdf",
       "invoices/extra/shoot/2026-08-22_电风扇_汇购猫超市_付款截图_38.80.jpg",
+      "invoices/extra/shoot/2026-08-22_电风扇美团订单4单_订单截图.jpg",
     ],
     invoiceCategory: "",
     invoiceAmount: 38.8,
@@ -658,13 +660,15 @@ const expenseItems = [
     description: "0822 拍摄物资：电风扇",
     date: "2026-08-22",
     amount: 38.8,
-    voucherType: "none",
-    invoiceFile: "",
-    invoiceFiles: [],
+    voucherType: "invoice",
+    invoiceFile: "invoices/extra/shoot/2026-08-22_电风扇美团订单4单_订单截图.jpg",
+    invoiceFiles: [
+      "invoices/extra/shoot/2026-08-22_电风扇美团订单4单_订单截图.jpg",
+    ],
     invoiceCategory: "",
     invoiceAmount: "",
     tpiaoIds: [],
-    remark: "[水素] 微信流水 · 美团 · 08/22 06:52。发票待整理",
+    remark: "[水素] 美团 汇购猫（五常店）第二单 38.80，订单截图已存。微信账单只有一笔 38.80（第一单），这单付款方式待查。发票待开",
   },
   {
     id: 41,
@@ -702,9 +706,11 @@ const expenseItems = [
     description: "0822 手持电风扇、香",
     date: "2026-08-22",
     amount: 52.86,
-    voucherType: "none",
-    invoiceFile: "",
-    invoiceFiles: [],
+    voucherType: "invoice",
+    invoiceFile: "invoices/extra/shoot/2026-08-22_电风扇美团订单4单_订单截图.jpg",
+    invoiceFiles: [
+      "invoices/extra/shoot/2026-08-22_电风扇美团订单4单_订单截图.jpg",
+    ],
     invoiceCategory: "",
     invoiceAmount: "",
     tpiaoIds: [],
