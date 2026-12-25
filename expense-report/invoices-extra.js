@@ -6717,5 +6717,13 @@ const invoiceListExtra = [
   "amount": 11.62,
   "kind": "发票",
   "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/无日期_器材保险（Coco_办）_付款截图_实付2486.png",
+  "date": null,
+  "merchant": "无日期_器材保险（Coco_办）_付款截图_实付2486",
+  "amount": null,
+  "kind": "付款截图",
+  "sheet": "shoot"
  }
 ];
