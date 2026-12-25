@@ -4032,7 +4032,7 @@ const invoiceListExtra = [
   "merchant": "华北盒马网络科技有限公司",
   "amount": 102.2,
   "kind": "发票",
-  "sheet": "_archive"
+  "sheet": "shoot"
  },
  {
   "file": "invoices/extra/pool-hangzhou/2026-12-19_杭州盒马网络科技有限公司_28.10.pdf",
@@ -5496,7 +5496,7 @@ const invoiceListExtra = [
   "merchant": "8_16_堪景晚饭_3人_抵票_实付",
   "amount": 150.9,
   "kind": "抵票",
-  "sheet": "hz08"
+  "sheet": "_archive"
  },
  {
   "file": "invoices/extra/hz08/2026-08-16_8_16_堪景晚饭_3人_抵票_实付150.9-2.pdf",
@@ -6639,6 +6639,78 @@ const invoiceListExtra = [
   "date": "2026-12-25",
   "merchant": "北京滴滴出行_客运服务_抵票",
   "amount": 1064.8,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-12-25_上海豆啡餐饮_抵票_42.70.pdf",
+  "date": "2026-12-25",
+  "merchant": "上海豆啡餐饮_抵票",
+  "amount": 42.7,
+  "kind": "抵票",
+  "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-12-25_山西海岩餐饮_抵票_36.00.pdf",
+  "date": "2026-12-25",
+  "merchant": "山西海岩餐饮_抵票",
+  "amount": 36.0,
+  "kind": "抵票",
+  "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-12-25_杭州二春小吃店_堪景晚饭_150.90.pdf",
+  "date": "2026-12-25",
+  "merchant": "杭州二春小吃店_堪景晚饭",
+  "amount": 150.9,
+  "kind": "发票",
+  "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-25_上海山策餐饮_抵票_44.50.pdf",
+  "date": "2026-12-25",
+  "merchant": "上海山策餐饮_抵票",
+  "amount": 44.5,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-25_北京男前三番餐饮_抵票_267.00.pdf",
+  "date": "2026-12-25",
+  "merchant": "北京男前三番餐饮_抵票",
+  "amount": 267.0,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-25_瑞幸咖啡_抵票_12.00.pdf",
+  "date": "2026-12-25",
+  "merchant": "瑞幸咖啡_抵票",
+  "amount": 12.0,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-25_瑞幸咖啡_抵票_13.50.pdf",
+  "date": "2026-12-25",
+  "merchant": "瑞幸咖啡_抵票",
+  "amount": 13.5,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-25_瑞幸咖啡_抵票_13.90.pdf",
+  "date": "2026-12-25",
+  "merchant": "瑞幸咖啡_抵票",
+  "amount": 13.9,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-25_瑞幸咖啡_抵票_15.80.pdf",
+  "date": "2026-12-25",
+  "merchant": "瑞幸咖啡_抵票",
+  "amount": 15.8,
   "kind": "抵票",
   "sheet": "shoot"
  }
