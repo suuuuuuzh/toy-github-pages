@@ -7125,5 +7125,13 @@ const invoiceListExtra = [
   "amount": 40.5,
   "kind": "抵票",
   "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-25_广州腾龙酒店_住宿_抵票_1078.00.pdf",
+  "date": "2026-12-25",
+  "merchant": "广州腾龙酒店_住宿_抵票",
+  "amount": 1078.0,
+  "kind": "抵票",
+  "sheet": "shoot"
  }
 ];
