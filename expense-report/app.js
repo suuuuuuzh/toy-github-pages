@@ -130,10 +130,18 @@ function rebuildItems() {
     if (!baseIds.has(m.item.id)) list.push(JSON.parse(JSON.stringify(m.item)));
   });
   // 新增行也可能被合并进去，合并过的就别再单独列出来
-  loadAdded().forEach((a) => {
-    if (!mergedIds.has(a.id) && !baseIds.has(a.id)) list.push(JSON.parse(JSON.stringify(a)));
-  });
+  // data.js 里标了 replacesAdded 的行，是把浏览器里手动加的那行固化进来的：说明和金额都一样就只留固化的那行
   const deleted = new Set(loadDeleted());
+  const editsNow = loadEdits();
+  const sameRow = (x, y) =>
+    String(x.description || "").trim() === String(y.description || "").trim() && Number(x.amount) === Number(y.amount);
+  const pinnedRows = BASE_ITEMS.filter((i) => i.replacesAdded && !deleted.has(i.id) && !mergedIds.has(i.id));
+  loadAdded().forEach((a) => {
+    if (mergedIds.has(a.id) || baseIds.has(a.id)) return;
+    const now = Object.assign({}, a, editsNow[a.id] || {});
+    if (pinnedRows.some((p) => sameRow(p, now))) return;
+    list.push(JSON.parse(JSON.stringify(a)));
+  });
   list = list.filter((it) => !deleted.has(it.id));
   const edits = loadEdits();
   const rem = loadRemarkOverrides();

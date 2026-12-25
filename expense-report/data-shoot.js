@@ -3721,6 +3721,7 @@ const expenseItems = [
   },
   {
     id: 225,
+    replacesAdded: true,
     category: "制作人员费",
     description: "调色人员劳务（水素付）",
     date: "2026-09-10",
