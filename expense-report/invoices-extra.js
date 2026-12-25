@@ -7005,13 +7005,5 @@ const invoiceListExtra = [
   "amount": 187.64,
   "kind": "抵票",
   "sheet": "shoot"
- },
- {
-  "file": "invoices/extra/shoot/2026-12-25_贵阳滴滴_发票和行程单_抵票_125.36.pdf",
-  "date": "2026-12-25",
-  "merchant": "贵阳滴滴_发票和行程单_抵票",
-  "amount": 125.36,
-  "kind": "抵票",
-  "sheet": "shoot"
  }
 ];
