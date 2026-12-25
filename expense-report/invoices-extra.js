@@ -3672,11 +3672,7 @@ const invoiceListExtra = [
   "merchant": "上海三快智送科技有限公司",
   "amount": 9.5,
   "kind": "发票",
-  "sheet": null,
-  "pool": [
-   "hz08",
-   "shoot"
-  ]
+  "sheet": "shoot"
  },
  {
   "file": "invoices/extra/pool-hangzhou/2026-08-24_杭州亿川贸易有限公司_76.00.pdf",
@@ -6903,46 +6899,6 @@ const invoiceListExtra = [
   "sheet": "shoot"
  },
  {
-  "file": "invoices/extra/shoot/2026-12-25_上海滴滴_客运服务_行程已遮_抵票_307.13.jpg",
-  "date": "2026-12-25",
-  "merchant": "上海滴滴_客运服务_行程已遮_抵票",
-  "amount": 307.13,
-  "kind": "抵票",
-  "sheet": "shoot"
- },
- {
-  "file": "invoices/extra/shoot/2026-12-25_北京滴滴_客运服务_行程已遮_抵票_1798.07.jpg",
-  "date": "2026-12-25",
-  "merchant": "北京滴滴_客运服务_行程已遮_抵票",
-  "amount": 1798.07,
-  "kind": "抵票",
-  "sheet": "shoot"
- },
- {
-  "file": "invoices/extra/shoot/2026-12-25_北京滴滴_客运服务_行程已遮_抵票_5.63.jpg",
-  "date": "2026-12-25",
-  "merchant": "北京滴滴_客运服务_行程已遮_抵票",
-  "amount": 5.63,
-  "kind": "抵票",
-  "sheet": "shoot"
- },
- {
-  "file": "invoices/extra/shoot/2026-12-25_南京滴滴_客运服务_行程已遮_抵票_32.50.jpg",
-  "date": "2026-12-25",
-  "merchant": "南京滴滴_客运服务_行程已遮_抵票",
-  "amount": 32.5,
-  "kind": "抵票",
-  "sheet": "shoot"
- },
- {
-  "file": "invoices/extra/shoot/2026-12-25_广东横琴滴滴_客运服务_行程已遮_抵票_86.90.jpg",
-  "date": "2026-12-25",
-  "merchant": "广东横琴滴滴_客运服务_行程已遮_抵票",
-  "amount": 86.9,
-  "kind": "抵票",
-  "sheet": "shoot"
- },
- {
   "file": "invoices/extra/shoot/2026-12-25_携程_代订住宿_抵票_4395.55.pdf",
   "date": "2026-12-25",
   "merchant": "携程_代订住宿_抵票",
@@ -6951,10 +6907,26 @@ const invoiceListExtra = [
   "sheet": "shoot"
  },
  {
-  "file": "invoices/extra/shoot/2026-12-25_辽宁滴滴_客运服务_行程已遮_抵票_62.71.jpg",
+  "file": "invoices/extra/shoot/2026-08-22_杭州圣泽林大药房_药_15.48.pdf",
+  "date": "2026-08-22",
+  "merchant": "杭州圣泽林大药房_药",
+  "amount": 15.48,
+  "kind": "发票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-25_南京滴滴_客运服务_抵票_32.50.pdf",
   "date": "2026-12-25",
-  "merchant": "辽宁滴滴_客运服务_行程已遮_抵票",
-  "amount": 62.71,
+  "merchant": "南京滴滴_客运服务_抵票",
+  "amount": 32.5,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-25_广东横琴滴滴_客运服务_抵票_86.90.pdf",
+  "date": "2026-12-25",
+  "merchant": "广东横琴滴滴_客运服务_抵票",
+  "amount": 86.9,
   "kind": "抵票",
   "sheet": "shoot"
  }
