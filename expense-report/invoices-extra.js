@@ -6633,5 +6633,13 @@ const invoiceListExtra = [
   "amount": 670.0,
   "kind": "付款截图",
   "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-25_北京滴滴出行_客运服务_抵票_1064.80.jpg",
+  "date": "2026-12-25",
+  "merchant": "北京滴滴出行_客运服务_抵票",
+  "amount": 1064.8,
+  "kind": "抵票",
+  "sheet": "shoot"
  }
 ];
