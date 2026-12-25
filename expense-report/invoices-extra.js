@@ -3804,11 +3804,7 @@ const invoiceListExtra = [
   "merchant": "上海三快智送科技有限公司",
   "amount": 33.1,
   "kind": "发票",
-  "sheet": null,
-  "pool": [
-   "hz08",
-   "shoot"
-  ]
+  "sheet": "shoot"
  },
  {
   "file": "invoices/extra/pool-hangzhou/2026-12-08_上海三快智送科技有限公司_5.30.pdf",
@@ -3904,11 +3900,7 @@ const invoiceListExtra = [
   "merchant": "杭州市西湖区牧成饮品店",
   "amount": 54.9,
   "kind": "发票",
-  "sheet": null,
-  "pool": [
-   "hz08",
-   "shoot"
-  ]
+  "sheet": "shoot"
  },
  {
   "file": "invoices/extra/pool-hangzhou/2026-12-10_北京昌平宝贝向前餐饮有限公司_29.80.pdf",
@@ -3928,11 +3920,7 @@ const invoiceListExtra = [
   "merchant": "杭州余杭区五常街道徐志乔餐饮店(个体工商户)",
   "amount": 283.7,
   "kind": "发票",
-  "sheet": null,
-  "pool": [
-   "hz08",
-   "shoot"
-  ]
+  "sheet": "shoot"
  },
  {
   "file": "invoices/extra/pool-hangzhou/2026-12-10_杭州璞门餐饮管理有限公司_93.70.png",
@@ -6928,6 +6916,22 @@ const invoiceListExtra = [
   "merchant": "广东横琴滴滴_客运服务_抵票",
   "amount": 86.9,
   "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-25_杭州勒购汪超市_电风扇_31.80.png",
+  "date": "2026-12-25",
+  "merchant": "杭州勒购汪超市_电风扇",
+  "amount": 31.8,
+  "kind": "发票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-25_杭州勒购汪超市_电风扇_38.80.png",
+  "date": "2026-12-25",
+  "merchant": "杭州勒购汪超市_电风扇",
+  "amount": 38.8,
+  "kind": "发票",
   "sheet": "shoot"
  }
 ];
