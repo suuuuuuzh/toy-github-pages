@@ -7117,5 +7117,13 @@ const invoiceListExtra = [
   "amount": 29.4,
   "kind": "发票",
   "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-25_乐周野面包_抵票_40.50.pdf",
+  "date": "2026-12-25",
+  "merchant": "乐周野面包_抵票",
+  "amount": 40.5,
+  "kind": "抵票",
+  "sheet": "shoot"
  }
 ];
