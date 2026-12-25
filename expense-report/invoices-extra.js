@@ -3360,11 +3360,7 @@ const invoiceListExtra = [
   "merchant": "机票_周海纳_北京-成都",
   "amount": 780.0,
   "kind": "发票",
-  "sheet": null,
-  "pool": [
-   "hz08",
-   "shoot"
-  ]
+  "sheet": "shoot"
  },
  {
   "file": "invoices/extra/pool-hangzhou/2026-07-01_机票_周海纳_成都-北京_758.00.pdf",
@@ -3408,11 +3404,7 @@ const invoiceListExtra = [
   "merchant": "上海华程西南国际旅行社有限公司",
   "amount": 940.0,
   "kind": "发票",
-  "sheet": null,
-  "pool": [
-   "hz08",
-   "shoot"
-  ]
+  "sheet": "shoot"
  },
  {
   "file": "invoices/extra/pool-hangzhou/2026-08-02_上海三快智送科技有限公司_8.50.pdf",
@@ -3480,11 +3472,7 @@ const invoiceListExtra = [
   "merchant": "腾讯云计算(北京)有限责任公司",
   "amount": 988.0,
   "kind": "发票",
-  "sheet": null,
-  "pool": [
-   "hz08",
-   "shoot"
-  ]
+  "sheet": "shoot"
  },
  {
   "file": "invoices/extra/pool-hangzhou/2026-08-03_北京瑞吉咖啡有限公司_52.50.pdf",
@@ -3944,11 +3932,7 @@ const invoiceListExtra = [
   "merchant": "深圳市百无量餐饮管理有限公司上海分公司",
   "amount": 448.0,
   "kind": "发票",
-  "sheet": null,
-  "pool": [
-   "hz08",
-   "shoot"
-  ]
+  "sheet": "shoot"
  },
  {
   "file": "invoices/extra/pool-hangzhou/2026-12-19_上海华程西南国际旅行社有限公司_16477.00.pdf",
