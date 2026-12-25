@@ -7093,5 +7093,13 @@ const invoiceListExtra = [
   "amount": 97.0,
   "kind": "抵票",
   "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-25_北京千屿花寻_鲜花_抵票_198.00.pdf",
+  "date": "2026-12-25",
+  "merchant": "北京千屿花寻_鲜花_抵票",
+  "amount": 198.0,
+  "kind": "抵票",
+  "sheet": "shoot"
  }
 ];
