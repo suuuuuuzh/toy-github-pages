@@ -6725,5 +6725,13 @@ const invoiceListExtra = [
   "amount": null,
   "kind": "付款截图",
   "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-22_08-22_至08-24租车_实付213.pdf",
+  "date": "2026-08-22",
+  "merchant": "杭州不凡汽车租赁服务有限公司",
+  "amount": null,
+  "kind": "发票",
+  "sheet": "shoot"
  }
 ];
