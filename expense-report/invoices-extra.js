@@ -4108,11 +4108,7 @@ const invoiceListExtra = [
   "merchant": "上海三快智送科技有限公司",
   "amount": 0.5,
   "kind": "发票",
-  "sheet": null,
-  "pool": [
-   "hz08",
-   "shoot"
-  ]
+  "sheet": "hz08"
  },
  {
   "file": "invoices/extra/hz08/2026-08-11_堪景停车费西溪乐谷_付款截图_5.00.png",
@@ -5616,7 +5612,7 @@ const invoiceListExtra = [
   "merchant": "音频线_抵票_实付",
   "amount": 74.75,
   "kind": "抵票",
-  "sheet": "hz08"
+  "sheet": "_archive"
  },
  {
   "file": "invoices/extra/hz08/2026-08-12_音频线_抵票_实付74.75-2.png",
@@ -5624,7 +5620,7 @@ const invoiceListExtra = [
   "merchant": "音频线_抵票_实付",
   "amount": 74.75,
   "kind": "抵票",
-  "sheet": "hz08"
+  "sheet": "_archive"
  },
  {
   "file": "invoices/extra/hz08/2026-08-16_8_16_堪景景点观光车票_3人_抵票_实付30.png",
@@ -7303,6 +7299,62 @@ const invoiceListExtra = [
   "date": "2026-12-25",
   "merchant": "横峰承宇饮品_抵票",
   "amount": 20.18,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-12-25_朱蓝数码行_绿联音频线和转接头_74.25.pdf",
+  "date": "2026-12-25",
+  "merchant": "朱蓝数码行_绿联音频线和转接头",
+  "amount": 74.25,
+  "kind": "发票",
+  "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-25_京东世纪_计时器_抵票_51.28.png",
+  "date": "2026-12-25",
+  "merchant": "京东世纪_计时器_抵票",
+  "amount": 51.28,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-25_北京泓宴餐饮_抵票_156.00.jpg",
+  "date": "2026-12-25",
+  "merchant": "北京泓宴餐饮_抵票",
+  "amount": 156.0,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-25_北京白鹿珍馐餐饮_抵票_40.30.jpg",
+  "date": "2026-12-25",
+  "merchant": "北京白鹿珍馐餐饮_抵票",
+  "amount": 40.3,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-25_南昌京东秀品_HDMI线_抵票_32.88.png",
+  "date": "2026-12-25",
+  "merchant": "南昌京东秀品_HDMI线_抵票",
+  "amount": 32.88,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-25_零号健康五棵松店_抵票_14.60.pdf",
+  "date": "2026-12-25",
+  "merchant": "零号健康五棵松店_抵票",
+  "amount": 14.6,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-25_零号健康五棵松店_抵票_15.60.pdf",
+  "date": "2026-12-25",
+  "merchant": "零号健康五棵松店_抵票",
+  "amount": 15.6,
   "kind": "抵票",
   "sheet": "shoot"
  }

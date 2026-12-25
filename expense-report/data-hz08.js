@@ -1223,18 +1223,17 @@ const expenseItems = [
     date: "2026-08-12",
     amount: 74.75,
     voucherType: "invoice",
-    invoiceFile: "invoices/extra/hz08/2026-08-12_音频线_付款截图_实付74.75-1.png",
+    invoiceFile: "invoices/extra/hz08/2026-12-25_朱蓝数码行_绿联音频线和转接头_74.25.pdf",
     invoiceFiles: [
+      "invoices/extra/hz08/2026-12-25_朱蓝数码行_绿联音频线和转接头_74.25.pdf",
+      "invoices/extra/pool-hangzhou/2026-12-24_上海三快智送科技有限公司_0.50.pdf",
       "invoices/extra/hz08/2026-08-12_音频线_付款截图_实付74.75-1.png",
       "invoices/extra/hz08/2026-08-12_音频线_付款截图_实付74.75-2.png",
-      "invoices/extra/hz08/2026-08-12_音频线_抵票_实付74.75-1.png",
-      "invoices/extra/hz08/2026-08-12_音频线_抵票_实付74.75-2.png",
     ],
     invoiceCategory: "",
-    invoiceAmount: 84.16,
+    invoiceAmount: 74.75,
     tpiaoIds: [],
-    dipiaoFlag: true,
-    remark: "[水素] 美团月付，绿联数码专卖店（西溪铭座店），付款 8/12 17:12。付款截图已存",
+    remark: "[水素] 美团月付，绿联数码专卖店（西溪铭座店），付款 8/12 17:12。付款截图已存。发票已挂：朱蓝数码行 74.25 + 配送费 0.50",
   },
 ];
 
