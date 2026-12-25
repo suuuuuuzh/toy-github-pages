@@ -3540,11 +3540,7 @@ const invoiceListExtra = [
   "merchant": "上海千易通商贸有限公司",
   "amount": 139.2,
   "kind": "发票",
-  "sheet": null,
-  "pool": [
-   "hz08",
-   "shoot"
-  ]
+  "sheet": "hz08"
  },
  {
   "file": "invoices/extra/pool-hangzhou/2026-08-09_青岛瀚海供应链管理有限公司_57.20.pdf",
@@ -3828,11 +3824,7 @@ const invoiceListExtra = [
   "merchant": "抱抱(北京)餐饮管理有限公司",
   "amount": 107.2,
   "kind": "发票",
-  "sheet": null,
-  "pool": [
-   "hz08",
-   "shoot"
-  ]
+  "sheet": "shoot"
  },
  {
   "file": "invoices/extra/pool-hangzhou/2026-12-08_抱抱(北京)餐饮管理有限公司_112.20.pdf",
@@ -3840,11 +3832,7 @@ const invoiceListExtra = [
   "merchant": "抱抱(北京)餐饮管理有限公司",
   "amount": 112.2,
   "kind": "发票",
-  "sheet": null,
-  "pool": [
-   "hz08",
-   "shoot"
-  ]
+  "sheet": "shoot"
  },
  {
   "file": "invoices/extra/pool-hangzhou/2026-12-08_抱抱(北京)餐饮管理有限公司_136.20.pdf",
@@ -3852,7 +3840,7 @@ const invoiceListExtra = [
   "merchant": "抱抱(北京)餐饮管理有限公司",
   "amount": 136.2,
   "kind": "发票",
-  "sheet": "hz08"
+  "sheet": "shoot"
  },
  {
   "file": "invoices/extra/pool-hangzhou/2026-12-08_抱抱(北京)餐饮管理有限公司_72.50.pdf",
@@ -3860,11 +3848,7 @@ const invoiceListExtra = [
   "merchant": "抱抱(北京)餐饮管理有限公司",
   "amount": 72.5,
   "kind": "发票",
-  "sheet": null,
-  "pool": [
-   "hz08",
-   "shoot"
-  ]
+  "sheet": "shoot"
  },
  {
   "file": "invoices/extra/pool-hangzhou/2026-12-09_上海三快智送科技有限公司_6.30.pdf",
@@ -7084,6 +7068,30 @@ const invoiceListExtra = [
   "merchant": "电解质水_付款截图",
   "amount": 40.3,
   "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-09-05_蔡澜点心三单_订单截图.png",
+  "date": "2026-09-05",
+  "merchant": "蔡澜点心三单_订单截图",
+  "amount": null,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-25_上海三快智送_蔡澜配送费_8.20.png",
+  "date": "2026-12-25",
+  "merchant": "上海三快智送_蔡澜配送费",
+  "amount": 8.2,
+  "kind": "发票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-25_悠航鲜啤荷花_抵票_97.00.png",
+  "date": "2026-12-25",
+  "merchant": "悠航鲜啤荷花_抵票",
+  "amount": 97.0,
+  "kind": "抵票",
   "sheet": "shoot"
  }
 ];

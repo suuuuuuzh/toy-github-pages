@@ -216,7 +216,7 @@
  "invoices/extra/pool-hangzhou/2026-12-08_上海三快智送科技有限公司_2.40.pdf": "hz08",
  "invoices/extra/pool-hangzhou/2026-12-08_上海三快智送科技有限公司_5.30.pdf": "hz08",
  "invoices/extra/pool-hangzhou/2026-12-08_上海三快智送科技有限公司_6.30.pdf": "hz08",
- "invoices/extra/pool-hangzhou/2026-12-08_抱抱(北京)餐饮管理有限公司_136.20.pdf": "hz08",
+ "invoices/extra/pool-hangzhou/2026-12-08_抱抱(北京)餐饮管理有限公司_136.20.pdf": "shoot",
  "invoices/extra/pool-hangzhou/2026-12-09_杭州余杭灶昌小吃店_404.20.pdf": "shoot",
  "invoices/extra/pool-hangzhou/2026-12-09_杭州市西湖区信奋咖啡店_26.48.jpg": "hz08",
  "invoices/extra/pool-hangzhou/2026-12-10_杭州璞门餐饮管理有限公司_93.70.png": "hz08",
@@ -366,5 +366,9 @@
  "invoices/extra/pool-hangzhou/2026-12-09_杭州市西湖区牧成饮品店_54.90.png": "shoot",
  "invoices/extra/pool-hangzhou/2026-12-08_上海三快智送科技有限公司_33.10.pdf": "shoot",
  "invoices/extra/pool-hangzhou/2026-12-13_杭州余杭青萍居小吃店_388.00.jpg": "shoot",
- "invoices/extra/pool-hangzhou/2026-12-23_山西顺丰速运有限公司_23.00.pdf": "shoot"
+ "invoices/extra/pool-hangzhou/2026-12-23_山西顺丰速运有限公司_23.00.pdf": "shoot",
+ "invoices/extra/pool-hangzhou/2026-12-08_抱抱(北京)餐饮管理有限公司_112.20.pdf": "shoot",
+ "invoices/extra/pool-hangzhou/2026-12-08_抱抱(北京)餐饮管理有限公司_107.20.pdf": "shoot",
+ "invoices/extra/pool-hangzhou/2026-12-08_抱抱(北京)餐饮管理有限公司_72.50.pdf": "shoot",
+ "invoices/extra/pool-hangzhou/2026-08-06_上海千易通商贸有限公司_139.20.pdf": "hz08"
 }
