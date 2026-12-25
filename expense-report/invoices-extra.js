@@ -6901,5 +6901,61 @@ const invoiceListExtra = [
   "amount": null,
   "kind": "付款截图",
   "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-25_上海滴滴_客运服务_行程已遮_抵票_307.13.jpg",
+  "date": "2026-12-25",
+  "merchant": "上海滴滴_客运服务_行程已遮_抵票",
+  "amount": 307.13,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-25_北京滴滴_客运服务_行程已遮_抵票_1798.07.jpg",
+  "date": "2026-12-25",
+  "merchant": "北京滴滴_客运服务_行程已遮_抵票",
+  "amount": 1798.07,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-25_北京滴滴_客运服务_行程已遮_抵票_5.63.jpg",
+  "date": "2026-12-25",
+  "merchant": "北京滴滴_客运服务_行程已遮_抵票",
+  "amount": 5.63,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-25_南京滴滴_客运服务_行程已遮_抵票_32.50.jpg",
+  "date": "2026-12-25",
+  "merchant": "南京滴滴_客运服务_行程已遮_抵票",
+  "amount": 32.5,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-25_广东横琴滴滴_客运服务_行程已遮_抵票_86.90.jpg",
+  "date": "2026-12-25",
+  "merchant": "广东横琴滴滴_客运服务_行程已遮_抵票",
+  "amount": 86.9,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-25_携程_代订住宿_抵票_4395.55.pdf",
+  "date": "2026-12-25",
+  "merchant": "携程_代订住宿_抵票",
+  "amount": 4395.55,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-25_辽宁滴滴_客运服务_行程已遮_抵票_62.71.jpg",
+  "date": "2026-12-25",
+  "merchant": "辽宁滴滴_客运服务_行程已遮_抵票",
+  "amount": 62.71,
+  "kind": "抵票",
+  "sheet": "shoot"
  }
 ];
