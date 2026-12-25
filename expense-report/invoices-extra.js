@@ -6973,5 +6973,29 @@ const invoiceListExtra = [
   "amount": 647.0,
   "kind": "抵票",
   "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-18_觅享咖啡馆_咖啡_34.30.pdf",
+  "date": "2026-08-18",
+  "merchant": "觅享咖啡馆_咖啡",
+  "amount": 34.3,
+  "kind": "发票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-25_美团跑腿_行程单_付款截图_69.75.pdf",
+  "date": "2026-12-25",
+  "merchant": "美团跑腿_行程单_付款截图",
+  "amount": 69.75,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-25_美团跑腿_配送费两单_69.75.pdf",
+  "date": "2026-12-25",
+  "merchant": "美团跑腿_配送费两单",
+  "amount": 69.75,
+  "kind": "发票",
+  "sheet": "shoot"
  }
 ];
