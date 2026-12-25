@@ -6733,5 +6733,165 @@ const invoiceListExtra = [
   "amount": null,
   "kind": "发票",
   "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-22_午饭_沙县小吃_付款截图_404.20.jpg",
+  "date": "2026-08-22",
+  "merchant": "午饭_沙县小吃_付款截图",
+  "amount": 404.2,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-22_奶茶3人_茉莉奶白_付款截图_52.20.jpg",
+  "date": "2026-08-22",
+  "merchant": "奶茶3人_茉莉奶白_付款截图",
+  "amount": 52.2,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-22_姜汤_黄氏壹品汇_付款截图_129.80.jpg",
+  "date": "2026-08-22",
+  "merchant": "姜汤_黄氏壹品汇_付款截图",
+  "amount": 129.8,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-22_姜汤_黄氏壹品汇_付款截图_29.70.jpg",
+  "date": "2026-08-22",
+  "merchant": "姜汤_黄氏壹品汇_付款截图",
+  "amount": 29.7,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-22_姜汤_黄氏壹品汇_付款截图_31.70.jpg",
+  "date": "2026-08-22",
+  "merchant": "姜汤_黄氏壹品汇_付款截图",
+  "amount": 31.7,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-22_姜汤_黄氏壹品汇_付款截图_45.20.jpg",
+  "date": "2026-08-22",
+  "merchant": "姜汤_黄氏壹品汇_付款截图",
+  "amount": 45.2,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-22_姜汤_黄氏壹品汇_付款截图_52.30.jpg",
+  "date": "2026-08-22",
+  "merchant": "姜汤_黄氏壹品汇_付款截图",
+  "amount": 52.3,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-22_打火机纸巾_犀牛百货_付款截图_23.06.jpg",
+  "date": "2026-08-22",
+  "merchant": "打火机纸巾_犀牛百货_付款截图",
+  "amount": 23.06,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-22_晚饭_稻香_付款截图_391.00.jpg",
+  "date": "2026-08-22",
+  "merchant": "晚饭_稻香_付款截图",
+  "amount": 391.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-22_电风扇_汇购猫超市_付款截图_31.80.jpg",
+  "date": "2026-08-22",
+  "merchant": "电风扇_汇购猫超市_付款截图",
+  "amount": 31.8,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-22_电风扇_汇购猫超市_付款截图_38.80.jpg",
+  "date": "2026-08-22",
+  "merchant": "电风扇_汇购猫超市_付款截图",
+  "amount": 38.8,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-22_药_圣泽林大药房_付款截图_24.98.jpg",
+  "date": "2026-08-22",
+  "merchant": "药_圣泽林大药房_付款截图",
+  "amount": 24.98,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-23_硬盘1_京东_付款截图_2028.81.jpg",
+  "date": "2026-08-23",
+  "merchant": "硬盘1_京东_付款截图",
+  "amount": 2028.81,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-24_杀青蛋糕_瑭所_付款截图_689.10.jpg",
+  "date": "2026-08-24",
+  "merchant": "杀青蛋糕_瑭所_付款截图",
+  "amount": 689.1,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-24_西瓜_付款截图_86.50.jpg",
+  "date": "2026-08-24",
+  "merchant": "西瓜_付款截图",
+  "amount": 86.5,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-25_杀青宴_多米懿餐饮_付款截图_1800.00.jpg",
+  "date": "2026-08-25",
+  "merchant": "杀青宴_多米懿餐饮_付款截图",
+  "amount": 1800.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-25_杀青宴_多米懿餐饮_付款截图_252.00.jpg",
+  "date": "2026-08-25",
+  "merchant": "杀青宴_多米懿餐饮_付款截图",
+  "amount": 252.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-25_茶百道_咖啡3人_付款截图_60.50.jpg",
+  "date": "2026-08-25",
+  "merchant": "茶百道_咖啡3人_付款截图",
+  "amount": 60.5,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-25_顺丰充值_付款截图_100.00.jpg",
+  "date": "2026-08-25",
+  "merchant": "顺丰充值_付款截图",
+  "amount": 100.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-26_德邦快递_物资快递费_付款截图_39.00.jpg",
+  "date": "2026-08-26",
+  "merchant": "德邦快递_物资快递费_付款截图",
+  "amount": 39.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
  }
 ];
