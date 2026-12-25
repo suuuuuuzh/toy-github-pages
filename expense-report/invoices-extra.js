@@ -3952,11 +3952,7 @@ const invoiceListExtra = [
   "merchant": "杭州余杭青萍居小吃店(个体工商户)",
   "amount": 388.0,
   "kind": "发票",
-  "sheet": null,
-  "pool": [
-   "hz08",
-   "shoot"
-  ]
+  "sheet": "shoot"
  },
  {
   "file": "invoices/extra/pool-hangzhou/2026-12-17_深圳市百无量餐饮管理有限公司上海分公司_448.00.pdf",

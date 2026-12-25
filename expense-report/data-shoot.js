@@ -569,14 +569,15 @@ const expenseItems = [
     payTime: "18:13:26",
     amount: 391,
     voucherType: "invoice",
-    invoiceFile: "invoices/extra/shoot/2026-08-22_晚饭_稻香_付款截图_391.00.jpg",
+    invoiceFile: "invoices/extra/pool-hangzhou/2026-12-13_杭州余杭青萍居小吃店_388.00.jpg",
     invoiceFiles: [
+      "invoices/extra/pool-hangzhou/2026-12-13_杭州余杭青萍居小吃店_388.00.jpg",
       "invoices/extra/shoot/2026-08-22_晚饭_稻香_付款截图_391.00.jpg",
     ],
     invoiceCategory: "",
-    invoiceAmount: "",
+    invoiceAmount: 388,
     tpiaoIds: [],
-    remark: "[水素] 微信流水 · 美团 · 08/22 18:13。发票待整理。稻香，付款截图已存。原记 145.5，水素 12-25 确认按实付 391",
+    remark: "[水素] 微信流水 · 美团 · 08/22 18:13。发票已挂：青萍居 388，比实付少 3。稻香，付款截图已存。原记 145.5，水素 12-25 确认按实付 391",
   },
   {
     id: 35,
@@ -865,7 +866,7 @@ const expenseItems = [
     invoiceCategory: "",
     invoiceAmount: "",
     tpiaoIds: [],
-    remark: "[水素] 微信流水 · 美团 · 08/24 19:33。发票待整理。付款截图已存",
+    remark: "[水素] 微信流水 · 美团 · 08/24 19:33。发票待开：瑭所开票二维码 682，12/10 起 1 个月内有效。付款截图已存",
   },
   {
     id: 53,
