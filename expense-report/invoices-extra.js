@@ -4108,11 +4108,7 @@ const invoiceListExtra = [
   "merchant": "广派商业(上海)有限公司北京第二十七分公司",
   "amount": 315.0,
   "kind": "发票",
-  "sheet": null,
-  "pool": [
-   "hz08",
-   "shoot"
-  ]
+  "sheet": "shoot"
  },
  {
   "file": "invoices/extra/pool-hangzhou/2026-12-23_杭州文选酒店管理有限公司_5047.20.pdf",
@@ -6712,6 +6708,14 @@ const invoiceListExtra = [
   "merchant": "瑞幸咖啡_抵票",
   "amount": 15.8,
   "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-20_户外野餐垫_11.62.pdf",
+  "date": "2026-08-20",
+  "merchant": "户外野餐垫",
+  "amount": 11.62,
+  "kind": "发票",
   "sheet": "shoot"
  }
 ];
