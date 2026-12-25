@@ -3368,11 +3368,7 @@ const invoiceListExtra = [
   "merchant": "机票_周海纳_成都-北京",
   "amount": 758.0,
   "kind": "发票",
-  "sheet": null,
-  "pool": [
-   "hz08",
-   "shoot"
-  ]
+  "sheet": "shoot"
  },
  {
   "file": "invoices/extra/pool-hangzhou/2026-07-02_北京重古餐饮管理有限公司_618.00.pdf",
@@ -3380,11 +3376,7 @@ const invoiceListExtra = [
   "merchant": "北京重古餐饮管理有限公司",
   "amount": 618.0,
   "kind": "发票",
-  "sheet": null,
-  "pool": [
-   "hz08",
-   "shoot"
-  ]
+  "sheet": "shoot"
  },
  {
   "file": "invoices/extra/pool-hangzhou/2026-07-08_北京零号健康管理中心有限公司五棵松店_22.60.pdf",
