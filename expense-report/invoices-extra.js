@@ -7005,5 +7005,85 @@ const invoiceListExtra = [
   "amount": 187.64,
   "kind": "抵票",
   "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-20_喜茶_付款截图_50.83.png",
+  "date": "2026-08-20",
+  "merchant": "喜茶_付款截图",
+  "amount": 50.83,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-17_0817晚饭_付款截图_163.36.png",
+  "date": "2026-08-17",
+  "merchant": "0817晚饭_付款截图",
+  "amount": 163.36,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-18_觅享咖啡_付款截图_37.50.png",
+  "date": "2026-08-18",
+  "merchant": "觅享咖啡_付款截图",
+  "amount": 37.5,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-18_龙湘午饭_付款截图_143.00.png",
+  "date": "2026-08-18",
+  "merchant": "龙湘午饭_付款截图",
+  "amount": 143.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-19_堪景补给_付款截图_21.00.png",
+  "date": "2026-08-19",
+  "merchant": "堪景补给_付款截图",
+  "amount": 21.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-19_红瓶茶楼_付款截图_25.00.png",
+  "date": "2026-08-19",
+  "merchant": "红瓶茶楼_付款截图",
+  "amount": 25.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-19_觅享咖啡_付款截图_56.00.png",
+  "date": "2026-08-19",
+  "merchant": "觅享咖啡_付款截图",
+  "amount": 56.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-20_遮雨布_付款截图_27.40.png",
+  "date": "2026-08-20",
+  "merchant": "遮雨布_付款截图",
+  "amount": 27.4,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-22_手持电风扇和香_付款截图_47.86.png",
+  "date": "2026-08-22",
+  "merchant": "手持电风扇和香_付款截图",
+  "amount": 47.86,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-22_电解质水_付款截图_40.30.png",
+  "date": "2026-08-22",
+  "merchant": "电解质水_付款截图",
+  "amount": 40.3,
+  "kind": "付款截图",
+  "sheet": "shoot"
  }
 ];
