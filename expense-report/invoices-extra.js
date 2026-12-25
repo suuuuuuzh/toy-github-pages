@@ -7101,5 +7101,21 @@ const invoiceListExtra = [
   "amount": 198.0,
   "kind": "抵票",
   "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-18_0818_筹备期物资纸巾_实付29.4-1.png",
+  "date": "2026-08-18",
+  "merchant": "0818_筹备期物资纸巾_实付",
+  "amount": 29.4,
+  "kind": "发票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-18_0818_筹备期物资纸巾_实付29.4-2.png",
+  "date": "2026-08-18",
+  "merchant": "0818_筹备期物资纸巾_实付",
+  "amount": 29.4,
+  "kind": "发票",
+  "sheet": "shoot"
  }
 ];
