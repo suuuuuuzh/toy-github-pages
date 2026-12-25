@@ -4076,11 +4076,7 @@ const invoiceListExtra = [
   "merchant": "山西顺丰速运有限公司",
   "amount": 23.0,
   "kind": "发票",
-  "sheet": null,
-  "pool": [
-   "hz08",
-   "shoot"
-  ]
+  "sheet": "shoot"
  },
  {
   "file": "invoices/extra/pool-hangzhou/2026-12-23_广派商业(上海)有限公司北京第二十七分公司_315.00.pdf",
@@ -6928,6 +6924,54 @@ const invoiceListExtra = [
   "merchant": "杭州勒购汪超市_电风扇",
   "amount": 38.8,
   "kind": "发票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-19_觅享咖啡馆_咖啡_52.80.pdf",
+  "date": "2026-08-19",
+  "merchant": "觅享咖啡馆_咖啡",
+  "amount": 52.8,
+  "kind": "发票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-25_携程_代订机票_尾号6707_抵票_908.00.pdf",
+  "date": "2026-12-25",
+  "merchant": "携程_代订机票_尾号6707_抵票",
+  "amount": 908.0,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-25_携程_代订机票_尾号6717_抵票_980.00.pdf",
+  "date": "2026-12-25",
+  "merchant": "携程_代订机票_尾号6717_抵票",
+  "amount": 980.0,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-25_携程_代订机票_尾号6719_抵票_645.00.pdf",
+  "date": "2026-12-25",
+  "merchant": "携程_代订机票_尾号6719_抵票",
+  "amount": 645.0,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-25_携程_代订机票_尾号6729_抵票_980.00.pdf",
+  "date": "2026-12-25",
+  "merchant": "携程_代订机票_尾号6729_抵票",
+  "amount": 980.0,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-25_携程_代订机票_尾号6730_抵票_647.00.pdf",
+  "date": "2026-12-25",
+  "merchant": "携程_代订机票_尾号6730_抵票",
+  "amount": 647.0,
+  "kind": "抵票",
   "sheet": "shoot"
  }
 ];
