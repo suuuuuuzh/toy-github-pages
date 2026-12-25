@@ -3736,6 +3736,21 @@ const expenseItems = [
     tpiaoIds: [],
     remark: "[水素] 微信转账，备注「竹林遗录先导片调色劳务」，截图上的转账时间 12/25 01:33。付款截图已挂，发票待整理",
   },
+  {
+    id: 226,
+    replacesAdded: true,
+    category: "制作人员费",
+    description: "后期声音制作劳务（水素自留）",
+    date: "2026-08-25",
+    amount: 5000,
+    voucherType: "none",
+    invoiceFile: "",
+    invoiceFiles: [],
+    invoiceCategory: "",
+    invoiceAmount: "",
+    tpiaoIds: [],
+    remark: "[水素] 自留，没有转账。水素 12-25 在网页上加的，确认写入",
+  },
 ];
 
 const tpiaoList = [];
