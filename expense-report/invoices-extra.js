@@ -2816,7 +2816,7 @@ const invoiceListExtra = [
   "merchant": "妆造打车_微信支付凭证2",
   "amount": 26.0,
   "kind": "发票",
-  "sheet": "shoot"
+  "sheet": "_archive"
  },
  {
   "file": "invoices/extra/shoot/2026-08-25_妆造打车_滴滴杭州_35.70.jpg",
@@ -5656,7 +5656,7 @@ const invoiceListExtra = [
   "merchant": "蕉下户外驱蚊器+3支驱蚊液（堪景户外用）_抵票_实付",
   "amount": 98.88,
   "kind": "抵票",
-  "sheet": "hz08"
+  "sheet": "_archive"
  },
  {
   "file": "invoices/extra/hz08/2026-08-09_蕉下户外驱蚊器+3支驱蚊液（堪景户外用）_抵票_实付98.88.pdf",
@@ -7137,5 +7137,173 @@ const invoiceListExtra = [
   "amount": 2.0,
   "kind": "付款截图",
   "sheet": "_archive"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-12-25_北京宁凯鑫商贸_抵票_20.00.png",
+  "date": "2026-12-25",
+  "merchant": "北京宁凯鑫商贸_抵票",
+  "amount": 20.0,
+  "kind": "抵票",
+  "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-12-25_携程_代订机票_尾号6726_抵票_700.00.pdf",
+  "date": "2026-12-25",
+  "merchant": "携程_代订机票_尾号6726_抵票",
+  "amount": 700.0,
+  "kind": "抵票",
+  "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-12-25_鄱阳嘉乔餐饮店_抵票_28.00.pdf",
+  "date": "2026-12-25",
+  "merchant": "鄱阳嘉乔餐饮店_抵票",
+  "amount": 28.0,
+  "kind": "抵票",
+  "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-12-25_鄱阳酒九不忘_抵票_16.00.png",
+  "date": "2026-12-25",
+  "merchant": "鄱阳酒九不忘_抵票",
+  "amount": 16.0,
+  "kind": "抵票",
+  "sheet": "hz08"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-09-09_顺丰快递配件费用_付款截图_20.00.png",
+  "date": "2026-09-09",
+  "merchant": "顺丰快递配件费用_付款截图",
+  "amount": 20.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-25_勿理堂餐饮_抵票_37.00.pdf",
+  "date": "2026-12-25",
+  "merchant": "勿理堂餐饮_抵票",
+  "amount": 37.0,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-25_北京任刚禧元堂_抵票_11.18.pdf",
+  "date": "2026-12-25",
+  "merchant": "北京任刚禧元堂_抵票",
+  "amount": 11.18,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-25_北京必特福餐饮_抵票_73.00.pdf",
+  "date": "2026-12-25",
+  "merchant": "北京必特福餐饮_抵票",
+  "amount": 73.0,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-25_北京忒安雷餐饮_抵票_47.00.pdf",
+  "date": "2026-12-25",
+  "merchant": "北京忒安雷餐饮_抵票",
+  "amount": 47.0,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-25_北京炉匠五棵松_抵票_53.00.pdf",
+  "date": "2026-12-25",
+  "merchant": "北京炉匠五棵松_抵票",
+  "amount": 53.0,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-25_北京聚文丰餐饮_抵票_9.60.pdf",
+  "date": "2026-12-25",
+  "merchant": "北京聚文丰餐饮_抵票",
+  "amount": 9.6,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-25_北京艾恰餐饮_抵票_56.00.pdf",
+  "date": "2026-12-25",
+  "merchant": "北京艾恰餐饮_抵票",
+  "amount": 56.0,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-25_北京越和美餐饮_抵票_25.99.png",
+  "date": "2026-12-25",
+  "merchant": "北京越和美餐饮_抵票",
+  "amount": 25.99,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-25_北京麦当劳_抵票_16.70.pdf",
+  "date": "2026-12-25",
+  "merchant": "北京麦当劳_抵票",
+  "amount": 16.7,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-25_太原志磊小吃店_抵票_34.38.png",
+  "date": "2026-12-25",
+  "merchant": "太原志磊小吃店_抵票",
+  "amount": 34.38,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-25_宝袋餐饮_抵票_19.00.pdf",
+  "date": "2026-12-25",
+  "merchant": "宝袋餐饮_抵票",
+  "amount": 19.0,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-25_悦琥烘焙_抵票_243.00.png",
+  "date": "2026-12-25",
+  "merchant": "悦琥烘焙_抵票",
+  "amount": 243.0,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-25_携程_代订机票_尾号6701_抵票_849.00.pdf",
+  "date": "2026-12-25",
+  "merchant": "携程_代订机票_尾号6701_抵票",
+  "amount": 849.0,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-25_携程_代订机票_尾号6738_抵票_908.00.pdf",
+  "date": "2026-12-25",
+  "merchant": "携程_代订机票_尾号6738_抵票",
+  "amount": 908.0,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-25_杭州其琦超市_手持电风扇和香_52.86.pdf",
+  "date": "2026-12-25",
+  "merchant": "杭州其琦超市_手持电风扇和香",
+  "amount": 52.86,
+  "kind": "发票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-25_横峰承宇饮品_抵票_20.18.pdf",
+  "date": "2026-12-25",
+  "merchant": "横峰承宇饮品_抵票",
+  "amount": 20.18,
+  "kind": "抵票",
+  "sheet": "shoot"
  }
 ];
