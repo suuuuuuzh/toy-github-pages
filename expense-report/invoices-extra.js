@@ -6513,5 +6513,125 @@ const invoiceListExtra = [
   "amount": 57.61,
   "kind": "抵票",
   "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-17_周茉_高铁_付款截图_103.00.jpg",
+  "date": "2026-08-17",
+  "merchant": "周茉_高铁_付款截图",
+  "amount": 103.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-17_周茉_高铁改签前_已全额退款_付款截图_71.00.jpg",
+  "date": "2026-08-17",
+  "merchant": "周茉_高铁改签前_已全额退款_付款截图",
+  "amount": 71.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-17_朱丛冉栾雷英_高铁2人_付款截图_1336.00.jpg",
+  "date": "2026-08-17",
+  "merchant": "朱丛冉栾雷英_高铁2人_付款截图",
+  "amount": 1336.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-17_王一男沈雅雯_高铁2人_付款截图_130.00.jpg",
+  "date": "2026-08-17",
+  "merchant": "王一男沈雅雯_高铁2人_付款截图",
+  "amount": 130.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-20_房宇博_北京-杭州往返机票_付款截图_1480.00.jpg",
+  "date": "2026-08-20",
+  "merchant": "房宇博_北京-杭州往返机票_付款截图",
+  "amount": 1480.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-21_张扬_高铁_付款截图_83.00.jpg",
+  "date": "2026-08-21",
+  "merchant": "张扬_高铁_付款截图",
+  "amount": 83.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-22_韦佳炀_高铁_付款截图_76.00.jpg",
+  "date": "2026-08-22",
+  "merchant": "韦佳炀_高铁_付款截图",
+  "amount": 76.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-23_周茉_高铁_退2元_付款截图_120.00.jpg",
+  "date": "2026-08-23",
+  "merchant": "周茉_高铁_退2元_付款截图",
+  "amount": 120.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-23_朱丛冉栾雷英_高铁2人_付款截图_1136.00.jpg",
+  "date": "2026-08-23",
+  "merchant": "朱丛冉栾雷英_高铁2人_付款截图",
+  "amount": 1136.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-23_王一男沈雅雯_高铁_付款截图_81.00.jpg",
+  "date": "2026-08-23",
+  "merchant": "王一男沈雅雯_高铁_付款截图",
+  "amount": 81.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-24_周泓熹_高铁_付款截图_673.00.jpg",
+  "date": "2026-08-24",
+  "merchant": "周泓熹_高铁_付款截图",
+  "amount": 673.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-24_张扬_高铁_付款截图_59.00.jpg",
+  "date": "2026-08-24",
+  "merchant": "张扬_高铁_付款截图",
+  "amount": 59.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-24_王一男沈雅雯_高铁_付款截图_81.00.jpg",
+  "date": "2026-08-24",
+  "merchant": "王一男沈雅雯_高铁_付款截图",
+  "amount": 81.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-25_章梓琪_杭州-昆明机票_付款截图_770.00.jpg",
+  "date": "2026-08-25",
+  "merchant": "章梓琪_杭州-昆明机票_付款截图",
+  "amount": 770.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-25_罗芸_杭州-昆明机票_付款截图_670.00.jpg",
+  "date": "2026-08-25",
+  "merchant": "罗芸_杭州-昆明机票_付款截图",
+  "amount": 670.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
  }
 ];
