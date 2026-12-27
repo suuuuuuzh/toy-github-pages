@@ -48,7 +48,8 @@
    "invoices/extra/shoot/2026-12-25_飞猪_北京-南昌_机票_抵票_846.00.pdf": 846.0,
    "invoices/extra/shoot/2026-12-25_飞猪_北京-深圳_机票_抵票_1430.00.pdf": 1430.0,
    "invoices/extra/shoot/2026-12-25_飞猪_景德镇-北京_机票_抵票_790.00.pdf": 790.0,
-   "invoices/extra/shoot/2026-12-25_飞猪_杭州-北京_退票费_抵票_160.00.pdf": 160.0
+   "invoices/extra/shoot/2026-12-25_飞猪_杭州-北京_退票费_抵票_160.00.pdf": 160.0,
+   "invoices/extra/shoot/2026-12-25_携程_代订机票_尾号6701_抵票_849.00.pdf": 849
   },
   "演员": {
    "invoices/extra/shoot/2026-12-25_飞猪_九江-北京_改签费_抵票_178.00.pdf": 178.0,
@@ -62,19 +63,45 @@
   "场地及置景": {
    "invoices/extra/shoot/2026-11-02_京东_世达螺丝刀套装_抵票_71.98.pdf": 71.98,
    "invoices/extra/shoot/2026-11-06_京东_德力西羊角锤_抵票_26.88.pdf": 26.88,
-   "invoices/extra/shoot/2026-12-25_广州腾龙酒店_住宿_抵票_1078.00.pdf": 1078.0,
-   "invoices/extra/shoot/2026-12-25_携程_代订机票_尾号6701_抵票_849.00.pdf": 849,
    "invoices/extra/shoot/2026-12-25_携程_代订机票_尾号6738_抵票_908.00.pdf": 908,
    "invoices/extra/pool-hangzhou/2026-08-02_腾讯云计算(北京)有限责任公司_988.00.pdf": 988,
-   "invoices/extra/pool-hangzhou/2026-07-28_上海华程西南国际旅行社有限公司_940.00.pdf": 940,
-   "invoices/extra/pool-hangzhou/2026-06-27_机票_周海纳_北京-成都_780.00.pdf": 780,
-   "invoices/extra/pool-hangzhou/2026-12-17_深圳市百无量餐饮管理有限公司上海分公司_448.00.pdf": 448
+   "invoices/extra/pool-hangzhou/2026-07-28_上海华程西南国际旅行社有限公司_940.00.pdf": 940
   },
   "道具购买": {
    "invoices/extra/shoot/2026-08-26_杭州首信顺程_茶叶_抵票_468.00.jpg": 468.0,
    "invoices/extra/shoot/2026-12-25_美团配送费_抵票_187.64.pdf": 187.64,
    "invoices/extra/shoot/2026-12-25_京东世纪_计时器_抵票_51.28.png": 51.28,
-   "invoices/extra/shoot/2026-12-25_南昌京东秀品_HDMI线_抵票_32.88.png": 32.88
+   "invoices/extra/shoot/2026-12-25_南昌京东秀品_HDMI线_抵票_32.88.png": 32.88,
+   "invoices/extra/shoot/2026-12-27_北京花物里鲜花店_鲜花_抵票_223.00.pdf": 223.0,
+   "invoices/extra/shoot/2026-12-27_北京好糕兴餐饮_抵票_40.00.pdf": 40.0,
+   "invoices/extra/shoot/2026-12-27_上海三快智送_配送费_尾号13037_抵票_35.40.pdf": 35.4,
+   "invoices/extra/shoot/2026-12-27_上海三快智送_配送费_尾号12909_抵票_5.80.pdf": 5.8,
+   "invoices/extra/shoot/2026-12-27_上海三快智送_配送费_尾号12894_抵票_5.70.pdf": 5.7,
+   "invoices/extra/shoot/2026-12-27_上海三快智送_配送费_尾号13094_抵票_4.60.pdf": 4.6,
+   "invoices/extra/shoot/2026-12-27_上海三快智送_配送费_尾号12970_抵票_4.40.pdf": 4.4,
+   "invoices/extra/shoot/2026-12-27_上海三快智送_配送费_尾号12897_抵票_4.30.pdf": 4.3,
+   "invoices/extra/shoot/2026-12-27_上海三快智送_配送费_尾号13081_抵票_4.20.pdf": 4.2,
+   "invoices/extra/shoot/2026-12-27_上海三快智送_配送费_尾号12989_抵票_3.90.pdf": 3.9,
+   "invoices/extra/shoot/2026-12-27_上海三快智送_配送费_尾号12937_抵票_3.90.pdf": 3.9,
+   "invoices/extra/shoot/2026-12-27_上海三快智送_配送费_尾号13070_抵票_3.60.pdf": 3.6,
+   "invoices/extra/shoot/2026-12-27_上海三快智送_配送费_尾号51393_抵票_3.50.pdf": 3.5,
+   "invoices/extra/shoot/2026-12-27_上海三快智送_配送费_尾号12997_抵票_3.50.pdf": 3.5,
+   "invoices/extra/shoot/2026-12-27_上海三快智送_配送费_尾号12935_抵票_3.10.pdf": 3.1,
+   "invoices/extra/shoot/2026-12-27_上海三快智送_配送费_尾号12974_抵票_3.00.pdf": 3.0,
+   "invoices/extra/shoot/2026-12-27_上海三快智送_配送费_尾号12938_抵票_2.50.pdf": 2.5,
+   "invoices/extra/shoot/2026-12-27_上海三快智送_配送费_尾号12957_抵票_2.50.pdf": 2.5,
+   "invoices/extra/shoot/2026-12-27_上海三快智送_配送费_尾号13084_抵票_2.40.pdf": 2.4,
+   "invoices/extra/shoot/2026-12-27_上海三快智送_配送费_尾号12993_抵票_2.40.pdf": 2.4,
+   "invoices/extra/shoot/2026-12-27_上海三快智送_配送费_尾号12918_抵票_2.20.pdf": 2.2,
+   "invoices/extra/shoot/2026-12-27_上海三快智送_配送费_尾号12952_抵票_2.00.pdf": 2.0,
+   "invoices/extra/shoot/2026-12-27_上海三快智送_配送费_尾号12931_抵票_2.00.pdf": 2.0,
+   "invoices/extra/shoot/2026-12-27_上海三快智送_配送费_尾号13073_抵票_1.70.pdf": 1.7,
+   "invoices/extra/shoot/2026-12-27_上海三快智送_配送费_尾号13088_抵票_1.50.pdf": 1.5,
+   "invoices/extra/shoot/2026-12-27_上海三快智送_配送费_尾号12961_抵票_1.50.pdf": 1.5,
+   "invoices/extra/shoot/2026-12-27_上海三快智送_配送费_尾号12922_抵票_1.50.pdf": 1.5,
+   "invoices/extra/shoot/2026-12-27_上海三快智送_配送费_尾号13079_抵票_0.80.pdf": 0.8,
+   "invoices/extra/shoot/2026-12-27_上海三快智送_配送费_尾号12910_抵票_0.50.pdf": 0.5,
+   "invoices/extra/pool-hangzhou/2026-06-27_机票_周海纳_北京-成都_780.00.pdf": 780
   },
   "拍摄用车": {
    "invoices/extra/shoot/2026-12-25_北京滴滴出行_客运服务_抵票_1064.80.jpg": 1064.8,
@@ -89,7 +116,10 @@
   "服装/发套": {
    "invoices/extra/pool-hangzhou/2026-12-23_广派商业(上海)有限公司北京第二十七分公司_315.00.pdf": 315.0,
    "invoices/extra/pool-hangzhou/2026-07-01_机票_周海纳_成都-北京_758.00.pdf": 758,
-   "invoices/extra/pool-hangzhou/2026-07-02_北京重古餐饮管理有限公司_618.00.pdf": 618
+   "invoices/extra/pool-hangzhou/2026-07-02_北京重古餐饮管理有限公司_618.00.pdf": 618,
+   "invoices/extra/shoot/2026-12-25_广州腾龙酒店_住宿_抵票_1078.00.pdf": 1078.0,
+   "invoices/extra/pool-hangzhou/2026-12-17_深圳市百无量餐饮管理有限公司上海分公司_448.00.pdf": 448,
+   "invoices/extra/shoot/2026-12-27_上海三快智送_配送费_尾号54303_抵票_3.00.pdf": 3.0
   },
   "制作人员费": {
    "invoices/extra/shoot/2026-12-25_携程_代订住宿_抵票_4395.55.pdf": 4395.55

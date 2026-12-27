@@ -7373,5 +7373,341 @@ const invoiceListExtra = [
   "amount": 1099.0,
   "kind": "发票",
   "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-27_上海三快智送_配送费_尾号12894_抵票_5.70.pdf",
+  "date": "2026-12-27",
+  "merchant": "上海三快智送_配送费_尾号12894_抵票",
+  "amount": 5.7,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-27_上海三快智送_配送费_尾号12897_抵票_4.30.pdf",
+  "date": "2026-12-27",
+  "merchant": "上海三快智送_配送费_尾号12897_抵票",
+  "amount": 4.3,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-27_上海三快智送_配送费_尾号12909_抵票_5.80.pdf",
+  "date": "2026-12-27",
+  "merchant": "上海三快智送_配送费_尾号12909_抵票",
+  "amount": 5.8,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-27_上海三快智送_配送费_尾号12910_抵票_0.50.pdf",
+  "date": "2026-12-27",
+  "merchant": "上海三快智送_配送费_尾号12910_抵票",
+  "amount": 0.5,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-27_上海三快智送_配送费_尾号12918_抵票_2.20.pdf",
+  "date": "2026-12-27",
+  "merchant": "上海三快智送_配送费_尾号12918_抵票",
+  "amount": 2.2,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-27_上海三快智送_配送费_尾号12922_抵票_1.50.pdf",
+  "date": "2026-12-27",
+  "merchant": "上海三快智送_配送费_尾号12922_抵票",
+  "amount": 1.5,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-27_上海三快智送_配送费_尾号12931_抵票_2.00.pdf",
+  "date": "2026-12-27",
+  "merchant": "上海三快智送_配送费_尾号12931_抵票",
+  "amount": 2.0,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-27_上海三快智送_配送费_尾号12935_抵票_3.10.pdf",
+  "date": "2026-12-27",
+  "merchant": "上海三快智送_配送费_尾号12935_抵票",
+  "amount": 3.1,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-27_上海三快智送_配送费_尾号12937_抵票_3.90.pdf",
+  "date": "2026-12-27",
+  "merchant": "上海三快智送_配送费_尾号12937_抵票",
+  "amount": 3.9,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-27_上海三快智送_配送费_尾号12938_抵票_2.50.pdf",
+  "date": "2026-12-27",
+  "merchant": "上海三快智送_配送费_尾号12938_抵票",
+  "amount": 2.5,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-27_上海三快智送_配送费_尾号12952_抵票_2.00.pdf",
+  "date": "2026-12-27",
+  "merchant": "上海三快智送_配送费_尾号12952_抵票",
+  "amount": 2.0,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-27_上海三快智送_配送费_尾号12957_抵票_2.50.pdf",
+  "date": "2026-12-27",
+  "merchant": "上海三快智送_配送费_尾号12957_抵票",
+  "amount": 2.5,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-27_上海三快智送_配送费_尾号12961_抵票_1.50.pdf",
+  "date": "2026-12-27",
+  "merchant": "上海三快智送_配送费_尾号12961_抵票",
+  "amount": 1.5,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-27_上海三快智送_配送费_尾号12970_抵票_4.40.pdf",
+  "date": "2026-12-27",
+  "merchant": "上海三快智送_配送费_尾号12970_抵票",
+  "amount": 4.4,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-27_上海三快智送_配送费_尾号12974_抵票_3.00.pdf",
+  "date": "2026-12-27",
+  "merchant": "上海三快智送_配送费_尾号12974_抵票",
+  "amount": 3.0,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-27_上海三快智送_配送费_尾号12989_抵票_3.90.pdf",
+  "date": "2026-12-27",
+  "merchant": "上海三快智送_配送费_尾号12989_抵票",
+  "amount": 3.9,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-27_上海三快智送_配送费_尾号12993_抵票_2.40.pdf",
+  "date": "2026-12-27",
+  "merchant": "上海三快智送_配送费_尾号12993_抵票",
+  "amount": 2.4,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-27_上海三快智送_配送费_尾号12997_抵票_3.50.pdf",
+  "date": "2026-12-27",
+  "merchant": "上海三快智送_配送费_尾号12997_抵票",
+  "amount": 3.5,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-27_上海三快智送_配送费_尾号13037_抵票_35.40.pdf",
+  "date": "2026-12-27",
+  "merchant": "上海三快智送_配送费_尾号13037_抵票",
+  "amount": 35.4,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-27_上海三快智送_配送费_尾号13070_抵票_3.60.pdf",
+  "date": "2026-12-27",
+  "merchant": "上海三快智送_配送费_尾号13070_抵票",
+  "amount": 3.6,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-27_上海三快智送_配送费_尾号13073_抵票_1.70.pdf",
+  "date": "2026-12-27",
+  "merchant": "上海三快智送_配送费_尾号13073_抵票",
+  "amount": 1.7,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-27_上海三快智送_配送费_尾号13079_抵票_0.80.pdf",
+  "date": "2026-12-27",
+  "merchant": "上海三快智送_配送费_尾号13079_抵票",
+  "amount": 0.8,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-27_上海三快智送_配送费_尾号13081_抵票_4.20.pdf",
+  "date": "2026-12-27",
+  "merchant": "上海三快智送_配送费_尾号13081_抵票",
+  "amount": 4.2,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-27_上海三快智送_配送费_尾号13084_抵票_2.40.pdf",
+  "date": "2026-12-27",
+  "merchant": "上海三快智送_配送费_尾号13084_抵票",
+  "amount": 2.4,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-27_上海三快智送_配送费_尾号13088_抵票_1.50.pdf",
+  "date": "2026-12-27",
+  "merchant": "上海三快智送_配送费_尾号13088_抵票",
+  "amount": 1.5,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-27_上海三快智送_配送费_尾号13094_抵票_4.60.pdf",
+  "date": "2026-12-27",
+  "merchant": "上海三快智送_配送费_尾号13094_抵票",
+  "amount": 4.6,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-27_上海三快智送_配送费_尾号51393_抵票_3.50.pdf",
+  "date": "2026-12-27",
+  "merchant": "上海三快智送_配送费_尾号51393_抵票",
+  "amount": 3.5,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-27_上海三快智送_配送费_尾号54303_抵票_3.00.pdf",
+  "date": "2026-12-27",
+  "merchant": "上海三快智送_配送费_尾号54303_抵票",
+  "amount": 3.0,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-27_北京口丁当餐饮_抵票_31.70.pdf",
+  "date": "2026-12-27",
+  "merchant": "北京口丁当餐饮_抵票",
+  "amount": 31.7,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-27_北京古瑭餐饮_抵票_358.00.pdf",
+  "date": "2026-12-27",
+  "merchant": "北京古瑭餐饮_抵票",
+  "amount": 358.0,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-27_北京喜乐之茶_抵票_16.50.pdf",
+  "date": "2026-12-27",
+  "merchant": "北京喜乐之茶_抵票",
+  "amount": 16.5,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-27_北京嘻喜餐饮_抵票_13.80.pdf",
+  "date": "2026-12-27",
+  "merchant": "北京嘻喜餐饮_抵票",
+  "amount": 13.8,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-27_北京多肉葡萄_抵票_21.50.pdf",
+  "date": "2026-12-27",
+  "merchant": "北京多肉葡萄_抵票",
+  "amount": 21.5,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-27_北京奈雪餐饮_抵票_15.00.pdf",
+  "date": "2026-12-27",
+  "merchant": "北京奈雪餐饮_抵票",
+  "amount": 15.0,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-27_北京好糕兴餐饮_抵票_40.00.pdf",
+  "date": "2026-12-27",
+  "merchant": "北京好糕兴餐饮_抵票",
+  "amount": 40.0,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-27_北京徐重喜奶茶_抵票_21.50.pdf",
+  "date": "2026-12-27",
+  "merchant": "北京徐重喜奶茶_抵票",
+  "amount": 21.5,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-27_北京花物里鲜花店_鲜花_抵票_223.00.pdf",
+  "date": "2026-12-27",
+  "merchant": "北京花物里鲜花店_鲜花_抵票",
+  "amount": 223.0,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-27_北京香格醇清餐饮_抵票_35.55.pdf",
+  "date": "2026-12-27",
+  "merchant": "北京香格醇清餐饮_抵票",
+  "amount": 35.55,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-27_古瑭餐饮杭州_抵票_42.00.pdf",
+  "date": "2026-12-27",
+  "merchant": "古瑭餐饮杭州_抵票",
+  "amount": 42.0,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-27_古瑭餐饮杭州_杀青蛋糕_682.00.pdf",
+  "date": "2026-12-27",
+  "merchant": "古瑭餐饮杭州_杀青蛋糕",
+  "amount": 682.0,
+  "kind": "发票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-27_雨中阳光第一咖_抵票_29.00.pdf",
+  "date": "2026-12-27",
+  "merchant": "雨中阳光第一咖_抵票",
+  "amount": 29.0,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-09-14_浙江晶鸿万相_无字碑泡雕制作_3200.00.pdf",
+  "date": "2026-09-14",
+  "merchant": "浙江晶鸿万相_无字碑泡雕制作",
+  "amount": 3200.0,
+  "kind": "发票",
+  "sheet": "shoot"
  }
 ];
