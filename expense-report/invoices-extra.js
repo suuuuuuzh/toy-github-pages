@@ -7333,5 +7333,45 @@ const invoiceListExtra = [
   "amount": 15.6,
   "kind": "抵票",
   "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-07-14_Kio_杭州-深圳机票_付款截图_880.00.jpg",
+  "date": "2026-07-14",
+  "merchant": "Kio_杭州-深圳机票_付款截图",
+  "amount": 880.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-08-19_Kio_汉服_付款截图_198.00.jpg",
+  "date": "2026-08-19",
+  "merchant": "Kio_汉服_付款截图",
+  "amount": 198.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-09-12_Kio_即梦订阅_付款截图_649.00.jpg",
+  "date": "2026-09-12",
+  "merchant": "Kio_即梦订阅_付款截图",
+  "amount": 649.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-09-15_Kio_即梦购买_付款截图_450.00.jpg",
+  "date": "2026-09-15",
+  "merchant": "Kio_即梦购买_付款截图",
+  "amount": 450.0,
+  "kind": "付款截图",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-27_深圳市脸萌科技_即梦会员和服务费_1099.00.pdf",
+  "date": "2026-12-27",
+  "merchant": "深圳市脸萌科技_即梦会员和服务费",
+  "amount": 1099.0,
+  "kind": "发票",
+  "sheet": "shoot"
  }
 ];

@@ -3,7 +3,7 @@
 // sheet: 用这套科目的报销单 slug。amount: 预算金额（0 = 预算里留空的科目）。
 const budgetPlan = {
   project: "《竹林遗录》先导片",
-  grandTotal: 225624,
+  grandTotal: 223104,
   sections: [
     {
       code: "A",
@@ -28,12 +28,12 @@ const budgetPlan = {
       ],
     },
     {
-      code: "B-H",
-      name: "拍摄期（制作费）",
+      code: "B-K",
+      name: "拍摄期和后期",
       sheet: "shoot",
-      total: 164400,
+      total: 184000,
       items: [
-        { name: "制作人员费", amount: 51100 },
+        { name: "制作人员费", amount: 48700 },
         { name: "器材费", amount: 6000 },
         { name: "场地及置景", amount: 3500 },
         { name: "道具购买", amount: 2000 },
@@ -47,6 +47,9 @@ const budgetPlan = {
         { name: "差旅", amount: 27000 },
         { name: "停车费", amount: 0 },
         { name: "杂费及备用金", amount: 0 },
+        { name: "后期制作（调色）", amount: 5000 },
+        { name: "动画/AI", amount: 12000 },
+        { name: "声音制作", amount: 5000 },
       ],
     },
   ],
