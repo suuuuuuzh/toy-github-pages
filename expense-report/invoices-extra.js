@@ -7709,5 +7709,93 @@ const invoiceListExtra = [
   "amount": 3200.0,
   "kind": "发票",
   "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-27_宁波小米_智能摄像机_抵票_209.55.jpg",
+  "date": "2026-12-27",
+  "merchant": "宁波小米_智能摄像机_抵票",
+  "amount": 209.55,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-27_安克创新_充电线_抵票_32.31.jpg",
+  "date": "2026-12-27",
+  "merchant": "安克创新_充电线_抵票",
+  "amount": 32.31,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-27_广州久视_卡侬转换头_抵票_169.83.jpg",
+  "date": "2026-12-27",
+  "merchant": "广州久视_卡侬转换头_抵票",
+  "amount": 169.83,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-27_广州娜花_美甲打磨机_抵票_144.00.jpg",
+  "date": "2026-12-27",
+  "merchant": "广州娜花_美甲打磨机_抵票",
+  "amount": 144.0,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-27_广州贝万_服装两件_抵票_319.89.jpg",
+  "date": "2026-12-27",
+  "merchant": "广州贝万_服装两件_抵票",
+  "amount": 319.89,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-27_成都张飞牛肉_牛肉丝_抵票_44.86.jpg",
+  "date": "2026-12-27",
+  "merchant": "成都张飞牛肉_牛肉丝_抵票",
+  "amount": 44.86,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-27_深圳兜满_保温杯_抵票_67.00.jpg",
+  "date": "2026-12-27",
+  "merchant": "深圳兜满_保温杯_抵票",
+  "amount": 67.0,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-27_深圳爱信诚_蛋白棒零食A_抵票_95.66.jpg",
+  "date": "2026-12-27",
+  "merchant": "深圳爱信诚_蛋白棒零食A_抵票",
+  "amount": 95.66,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-27_深圳爱信诚_蛋白棒零食B_抵票_107.68.jpg",
+  "date": "2026-12-27",
+  "merchant": "深圳爱信诚_蛋白棒零食B_抵票",
+  "amount": 107.68,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-27_潍坊御尚仙谷_零食_抵票_61.35.jpg",
+  "date": "2026-12-27",
+  "merchant": "潍坊御尚仙谷_零食_抵票",
+  "amount": 61.35,
+  "kind": "抵票",
+  "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/shoot/2026-12-27_诸暨方创_袜子_抵票_23.64.jpg",
+  "date": "2026-12-27",
+  "merchant": "诸暨方创_袜子_抵票",
+  "amount": 23.64,
+  "kind": "抵票",
+  "sheet": "shoot"
  }
 ];
