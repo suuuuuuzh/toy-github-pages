@@ -7797,5 +7797,13 @@ const invoiceListExtra = [
   "amount": 23.64,
   "kind": "抵票",
   "sheet": "shoot"
+ },
+ {
+  "file": "invoices/extra/hz08/2026-12-26_杭州轩然网络德清分公司_堪景租车8_14-8_16_702.00.pdf",
+  "date": "2026-12-26",
+  "merchant": "杭州轩然网络德清分公司_堪景租车8_14-8_16",
+  "amount": 702.0,
+  "kind": "发票",
+  "sheet": "hz08"
  }
 ];
